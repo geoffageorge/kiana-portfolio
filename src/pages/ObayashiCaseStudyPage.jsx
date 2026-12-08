@@ -1,176 +1,175 @@
-import { useEffect, useState } from 'react';
-import manifest from '../../public/assets/obayashi-figma/manifest.json';
-import { assetUrl, projectUrl } from '../lib/urls.js';
+import { useEffect } from 'react';
+import manifest from '../../public/assets/obayashi-v12-figma/manifest.json';
+import { assetUrl } from '../lib/urls.js';
+import { obayashiLinks } from '../data/obayashiLinks.js';
 import CareersLaptop from '../components/CareersLaptop/CareersLaptop.jsx';
 import './ObayashiCaseStudyPage.css';
 
-const sections = [['competitive-analysis', 'Competitive Analysis'], ['web-audit', 'Web Audit'], ['priorities', 'Priorities'], ['brand-narrative', 'Brand Narrative'], ['site-design', 'Site Design'], ['retrospective', 'Retrospective']];
-const src = name => assetUrl(`obayashi-figma/${manifest.assets[name].file}`);
-const text = id => manifest.texts[id].text.trim().replace(/\u2028/g, '\n');
-const editorialText = {
-  '420:272': 'Aligning teams, audiences, and priorities into a unified experience',
-  '420:255': '36-page website redesign and internal\nhandoff',
-  '420:258': '10 months',
-  '420:261': '17 Stakeholder Interviews\nCompetitive Analysis\nContent Audit\nSitemap Development',
-  '420:264': 'Figma\nClaude',
-  '420:267': 'Project Lead\nUX research\nProduct Strategy\nInterface Design\nVisual Identity',
+const { nodes, assets } = manifest;
+const media = {
+  home: 'imgHomeCopy2', homeDetail: 'imgHome2', markets: 'imgOurMarketsCopy2', rail: 'imgRailCopy2',
+  bridge: 'imgScreenshot202512051639131', sketches: 'img0Dd9Dccd134A4E0CA22B8Aca3E490A652',
+  wireframe: 'imgObayashiOurMarketsWebsiteWireframe1', audit: 'imgScreenshot20261015At80513Pm1',
+  careers: 'imgCareers1', laptop: 'imgAppleIntelligenceBqi8Tl754CfmLarge2X1',
 };
+const src = name => assetUrl(assets[media[name] ?? name].path.replace(/^assets\//, ''));
+const laptopAssets = { laptop: { file: 'laptop.png', width: assets[media.laptop].width, height: assets[media.laptop].height } };
 
-function Copy({ id, as: Tag = 'p', className = '', htmlId }) {
-  const node = manifest.texts[id];
-  return <Tag id={htmlId} className={className} data-figma-node={id}>{editorialText[id] ?? node.segments.map(([start, end, style], index) => {
-    let value = node.text.slice(start, end).replace(/\u2028/g, '\n');
-    if (index === node.segments.length - 1) value = value.trimEnd();
-    return manifest.textStyles[style].weight >= 700
-      ? <strong key={start}>{value}</strong> : <span key={start}>{value}</span>;
-  })}</Tag>;
+function Copy({ id, as: Tag = 'p', className = '', htmlId, style }) {
+  const node = nodes[id];
+  return <Tag id={htmlId} className={className} data-figma-node={id} style={{ ...node.style, maxWidth: node.width, ...style }}>{node.segments.map(([value, weight], i) => weight >= 700 ? <strong key={i}>{value}</strong> : <span key={i}>{value}</span>)}</Tag>;
 }
-
-function Rule({ id }) {
-  const divider = manifest.dividers[id];
-  return <div className="obayashi-rule" data-figma-node={id} aria-hidden="true" style={{ '--rule-width': `${manifest.slots[id].width}px`, '--rule-offset': `${divider.offset}px`, '--rule-weight': `${divider.strokeWeight}px` }} />;
+function Heading({ label, title, id }) {
+  return <><Copy id={label} className="obayashi-label" /><Copy id={title} as="h2" htmlId={id} className="obayashi-heading" /></>;
 }
-
-function layerStyle(rect, width, height) {
-  return { left: `${rect.x / width * 100}%`, top: `${rect.y / height * 100}%`, width: `${rect.width / width * 100}%`, height: `${rect.height / height * 100}%` };
+function Rule({ id, className = '' }) {
+  return <div data-figma-node={id} className={`obayashi-rule ${className}`} aria-hidden="true" />;
 }
-
-function Exhibit({ name, alt, cropName = name, slotId, className = '', onOpenImage, caption, captionId, eager = false }) {
-  const asset = manifest.assets[name];
-  const crop = manifest.crops[cropName];
-  const slot = slotId ? manifest.slots[slotId] : asset.slot;
-  const width = crop?.width ?? slot?.width ?? asset.width;
-  const height = crop?.height ?? slot?.height ?? asset.height;
-  const imageRect = crop?.image ?? { x: 0, y: 0, width, height };
-  const inner = crop?.inner;
-  const transform = asset.imagePaint?.scaleMode === 'CROP' ? asset.imagePaint.imageTransform : null;
-  const paintStyle = transform ? { position: 'absolute', width: `${100 / transform[0][0]}%`, height: `${100 / transform[1][1]}%`, left: `${-transform[0][2] / transform[0][0] * 100}%`, top: `${-transform[1][2] / transform[1][1] * 100}%`, objectFit: 'fill' } : undefined;
-  const picture = <span className="obayashi-image-layer" data-figma-node={slotId ?? asset.figmaNodeIds[0]} style={layerStyle(imageRect, inner?.width ?? width, inner?.height ?? height)}>
-    <img src={src(name)} alt={alt} width={asset.width} height={asset.height} loading={eager ? 'eager' : 'lazy'} decoding="async" data-figma-asset={name} style={paintStyle} />
-  </span>;
-  return <figure className={`obayashi-exhibit ${className}`}>
-    <button type="button" aria-label={`Enlarge ${alt}`} onClick={event => onOpenImage({ ...asset, src: src(name), alt, caption: captionId ? text(captionId).replace(/\n/g, ' ') : caption }, event.currentTarget)}>
-      <span className="obayashi-image-viewport" data-figma-slot={crop?.nodeId ?? slotId ?? asset.figmaNodeIds[0]} style={{ aspectRatio: `${width} / ${height}`, ...(crop && { maskImage: `url("${src(crop.mask)}")` }) }}>
-        {inner ? <span className="obayashi-image-clip" style={{ ...layerStyle(inner, width, height), maskImage: `url("${src(inner.mask)}")` }}>{picture}</span> : picture}
+// Coordinates are local to an illustration, never to the whole page.
+function position(id, x, y, width, height) {
+  const n = nodes[id];
+  return { left: `${(n.x - x) / width * 100}%`, top: `${(n.y - y) / height * 100}%`, width: `${n.width / width * 100}%`, height: `${n.height / height * 100}%` };
+}
+function Exhibit({ name, id, boundsId = id, mask, alt, className = '', style, eager = false, children }) {
+  const asset = assets[media[name]];
+  const layer = nodes[id];
+  const bounds = nodes[boundsId];
+  const transform = layer.imageTransform;
+  const paint = transform ? { width: `${100 / transform[0][0]}%`, height: `${100 / transform[1][1]}%`, left: `${-transform[0][2] / transform[0][0] * 100}%`, top: `${-transform[1][2] / transform[1][1] * 100}%`, objectFit: 'fill' } : undefined;
+  return <a href={src(name)} target="_blank" rel="noopener noreferrer" className={`obayashi-exhibit ${className}`} aria-label={`Open full-size ${alt}`} style={style}>
+    <span className="obayashi-image-viewport" data-figma-slot={boundsId} style={{ aspectRatio: `${bounds.width} / ${bounds.height}`, ...(mask && { maskImage: `url("${src(mask)}")` }) }}>
+      <span className="obayashi-image-layer" data-figma-node={id} style={position(id, bounds.x, bounds.y, bounds.width, bounds.height)}>
+        <img src={src(name)} width={asset.width} height={asset.height} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" style={paint} />
       </span>
-    </button>
-    {captionId ? <Copy id={captionId} as="figcaption" /> : caption && <figcaption>{caption}</figcaption>}
-  </figure>;
+      {children}
+    </span>
+  </a>;
 }
-
-const audit = [
-  ['420:390', '420:394', 'existing-projects', 'Existing Obayashi global project listing', '420:392'],
-  ['420:395', '420:396', 'existing-project-detail', 'Existing Obayashi project detail with limited supporting information', '499:11'],
-  ['266:15', '266:17', 'existing-contact', 'Existing Obayashi contact page without an inquiry form', '499:13'],
-  ['420:408', '420:409', 'existing-careers', 'Existing Obayashi careers page', '499:15'],
+const insightCards = [
+  ['751:11', '752:22', '750:59', 'imgGroup162'],
+  ['752:14', '752:23', '750:60', 'imgGroup163'],
+  ['752:15', '752:24', '750:61', 'imgGroup181'],
+  ['752:16', '752:25', '750:62', 'imgGroup182'],
+];
+const decisions = [
+  ['755:111', '755:104', '755:109', ['755:106', '755:124', '755:125'], '755:129', '755:126'],
+  ['756:131', '756:132', '756:133', ['756:134', '756:135', '756:136'], '756:137', '755:127'],
+  ['756:139', '756:140', '756:141', ['756:142', '756:143', '756:144'], '756:145', '755:128'],
 ];
 
-export default function ObayashiCaseStudyPage({ onOpenImage }) {
-  const [active, setActive] = useState(sections[0][0]);
-  const outcomes = text('474:27').split(/\n+/).filter(line => line.trim());
-  useEffect(() => {
-    document.title = 'Obayashi / Kiana George';
-    let frame;
-    const update = () => {
-      const offset = document.querySelector('.site-header').getBoundingClientRect().height + 100;
-      let current = sections[0][0];
-      for (const [id] of sections) if (document.getElementById(id).getBoundingClientRect().top <= offset) current = id;
-      setActive(current);
-      frame = undefined;
-    };
-    const onScroll = () => { if (frame === undefined) frame = requestAnimationFrame(update); };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    update();
-    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); if (frame !== undefined) cancelAnimationFrame(frame); };
-  }, []);
-
-  return <article className="obayashi-case" data-figma-node="420:76">
+export default function ObayashiCaseStudyPage() {
+  useEffect(() => { document.title = 'Obayashi / Kiana George'; }, []);
+  return <article className="obayashi-case" data-figma-node="715:7">
     <header className="obayashi-intro">
-      <div><p className="obayashi-index">01 /</p><h1 data-figma-node="420:273">Obayashi</h1></div>
-      <Copy id="420:272" className="obayashi-intro__summary" />
+      <Copy id="715:21" as="h1" />
+      <div className="obayashi-project-details">
+        <Copy id="876:411" className="obayashi-intro__summary" />
+        <dl className="obayashi-facts">{[['719:15', '719:16'], ['716:14', '716:36'], ['719:18', '719:19']].map(([label, body]) => <div key={label}><Copy as="dt" id={label} /><Copy as="dd" id={body} /></div>)}</dl>
+      </div>
     </header>
-    <div className="obayashi-project-details" data-figma-node="420:253">
-      <Rule id="420:269" />
-      <dl className="obayashi-facts">{[
-        ['420:256', '420:255'], ['420:259', '420:258'], ['420:268', '420:267'], ['420:262', '420:261'], ['420:265', '420:264'],
-      ].map(([label, id]) => <div key={id}><Copy as="dt" id={label} /><Copy as="dd" id={id} /></div>)}</dl>
+    <div className="obayashi-showcase" data-figma-node="801:35" aria-label="Obayashi Home and Our Markets designs">
+      <Exhibit name="home" id="876:439" alt="redesigned Obayashi homepage" eager style={position('876:439', 122, 416, 1204, 562)} />
+      <Exhibit name="markets" id="715:174" alt="redesigned Obayashi Markets page" eager style={position('715:174', 122, 416, 1204, 562)} />
     </div>
-    <div className="obayashi-showcase" aria-label="Obayashi Home and Our Markets designs" data-figma-node="420:240">
-      <Exhibit name="home" alt="Redesigned Obayashi North America homepage" className="obayashi-showcase__home" onOpenImage={onOpenImage} eager />
-      <Exhibit name="markets" cropName="hero-markets" alt="Redesigned Obayashi Our Markets page" className="obayashi-showcase__markets" onOpenImage={onOpenImage} eager />
-    </div>
-    <section className="obayashi-challenge" aria-labelledby="obayashi-challenge-title">
-      <h2 id="obayashi-challenge-title" data-figma-node="420:214">The <br />Challenge</h2>
-      <div className="obayashi-challenge__copy">
-        <Copy id="223:244" />
-        {['223:240', '223:247', '223:248', '223:408'].map(id => {
-          const [title, ...body] = text(id).split('\n');
-          return <div key={id} data-figma-node={id}><h3>{title}</h3><p>{body.join(' ').trim()}</p></div>;
-        })}
+    <section className="obayashi-problem" aria-labelledby="obayashi-problem-title">
+      <Copy id="719:21" className="obayashi-label" />
+      <div className="obayashi-two-column">
+        <Copy id="719:48" as="h2" htmlId="obayashi-problem-title" />
+        <div>{['722:72', '721:63', '721:60', '876:408'].map(id => <Copy id={id} key={id} />)}</div>
       </div>
     </section>
-    <section className="obayashi-principles" aria-labelledby="obayashi-principles-title">
-      <h2 id="obayashi-principles-title">Guiding <br />Principles</h2>
-      <div>{[['420:344', '420:348', '420:358'], ['420:345', '420:349', '420:359'], ['420:346', '420:350', '420:360'], ['420:347', '420:351', '420:361']].map(([card, title, body]) => <div key={title} data-figma-node={card}><Copy id={title} as="h3" /><Copy id={body} /></div>)}</div>
-    </section>
-
-    <div className="obayashi-method-layout">
-      <nav className="obayashi-methodology" aria-label="Project sections">
-        <p>Methodology</p>
-        {sections.map(([id, title]) => <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined}>{title}</a>)}
-      </nav>
-      <div className="obayashi-content">
-        <section id="competitive-analysis" className="obayashi-section obayashi-competitive" aria-labelledby="obayashi-competitive-title">
-          <Rule id="420:305" /><h2 id="obayashi-competitive-title" data-figma-node="420:306">Benchmarking the<br />Competitive Landscape</h2>
-          <Copy id="351:62" className="obayashi-section-intro" />
-          <div className="obayashi-competitive__matrices">
-            <Exhibit name="competitive-analysis-1" alt="Obayashi competitive analysis matrix covering project content and audience pathways" onOpenImage={onOpenImage} />
-            <Exhibit name="competitive-analysis-2" alt="Obayashi competitive analysis matrix covering brand presentation and website features" onOpenImage={onOpenImage} />
-          </div>
-        </section>
-        <section id="web-audit" className="obayashi-section obayashi-web-audit" aria-labelledby="obayashi-audit-title">
-          <Rule id="420:335" /><h2 id="obayashi-audit-title" data-figma-node="420:336">Where the Existing Experience Fell Short</h2>
-          <Copy id="420:337" className="obayashi-section-intro" />
-          <ol className="obayashi-audit-list">{audit.map(([title, body, name, alt, icon]) => <li key={name} className="obayashi-audit-row">
-            <div><span className="obayashi-audit-icon" aria-hidden="true"><img src={src('x-circle')} width="35" height="35" alt="" data-figma-node={icon} /></span><Copy id={title} as="h3" /><Copy id={body} /></div>
-            <Exhibit name={name} alt={alt} onOpenImage={onOpenImage} />
-          </li>)}</ol>
-        </section>
-        <section id="priorities" className="obayashi-section obayashi-priorities" aria-labelledby="obayashi-priorities-title">
-          <Rule id="429:74" /><h2 id="obayashi-priorities-title" data-figma-node="429:75">Clarifying North American Site Priorities</h2>
-          <Copy id="422:15" className="obayashi-section-intro" />
-          <div className="obayashi-mind-map">
-            <Exhibit name="mind-map" alt="Obayashi website strategy mind map" caption="Priorities for content, navigation, visual design, and measurement." onOpenImage={onOpenImage} />
-            <span className="obayashi-mind-map__label" aria-hidden="true">MIND MAP</span><span className="obayashi-mind-map__center" aria-hidden="true"><strong>Obayashi</strong><br />Site Plan</span>
-          </div>
-          <div className="obayashi-decision" data-figma-node="474:23"><Copy id="474:24" as="h3" /><Copy id="474:26" /></div>
-          <div className="obayashi-strategy"><Copy id="474:25" as="h3" /><ul data-figma-node="474:22">{text('474:22').split('\n').map(line => <li key={line}>{line}</li>)}</ul></div>
-        </section>
-        <section id="brand-narrative" className="obayashi-section obayashi-brand" aria-labelledby="obayashi-brand-title">
-          <Rule id="424:16" /><h2 id="obayashi-brand-title" data-figma-node="424:17">The People Shaping the Brand</h2>
-          <div className="obayashi-brand__intro">{['351:80', '474:35', '474:36'].map(id => <Copy key={id} id={id} />)}</div>
-          <Exhibit name="interviews" alt="Montage of Obayashi stakeholder interview participants" onOpenImage={onOpenImage} />
-          <figure className="obayashi-quote" data-figma-node="424:23"><span className="obayashi-quote__mark" aria-hidden="true">“</span><div><Copy id="424:25" as="blockquote" /><Copy id="424:28" as="figcaption" /></div></figure>
-          <div className="obayashi-storyboard"><Copy id="424:31" as="h3" /><Copy id="424:30" /><Exhibit name="storyboard" alt="Obayashi company video storyboard connecting employee perspectives, projects and community" onOpenImage={onOpenImage} /></div>
-          <div className="obayashi-brand-moments"><div>{[['family', 'Family'], ['trust', 'Built on Trust'], ['mentorship', 'Mentorship'], ['growth', 'Growth']].map(([name, label]) => <Exhibit key={name} name={name} alt={`Obayashi is ${label}: brand-story film still`} onOpenImage={onOpenImage} />)}</div><div><Copy id="429:79" as="h3" /><Copy id="429:80" /></div></div>
-        </section>
-        <section id="site-design" className="obayashi-section obayashi-design" aria-labelledby="obayashi-design-title">
-          <Rule id="429:96" /><Copy id="429:97" as="h2" htmlId="obayashi-design-title" />
-          <Copy id="429:98" className="obayashi-section-intro" />
-          <div className="obayashi-design-process"><Exhibit name="sketches" alt="Hand-drawn sketches for Obayashi Home, Who We Are, Leadership, Markets and Technology pages" onOpenImage={onOpenImage} /><div className="obayashi-wireframes">{[['home-wireframe', 'Home'], ['technology-wireframe', 'Technology'], ['markets-wireframe', 'Our Markets'], ['rail-wireframe', 'Rail & Transit']].map(([name, label]) => <Exhibit key={name} name={name} alt={`Obayashi ${label} wireframe`} onOpenImage={onOpenImage} />)}</div></div>
-          <CareersLaptop assets={manifest.assets} caption={text('478:34')} />
-          <div className="obayashi-final-designs">
-            <div><Exhibit name="technology" alt="Redesigned Obayashi Technology page" captionId="478:33" onOpenImage={onOpenImage} /><Exhibit name="golden-gate" alt="Redesigned Golden Gate Bridge seismic retrofit project page" captionId="478:30" onOpenImage={onOpenImage} /><div className="obayashi-outcomes"><Copy id="474:28" as="h3" /><div data-figma-node="474:27"><ul>{outcomes.slice(0, 4).map(line => <li key={line}>{line}</li>)}</ul><p>{outcomes.slice(4).join(' ')}</p></div></div></div>
-            <div><Exhibit name="rail" alt="Redesigned Obayashi Rail and Transit page" captionId="478:31" onOpenImage={onOpenImage} /><Exhibit name="markets" slotId="474:32" alt="Redesigned Obayashi Our Markets page" captionId="478:32" onOpenImage={onOpenImage} /></div>
-          </div>
-        </section>
-        <section id="retrospective" className="obayashi-section obayashi-retrospective" aria-labelledby="obayashi-retrospective-title">
-          <Rule id="478:25" /><h2 id="obayashi-retrospective-title" data-figma-node="478:22">What I Learned</h2>
-          <div className="obayashi-reflection" data-figma-node="478:23"><Copy id="478:24" as="h3" /><Copy id="478:26" className="obayashi-reflection__copy" /></div>
-        </section>
+    <section className="obayashi-solution" aria-labelledby="obayashi-solution-title">
+      <Heading label="720:52" title="720:49" id="obayashi-solution-title" />
+      <div className="obayashi-solution-art">
+        <Copy id="738:20" className="obayashi-annotation obayashi-solution-art__slider" style={position('738:20', 120, 1704, 1208, 785)} />
+        <Exhibit name="homeDetail" id="738:14" boundsId="738:17" mask="imgHome1" alt="Obayashi homepage project slider" style={position('738:17', 120, 1704, 1208, 785)} />
+        <Copy id="738:21" className="obayashi-annotation obayashi-solution-art__market" style={position('738:21', 120, 1704, 1208, 785)} />
+        <Exhibit name="rail" id="876:429" boundsId="876:428" alt="Obayashi Rail and Transit market design" className="obayashi-bordered" style={position('876:428', 120, 1704, 1208, 785)} />
+        <Exhibit name="bridge" id="738:11" alt="Hoover Dam Bypass Bridge case study" className="obayashi-bordered" style={position('738:11', 120, 1704, 1208, 785)} />
+        <Copy id="738:19" className="obayashi-annotation obayashi-solution-art__case" style={position('738:19', 120, 1704, 1208, 785)} />
       </div>
-    </div>
-    <div className="obayashi-end"><a href={projectUrl('pointly')}>Next Project: Point.ly <span aria-hidden="true">↗</span></a></div>
+      <CareersLaptop assets={laptopAssets} nodeId="715:36" captionId={null} href={src('careers')} caption={<Copy id="721:58" as="span" />} />
+    </section>
+    <section id="internal-research" className="obayashi-research" aria-labelledby="obayashi-research-title">
+      <Copy id="742:12" as="h2" />
+      <Rule id="743:16" />
+      <Copy id="743:13" className="obayashi-label" />
+      <div className="obayashi-two-column">
+        <Copy id="743:11" as="h3" htmlId="obayashi-research-title" />
+        <Copy id="743:14" />
+      </div>
+      <Copy id="751:13" className="obayashi-insights-label" />
+      <div className="obayashi-insights">{insightCards.map(([id, title, body, icon]) => <div key={id} data-figma-node={id} className="obayashi-insight">
+        {icon === 'imgGroup182' ? <span className="obayashi-insight__icon obayashi-insight__hr" aria-hidden="true"><img src={src(icon)} alt="" /><img src={src('imgGroup180')} alt="" /></span> : <img src={src(icon)} alt="" aria-hidden="true" className="obayashi-insight__icon" />}
+        <Copy id={title} as="h4" /><Copy id={body} />
+      </div>)}</div>
+      <figure className="obayashi-quote"><Copy id="756:213" as="blockquote" /><Copy id="750:64" as="figcaption" /></figure>
+      <Rule id="774:7" />
+    </section>
+    <section id="web-audit" className="obayashi-audit" aria-labelledby="obayashi-audit-title">
+      <div><Heading label="752:29" title="752:26" id="obayashi-audit-title" /><Copy id="752:27" className="obayashi-body" /></div>
+      <div className="obayashi-audit__image"><Exhibit name="audit" id="715:145" alt="Obayashi competitive analysis and site audit matrix" />
+        <a className="obayashi-cta" data-figma-node="934:25" data-audit-destination={obayashiLinks.audit ? 'external' : 'full-size-matrix'} href={obayashiLinks.audit || src('audit')} target="_blank" rel="noopener noreferrer">View full audit</a>
+      </div>
+    </section>
+    <section id="design-direction" className="obayashi-direction obayashi-dark" data-figma-node="755:105" aria-labelledby="obayashi-direction-title">
+      <div className="obayashi-direction__inner">
+        <Heading label="755:103" title="755:100" id="obayashi-direction-title" />
+        <Copy id="755:101" className="obayashi-direction__intro" />
+        <div className="obayashi-decisions">
+          <Rule id="755:112" />
+          <div className="obayashi-decisions__head"><Copy id="755:115" /><Copy id="755:121" /></div>
+          <Rule id="755:113" />
+          {decisions.map(([number, title, body, evidence, divider, end], index) => <div className={`obayashi-decision obayashi-decision--${index + 1}`} key={number}>
+            <div className="obayashi-decision__row">
+              <Copy id={number} className="obayashi-decision__number" />
+              <div className="obayashi-decision__copy"><Copy id={title} as="h3" /><Copy id={body} /></div>
+              <div className="obayashi-decision__evidence"><span className="obayashi-vertical-rule" data-figma-node={divider} aria-hidden="true" /><ul>{evidence.map(id => <li key={id}><Copy id={id} /></li>)}</ul></div>
+            </div><Rule id={end} />
+          </div>)}
+        </div>
+      </div>
+    </section>
+    <section id="site-design" className="obayashi-markets" aria-labelledby="obayashi-markets-title">
+      <Heading label="784:10" title="784:7" id="obayashi-markets-title" /><Copy id="784:8" className="obayashi-body" />
+      <div className="obayashi-market-stages">
+        <Exhibit name="sketches" id="715:40" boundsId="779:24" mask="img0Dd9Dccd134A4E0CA22B8Aca3E490A651" alt="Obayashi Markets page sketches" style={position('779:24', 120, 6531, 1208, 460)} />
+        <Exhibit name="wireframe" id="715:42" alt="Obayashi Markets page wireframe" className="obayashi-bordered" style={position('715:42', 120, 6531, 1208, 460)} />
+        <Copy id="784:18" className="obayashi-annotation" style={position('784:18', 120, 6531, 1208, 460)} />
+        <Exhibit name="markets" id="738:12" alt="Obayashi Markets final design" className="obayashi-bordered" style={position('738:12', 120, 6531, 1208, 460)} />
+        <Copy id="876:435" className="obayashi-annotation" style={position('876:435', 120, 6531, 1208, 460)} />
+        <Exhibit name="rail" id="876:433" boundsId="876:432" alt="Obayashi Rail and Transit final design" className="obayashi-bordered" style={position('876:432', 120, 6531, 1208, 460)} />
+      </div>
+      <Rule id="784:12" />
+    </section>
+    <section id="homepage" className="obayashi-homepage" aria-labelledby="obayashi-homepage-title">
+      <Heading label="933:13" title="933:10" id="obayashi-homepage-title" />
+      <div className="obayashi-homepage-detail">
+        <Exhibit name="home" id="934:17" boundsId="934:19" mask="imgHomeCopy3" alt="annotated Obayashi homepage design" className="obayashi-bordered" >
+          <span className="obayashi-homepage-shade" aria-hidden="true" data-figma-node="933:9" />
+        </Exhibit>
+        <div className="obayashi-homepage-notes">{['756:190', '932:9', '934:14'].map(id => <Copy id={id} key={id} />)}</div>
+      </div>
+    </section>
+    <section id="careers" className="obayashi-careers-redesign" aria-labelledby="obayashi-careers-title">
+      <Heading label="756:222" title="756:219" id="obayashi-careers-title" /><Copy id="756:220" className="obayashi-body" />
+      <div className="obayashi-careers-comparison">
+        <div className="obayashi-careers-before"><Copy id="876:415" /></div>
+        <div className="obayashi-careers-after"><Copy id="876:416" /><Exhibit name="careers" id="555:30" alt="redesigned Obayashi Careers page" className="obayashi-bordered" /></div>
+        <div className="obayashi-careers-notes">
+          <Copy id="801:43" /><div className="obayashi-careers-video"><Copy id="756:230" /><a className="obayashi-cta" data-figma-node="952:11" href={obayashiLinks.video} target="_blank" rel="noopener noreferrer">Watch Video</a></div>
+          <Copy id="762:24" /><Copy id="756:250" />
+        </div>
+      </div>
+    </section>
+    <section id="retrospective" className="obayashi-outcome obayashi-dark" data-figma-node="784:36" aria-labelledby="obayashi-outcome-title">
+      <div className="obayashi-outcome__inner">
+        <Copy id="788:45" as="h2" htmlId="obayashi-outcome-title" /><Copy id="788:44" className="obayashi-outcome__summary" />
+        <div className="obayashi-two-column">
+          <div><Heading label="784:34" title="784:31" id="obayashi-learned-title" /><Copy id="784:32" className="obayashi-body" /></div>
+          <div><Heading label="787:41" title="787:39" id="obayashi-next-title" /><Copy id="787:38" className="obayashi-body" /></div>
+        </div>
+      </div>
+    </section>
   </article>;
 }

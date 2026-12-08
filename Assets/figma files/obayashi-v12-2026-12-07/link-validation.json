@@ -1,0 +1,20 @@
+{
+  "checkedDate": "2026-12-07",
+  "prototypeInspection": "Partial: documented getInteractionsAsync unavailable; UI checked both CTA groups and found no actions.",
+  "userApproval": "Proceed with these fallbacks; provide audit URL later",
+  "mediaFallback": "Design screenshots and the laptop open their existing full-size assets in new tabs.",
+  "audit": {
+    "externalUrl": null,
+    "fallback": "assets/obayashi-figma/competitive-analysis-2.png",
+    "configuration": "src/data/obayashiLinks.js"
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=TxbdosIT9pM",
+    "httpStatus": 200,
+    "title": "Obayshi Corporate Culture",
+    "playabilityStatus": "OK",
+    "playableInEmbed": true,
+    "verificationLimit": "HTTP and public player metadata checked; video not watched end to end."
+  },
+  "localLinks": "Validated by browser request and new-tab keyboard/click checks in tests/obayashi-design.spec.js."
+}

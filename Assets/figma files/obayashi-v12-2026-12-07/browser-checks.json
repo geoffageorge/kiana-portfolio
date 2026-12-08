@@ -1,0 +1,354 @@
+{
+  "checkedDate": "2026-12-07",
+  "stage": "Subdirectory/reload checks before the final decorative-border correction; routing and assets are unchanged. Final layout checks are in validation.json.",
+  "checks": [
+    {
+      "id": "chrome-desktop",
+      "browserVersion": "158.0.8127.108",
+      "viewport": {
+        "width": 1448,
+        "height": 1000
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 1071,
+          "height": 393
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1464,
+          "height": 1807
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3271,
+          "height": 995.5
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 4381.9375,
+          "height": 509
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 4890.9375,
+          "height": 1184
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 6250.9375,
+          "height": 876
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 7188.9375,
+          "height": 1447.171875
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 8813.875,
+          "height": 1799.78125
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 10862.796875,
+          "height": 686
+        }
+      ]
+    },
+    {
+      "id": "chrome-phone",
+      "browserVersion": "158.0.8127.108",
+      "viewport": {
+        "width": 390,
+        "height": 664
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 796.5,
+          "height": 511
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1371.5,
+          "height": 2325.0625
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3696.5625,
+          "height": 1864.671875
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 5625.234375,
+          "height": 746.671875
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 6435.90625,
+          "height": 1371
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 7870.90625,
+          "height": 1163.859375
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 9098.765625,
+          "height": 1583.359375
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 10746.125,
+          "height": 2736.75
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 13546.875,
+          "height": 1023
+        }
+      ]
+    },
+    {
+      "id": "webkit-desktop",
+      "browserVersion": "26.5",
+      "viewport": {
+        "width": 1448,
+        "height": 1000
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 1071,
+          "height": 393
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1464,
+          "height": 1807
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3271,
+          "height": 995.5
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 4381.9375,
+          "height": 509
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 4890.9375,
+          "height": 1184
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 6250.9375,
+          "height": 876
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 7188.9375,
+          "height": 1447.171875
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 8813.875,
+          "height": 1799.78125
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 10862.796875,
+          "height": 686
+        }
+      ]
+    },
+    {
+      "id": "webkit-phone",
+      "browserVersion": "26.5",
+      "viewport": {
+        "width": 390,
+        "height": 664
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 796.5,
+          "height": 511
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1371.5,
+          "height": 2325.0625
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3696.5625,
+          "height": 1864.671875
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 5625.234375,
+          "height": 746.671875
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 6435.90625,
+          "height": 1371
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 7870.90625,
+          "height": 1163.859375
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 9098.765625,
+          "height": 1583.359375
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 10746.125,
+          "height": 2736.75
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 13546.875,
+          "height": 1023
+        }
+      ]
+    },
+    {
+      "id": "firefox-desktop",
+      "browserVersion": "153.0",
+      "viewport": {
+        "width": 1448,
+        "height": 1000
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 1071,
+          "height": 393
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1464,
+          "height": 1807
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3271,
+          "height": 995.566650390625
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 4382,
+          "height": 509
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 4891,
+          "height": 1184
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 6251,
+          "height": 876
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 7189,
+          "height": 1447.199951171875
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 8813.9833984375,
+          "height": 1799.8499755859375
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 10862.9833984375,
+          "height": 686
+        }
+      ]
+    },
+    {
+      "id": "firefox-phone",
+      "browserVersion": "153.0",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "subdirectoryReload": "passed",
+      "localAssetLinks": 14,
+      "errors": [],
+      "sections": [
+        {
+          "class": "obayashi-problem",
+          "y": 796.5,
+          "height": 511
+        },
+        {
+          "class": "obayashi-solution",
+          "y": 1371.5,
+          "height": 2325.083251953125
+        },
+        {
+          "class": "obayashi-research",
+          "y": 3696.583251953125,
+          "height": 1864.683349609375
+        },
+        {
+          "class": "obayashi-audit",
+          "y": 5625.2666015625,
+          "height": 746.683349609375
+        },
+        {
+          "class": "obayashi-direction obayashi-dark",
+          "y": 6435.9501953125,
+          "height": 1371
+        },
+        {
+          "class": "obayashi-markets",
+          "y": 7870.9501953125,
+          "height": 1163.86669921875
+        },
+        {
+          "class": "obayashi-homepage",
+          "y": 9098.81640625,
+          "height": 1583.36669921875
+        },
+        {
+          "class": "obayashi-careers-redesign",
+          "y": 10746.18359375,
+          "height": 2736.7666015625
+        },
+        {
+          "class": "obayashi-outcome obayashi-dark",
+          "y": 13546.9501953125,
+          "height": 1023
+        }
+      ]
+    }
+  ]
+}

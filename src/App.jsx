@@ -40,7 +40,7 @@ export default function App() {
         homeHref={projectSlug || isSectionPage ? siteUrl() : '#top'}
         activePage={showAbout ? 'about' : showJournalism ? 'journalism' : showVideo ? 'video' : showUX ? 'ux' : undefined}
       />
-      <main id="main" className={`page-container${showAbout ? ' page-container--about' : showJournalism ? ' page-container--features' : showVideo ? ' page-container--video' : showUX ? ' page-container--ux' : isPointly || isObayashi ? ' page-container--case-study' : ''}`} tabIndex={-1}>
+      <main id="main" className={`page-container${showAbout ? ' page-container--about' : showJournalism ? ' page-container--features' : showVideo ? ' page-container--video' : showUX ? ' page-container--ux' : isPointly || isObayashi ? ' page-container--case-study' : ''}${isObayashi ? ' page-container--obayashi' : ''}`} tabIndex={-1}>
         {showAbout ? <AboutPage site={site} /> : showJournalism || showVideo || showUX ? <Suspense fallback={<p className="case-loading" role="status">Loading page…</p>}>{showJournalism ? <JournalismPage /> : showVideo ? <VideoPage /> : <UXPage projects={projects} />}</Suspense> : projectSlug ? (
           <Suspense fallback={<p className="case-loading" role="status">Loading project…</p>}>
             <ProjectPage slug={projectSlug} onOpenImage={(image, returnFocus) => setDialog({ kind: 'image', title: image.alt, image, returnFocus })} />

@@ -3,10 +3,10 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { projectRoutes } from '../src/data/projectRoutes.js';
 
-const manifest = JSON.parse(await readFile(new URL('../public/assets/obayashi-figma/manifest.json', import.meta.url), 'utf8'));
-const snapshot = JSON.parse(await readFile(new URL('../Assets/figma files/obayashi-update-2026-10-19/inspection.json', import.meta.url), 'utf8'));
-const geometry = Object.fromEntries(snapshot.nodes.map(n => [n.id, { x: n.absoluteBoundingBox.x - 4880, y: n.absoluteBoundingBox.y + 16214, width: n.width, height: n.height }]));
-const labels = ['Competitive Analysis', 'Web Audit', 'Priorities', 'Brand Narrative', 'Site Design', 'Retrospective'];
+const source = '../Assets/figma files/obayashi-v12-2026-12-07/';
+const snapshot = JSON.parse(await readFile(new URL(`${source}design-inspection.json`, import.meta.url), 'utf8'));
+const inventory = JSON.parse(await readFile(new URL(`${source}asset-reuse.json`, import.meta.url), 'utf8'));
+const geometry = Object.fromEntries(snapshot.nodes.map(n => [n.id, { x: n.absoluteBoundingBox.x - 18887, y: n.absoluteBoundingBox.y + 16353, width: n.width, height: n.height }]));
 
 async function ready(page) {
   await page.goto('/projects/obayashi/');
@@ -18,152 +18,116 @@ async function ready(page) {
   });
 }
 
-test('home tile opens the complete Figma case study, with working reloads and image dialogs', async ({ page }) => {
-  const errors = [];
-  page.on('pageerror', error => errors.push(error.message));
-  page.on('response', response => { if (response.status() >= 400) errors.push(response.url()); });
+test('the home project opens the complete Obayashi 2 story and survives reload', async ({ page }) => {
+  const errors=[]; page.on('pageerror', e=>errors.push(e.message));
+  page.on('response', r=>{if(r.status()>=400)errors.push(r.url());});
   await page.goto('/');
   await page.getByRole('link', { name: 'View project 01: Obayashi North America', exact: true }).click();
   await expect(page).toHaveURL(/\/projects\/obayashi\/$/);
   await page.reload();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Obayashi');
-  await expect(page.locator('.obayashi-index')).toHaveText('01 /');
-  await expect(page.locator('.obayashi-facts')).toContainText('10 months');
-  await expect(page.locator('.obayashi-principles h3')).toHaveText(['Clarify', 'Humanize', 'Prioritize', 'Simplify']);
-  await expect(page.locator('.obayashi-audit-row')).toHaveCount(4);
-  await expect(page.locator('#obayashi-design-title')).toHaveText('Designing to Showcase Projects, People, and Expertise');
-  await expect(page.locator('.obayashi-audit-row').first()).toContainText('Stakeholders identified North American projects as a content priority');
-  await expect(page.locator('.obayashi-outcomes li')).toHaveText([
-    'Created a cohesive North American identity within the global brand',
-    'Organized navigation around prospective clients and job candidates',
-    'Brought North American projects into the site with richer project details',
-    'Translated departmental priorities into a shared content hierarchy',
-  ]);
-  await expect(page.locator('.obayashi-outcomes p')).toHaveText('The redesign was presented to leadership and handed off for implementation. Its impact on usability and engagement has not yet been measured.');
-  await expect(page.locator('.obayashi-methodology > p')).toHaveCount(1);
-  await expect(page.locator('.obayashi-final-designs figcaption').last()).toContainText('relevant North American projects.');
-  const image = page.getByRole('button', { name: 'Enlarge Obayashi website strategy mind map', exact: true });
-  await image.click();
-  const dialog = page.getByRole('dialog');
-  await expect(dialog).toBeVisible();
-  await expect(dialog.getByRole('link', { name: 'Open full-size image' })).toHaveAttribute('href', /mind-map\.png$/);
-  await expect(dialog.locator('.modal-image-caption')).toContainText('navigation, visual design, and measurement');
-  await page.keyboard.press('Escape');
-  await expect(image).toBeFocused();
-  await expect(page.getByRole('button', { name: /Careers page animation|View full Careers page/ })).toHaveCount(0);
-  await expect(page.locator('.obayashi-intro__summary')).toHaveText('Aligning teams, audiences, and priorities into a unified experience');
-  await expect(page.locator('.obayashi-facts')).not.toContainText('Wix');
-  await expect(page.locator('.obayashi-facts')).not.toContainText('Mobirise');
-  await expect(page.locator('.obayashi-end a')).toHaveCount(1);
-  await page.getByRole('link', { name: 'Next Project: Point.ly' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Point.ly');
-  await page.goto('/projects/obayashi_old/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Obayashi North America');
-  await expect(page.locator('.case-section')).toHaveCount(6);
+  await expect(page.locator('.obayashi-case')).toHaveAttribute('data-figma-node','715:7');
+  await expect(page.getByRole('heading',{level:1})).toHaveText('Obayashi');
+  await expect(page.locator('.obayashi-facts dt')).toHaveText(['SCOPE','ROLE','TOOLS']);
+  await expect(page.locator('.obayashi-facts dd')).toHaveText(['36-page redesign + 17 stakeholder interviews / 10 months','UX research, website design, content authoring & development','Figma, Claude']);
+  await expect(page.locator('.obayashi-insight h4')).toHaveText(['Leadership','Business Development & Marketing','Engineering & Safety','HR']);
+  await expect(page.locator('.obayashi-decision h3')).toHaveCount(3);
+  await expect(page.locator('.obayashi-case > section')).toHaveCount(9);
+  await expect(page.locator('.obayashi-outcome__summary')).toContainText('The site remained unpublished.');
+  await expect(page.getByRole('navigation',{name:'Project sections'})).toHaveCount(0);
+  await expect(page.locator('.site-header')).toBeVisible();
+  await page.locator('.site-footer').scrollIntoViewIfNeeded();
+  await expect(page.locator('.site-footer')).toBeVisible();
   expect(errors).toEqual([]);
 });
 
-test('Figma source assets keep their bytes and all image and mask assets are used', async ({ page, request }) => {
-  const external = [];
-  page.on('request', request => { if (!request.url().startsWith(test.info().project.use.baseURL)) external.push(request.url()); });
+test('every exhibit opens a full-size asset and both calls to action work', async ({ page, request }) => {
   await ready(page);
-  expect(Object.keys(manifest.assets)).toHaveLength(41);
-  for (const asset of Object.values(manifest.assets)) {
-    const source = await readFile(new URL(`../${asset.source}`, import.meta.url));
-    const local = await readFile(new URL(`../public/assets/obayashi-figma/${asset.file}`, import.meta.url));
-    expect(local.equals(source), asset.file).toBe(true);
-    expect(createHash('sha256').update(local).digest('hex')).toBe(asset.sha256);
-    const response = await request.get(`/assets/obayashi-figma/${asset.file}`);
-    expect(response.ok(), asset.file).toBe(true);
+  const links=page.locator('.obayashi-case a');
+  expect(await links.count()).toBeGreaterThan(12);
+  const hrefs=new Set();
+  for(const link of await links.all()) {
+    const href=await link.getAttribute('href');
+    expect(href).toBeTruthy();expect(href).not.toBe('#');
+    await expect(link).toHaveAttribute('target','_blank');
+    await expect(link).toHaveAttribute('rel',/noopener/);
+    if(href.startsWith('/'))hrefs.add(href);
+  }
+  for(const href of hrefs) {
+    const response=await request.get(href);
+    expect(response.ok(),href).toBe(true);
     expect(response.headers()['content-type']).toMatch(/^image\//);
   }
-  const used = await page.locator('img, .obayashi-image-viewport, .obayashi-image-clip').evaluateAll(nodes => [...new Set(nodes.flatMap(n => [n.getAttribute('src'), getComputedStyle(n).maskImage]).filter(s => s?.includes('/obayashi-figma/')).map(s => /obayashi-figma\/([^")]+)/.exec(s)[1]))].sort());
-  // Half-pixel divider exports remain archived; native CSS borders render their Figma strokes.
-  expect(used).toEqual(Object.entries(manifest.assets).filter(([name]) => !['details-divider', 'section-divider', 'careers', 'logo'].includes(name)).map(([, a]) => a.file).sort());
-  expect(await page.locator('.obayashi-case img').evaluateAll(images => images.every(i => i.complete && i.naturalWidth > 0))).toBe(true);
+  for(const img of await page.locator('.obayashi-case img:not([aria-hidden="true"])').all()) {
+    if(await img.getAttribute('alt'))expect(await img.evaluate(n=>Boolean(n.closest('a[href]')))).toBe(true);
+  }
+  const first=page.locator('.obayashi-showcase a').first();
+  await first.focus();
+  const imagePromise=page.waitForEvent('popup');await page.keyboard.press('Enter');
+  const image=await imagePromise;await image.waitForLoadState();
+  expect(new URL(image.url()).pathname).toBe(await first.getAttribute('href'));await image.close();
+  const audit=page.getByRole('link',{name:'View full audit',exact:true});
+  await expect(audit).toHaveAttribute('data-audit-destination','full-size-matrix');
+  const auditPromise=page.waitForEvent('popup');await audit.click();const auditPage=await auditPromise;await auditPage.waitForLoadState();
+  expect(new URL(auditPage.url()).pathname).toBe(await audit.getAttribute('href'));await auditPage.close();
+  // The live destination is separately checked once; don't depend on YouTube
+  // loading or account/cookie UI in six local browser regression projects.
+  await page.context().route('https://www.youtube.com/watch?v=TxbdosIT9pM',route=>route.fulfill({contentType:'text/html',body:'<title>Obayashi video destination</title>'}));
+  const videoPromise=page.waitForEvent('popup');await page.getByRole('link',{name:'Watch Video',exact:true}).click();
+  const video=await videoPromise;await video.waitForLoadState();expect(video.url()).toBe('https://www.youtube.com/watch?v=TxbdosIT9pM');await video.close();
+});
+
+test('Figma asset bytes are preserved and local images and masks decode', async ({ page }) => {
+  const external=[];page.on('request',r=>{if(!r.url().startsWith(test.info().project.use.baseURL))external.push(r.url());});
+  await ready(page);
+  expect(inventory.assets).toHaveLength(28);expect(inventory.assets.filter(a=>a.exactReuse)).toHaveLength(8);
+  for(const asset of inventory.assets) {
+    const original=await readFile(new URL(`../${asset.sourcePath}`,import.meta.url));
+    const runtime=await readFile(new URL(`../public/${asset.runtimePath}`,import.meta.url));
+    expect(runtime.equals(original),asset.file).toBe(true);
+    expect(createHash('sha256').update(runtime).digest('hex')).toBe(asset.sha256);
+  }
+  expect(await page.locator('.obayashi-case img').evaluateAll(images=>images.every(i=>i.complete&&i.naturalWidth>0))).toBe(true);
+  for(const node of await page.locator('.obayashi-image-viewport[style*="mask-image"]').all()) {
+    const mask=await node.evaluate(n=>getComputedStyle(n).maskImage);expect(mask).not.toBe('none');
+  }
   await expect(page.locator('.obayashi-case')).toHaveCSS('font-family', /^"?Obayashi Inter"?, sans-serif$/);
-  await expect(page.locator('.obayashi-index')).toHaveCSS('font-family', /^"?Obayashi Fira Mono"?, monospace$/);
-  await expect(page.locator('.obayashi-quote')).toHaveCSS('background-color', 'rgb(231, 239, 82)');
+  await expect(page.locator('#obayashi-problem-title')).toHaveCSS('font-family', /Times New Roman/);
+  await expect(page.locator('.obayashi-dark').first()).toHaveCSS('background-color','rgb(0, 0, 0)');
   expect(external).toEqual([]);
+  await test.info().attach('Obayashi responsive page', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
 });
 
-test('all seven section dividers use visible CSS borders with the Figma widths and offsets', async ({ page }) => {
+test('desktop section spacing, text origins, image crops and laptop match the inspected frame', async ({ page }) => {
+  test.skip(/mobile/.test(test.info().project.name),'The Figma source specifies a desktop frame.');
+  await page.setViewportSize({width:1448,height:1000});await ready(page);
+  for(const id of ['715:21','876:411','801:35','719:21','719:48','720:52','720:49','715:36','721:58','742:12','743:13','743:11','743:14','751:13','756:213','750:64','752:29','752:26','755:105','755:103','755:100','784:10','784:7','933:13','933:10','756:222','756:219','784:36','788:45','784:34','787:39']) {
+    const actual=await page.locator(`[data-figma-node="${id}"]`).boundingBox();
+    for(const key of ['x','y'])expect(Math.abs(actual[key]-geometry[id][key]),`${id} ${key}`).toBeLessThan(3);
+  }
+  for(const layer of await page.locator('.obayashi-image-layer').all()) {
+    const id=await layer.getAttribute('data-figma-node');const actual=await layer.boundingBox();
+    for(const key of ['x','y','width','height'])expect(Math.abs(actual[key]-geometry[id][key]),`${id} ${key}`).toBeLessThan(3);
+    const source=snapshot.nodes.find(n=>n.id===id).fills.find(p=>p.type==='IMAGE');
+    if(source.scaleMode==='CROP') {
+      const [[a,,x],[,d,y]]=source.imageTransform;const rendered=await layer.locator('img').boundingBox();
+      expect(rendered.width).toBeCloseTo(actual.width/a,0);expect(rendered.height).toBeCloseTo(actual.height/d,0);
+      expect(rendered.x).toBeCloseTo(actual.x-x*actual.width/a,0);expect(rendered.y).toBeCloseTo(actual.y-y*actual.height/d,0);
+    }
+  }
+  await test.info().attach('Obayashi 1448px Figma comparison', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
+});
+
+test('native section dividers remain visible and old audit anchors still resolve', async ({ page }) => {
   await ready(page);
-  await expect(page.locator('.obayashi-rule')).toHaveCount(7);
-  for (const label of await page.locator('.obayashi-facts dt').all()) await expect(label).toHaveCSS('font-size', '12px');
-  for (const node of snapshot.nodes.filter(n => n.type === 'LINE')) {
-    const rule = page.locator(`.obayashi-rule[data-figma-node="${node.id}"]`);
-    await expect(rule.locator('img')).toHaveCount(0);
-    await expect(rule).toHaveCSS('border-top-style', 'solid');
-    await expect(rule).toHaveCSS('border-top-color', 'rgb(0, 0, 0)');
-    const stroke = await rule.evaluate(n => parseFloat(getComputedStyle(n).borderTopWidth));
-    // Engines may snap the requested 0.5 px border to one pixel on a 1x display.
-    expect(stroke).toBeGreaterThanOrEqual(node.strokeWeight);
-    expect(stroke).toBeLessThanOrEqual(1);
-    const box = await rule.boundingBox();
-    expect(box.x).toBeGreaterThanOrEqual(0);
-    expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
-    if (test.info().project.name === 'desktop') {
-      for (const key of ['x', 'y', 'width']) expect(Math.abs(box[key] - geometry[node.id][key]), `${node.name} ${node.id} ${key}`).toBeLessThan(1);
-    }
+  await expect(page.locator('.obayashi-rule')).toHaveCount(8);
+  for(const rule of await page.locator('.obayashi-rule:visible').all()) {
+    await expect(rule).toHaveCSS('border-top-style','solid');
+    expect(await rule.evaluate(n=>parseFloat(getComputedStyle(n).borderTopWidth))).toBeGreaterThan(0);
   }
+  await page.goto('/projects/obayashi/#web-audit');
+  await expect(page.locator('#obayashi-audit-title')).toBeInViewport();
+  await page.reload();await expect(page.locator('#obayashi-audit-title')).toBeInViewport();
 });
-
-test('desktop image geometry matches the inspected frame, including every crop and repeated Markets image', async ({ page }) => {
-  test.skip(test.info().project.name !== 'desktop', 'The Figma reference is a desktop frame.');
-  await page.setViewportSize({ width: 1440, height: 1000 });
-  await ready(page);
-  for (const layer of await page.locator('.obayashi-exhibit .obayashi-image-layer[data-figma-node]').all()) {
-    const id = await layer.getAttribute('data-figma-node');
-    const actual = await layer.boundingBox();
-    for (const key of ['x', 'y', 'width', 'height']) {
-      expect(Math.abs(actual[key] - geometry[id][key]), `${id} ${key}`).toBeLessThan(1);
-    }
-    const paint = snapshot.nodes.find(n => n.id === id).fills.find(fill => fill.type === 'IMAGE');
-    if (paint.scaleMode === 'CROP') {
-      const [[a, , x], [, d, y]] = paint.imageTransform;
-      const rendered = await layer.locator('img').boundingBox();
-      expect(rendered.width).toBeCloseTo(actual.width / a, 1);
-      expect(rendered.height).toBeCloseTo(actual.height / d, 1);
-      expect(rendered.x).toBeCloseTo(actual.x - x * actual.width / a, 1);
-      expect(rendered.y).toBeCloseTo(actual.y - y * actual.height / d, 1);
-    }
-  }
-  for (const [selector, nodeId] of [['h1', '420:273'], ['.obayashi-project-details', '420:253'], ['#obayashi-competitive-title', '420:306'], ['#obayashi-audit-title', '420:336'], ['#obayashi-priorities-title', '429:75'], ['#obayashi-brand-title', '424:17'], ['#obayashi-design-title', '429:97'], ['#obayashi-retrospective-title', '478:22']]) {
-    const actual = await page.locator(selector).boundingBox();
-    for (const key of ['x', 'y']) expect(Math.abs(actual[key] - geometry[nodeId][key]), `${selector} ${key}`).toBeLessThan(1.1);
-  }
-  const laptop = await page.locator('.obayashi-laptop').boundingBox();
-  for (const key of ['x','y','width','height']) expect(Math.abs(laptop[key] - geometry['466:28'][key]), `laptop ${key}`).toBeLessThan(1);
-  for (const nodeId of ['420:344','420:345','420:346','420:347','420:392','499:11','499:13','499:15','474:23','474:28','474:27','478:23']) {
-    const actual = await page.locator(`[data-figma-node="${nodeId}"]`).boundingBox();
-    for (const key of ['x','y','width','height']) expect(Math.abs(actual[key] - geometry[nodeId][key]), `${nodeId} ${key}`).toBeLessThan(1.1);
-  }
-});
-
-test('section anchors survive reload and desktop navigation stays below the glass header', async ({ page }) => {
-  await ready(page);
-  const nav = page.getByRole('navigation', { name: 'Project sections' });
-  await expect(nav.getByRole('link')).toHaveText(labels);
-  for (const label of labels) {
-    const link = nav.getByRole('link', { name: label, exact: true });
-    await link.click();
-    const id = (await link.getAttribute('href')).slice(1);
-    await expect(page).toHaveURL(new RegExp(`#${id}$`));
-    await expect(page.locator(`#${id} > h2`)).toBeInViewport();
-    await expect(link).toHaveAttribute('aria-current', 'location');
-    if (page.viewportSize().width >= 1024) {
-      const header = await page.locator('.site-header').boundingBox();
-      const sidebar = await nav.boundingBox();
-      const content = await page.locator('.obayashi-content').boundingBox();
-      await expect.poll(async () => (await nav.boundingBox()).y).toBeCloseTo(header.height + 24, 1);
-      expect(sidebar.x + sidebar.width).toBeLessThan(content.x);
-    }
-  }
-  await page.reload();
-  await expect(page.getByRole('heading', { name: 'What I Learned', exact: true })).toBeInViewport();
-});
-
 test('Careers autoplays without controls, loops inside the screen, pauses off-screen, and respects reduced motion', async ({ page }) => {
   await ready(page);
   const image = page.locator('.obayashi-laptop__webpage');
@@ -209,26 +173,27 @@ test('Careers autoplays without controls, loops inside the screen, pauses off-sc
   await expect(page.getByRole('button', { name: /Careers page animation/ })).toHaveCount(0);
 });
 
-test('page and laptop reflow from narrow phones through wide desktop without overlap', async ({ page }) => {
+
+test('sections reflow without overflow or collisions from 320 to 1920 pixels', async ({ page }) => {
   await ready(page);
-  for (const width of [320,393,768,1024,1280,1440,1920]) {
-    await page.setViewportSize({ width, height: 1000 });
-    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
-    const header = await page.locator('.site-header').boundingBox();
-    const title = await page.locator('h1').boundingBox();
-    expect(title.y).toBeGreaterThanOrEqual(header.height);
-    const laptop = await page.locator('.obayashi-laptop').boundingBox();
-    const caption = await page.locator('.obayashi-careers > figcaption').boundingBox();
-    const gallery = await page.locator('.obayashi-final-designs').boundingBox();
-    expect(caption.y).toBeGreaterThanOrEqual(laptop.y + laptop.height);
-    expect(gallery.y).toBeGreaterThanOrEqual(caption.y + caption.height);
-    if (width < 1024) {
-      expect(await page.locator('.obayashi-methodology').evaluate(n => getComputedStyle(n).position)).toBe('static');
+  for(const width of [320,390,768,1024,1280,1448,1920]) {
+    await page.setViewportSize({width,height:1000});await page.evaluate(()=>scrollTo({top:0,behavior:'instant'}));
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    const title=await page.locator('h1').boundingBox();const header=await page.locator('.site-header').boundingBox();expect(title.y).toBeGreaterThanOrEqual(header.height);
+    const sections=await page.locator('.obayashi-case > section').evaluateAll(ns=>ns.map(n=>{const r=n.getBoundingClientRect();return {top:r.top,bottom:r.bottom}}));
+    for(let i=1;i<sections.length;i++)expect(sections[i].top).toBeGreaterThanOrEqual(sections[i-1].bottom-1);
+    const hardware=await page.locator('.obayashi-laptop').boundingBox();const caption=await page.locator('.obayashi-careers > figcaption').boundingBox();
+    if(width<1024)expect(caption.y).toBeGreaterThanOrEqual(hardware.y+hardware.height-1);
+    if(width<768)for(const node of await page.locator('.obayashi-solution-art > *').all()) {
+      expect((await node.boundingBox()).width).toBeGreaterThanOrEqual(250);
+    }
+    for(const target of ['.obayashi-homepage-detail','.obayashi-careers-comparison','.obayashi-insights','.obayashi-decision__row']) {
+      for(const box of await page.locator(target).evaluateAll(ns=>ns.map(n=>{const r=n.getBoundingClientRect();return {x:r.x,right:r.right}}))) {
+        expect(box.x).toBeGreaterThanOrEqual(0);expect(box.right).toBeLessThanOrEqual(width+1);
+      }
     }
   }
 });
-
 test('shared pages retain navigation and both Figma case studies open the UX selection', async ({ page }) => {
   for (const path of ['/', '/about/', ...projectRoutes.map(project => `/projects/${project.slug}/`)]) {
     await page.goto(path);

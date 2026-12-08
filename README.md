@@ -2,7 +2,55 @@
 
 A local React + Vite portfolio built from `Design Template/KK design 1.png`, the prototype directions, and the architecture specifications. Tailwind CSS provides the base and utilities; each component owns its custom CSS. The build produces static files with no backend or external media services.
 
-## Change Hero section update version 11 — local update
+## Obayashi new case study page update version 12 — local update
+
+Version 12 implements `specs/changes/update 12.md` using the reviewed comparison and plan in `specs/changes/update-12-plan.md`. The source is [Case studies → Obayashi 2, frame 715:7](https://www.figma.com/design/wZSRbIZZXfUlrq902OXE2W/?node-id=715-7). The page now has the compact introduction, blue hero collage, Problem and Solution, stakeholder research and insights, combined audit, black Design Direction panel, separate Markets/Homepage/Careers sections, and black Outcome/reflections. The existing global navigation and footer remain in place.
+
+Eight of the 28 downloaded assets reuse exact existing files. Twenty new source assets are available under `public/assets/obayashi-v12-figma/`; native CSS paints the thin divider strokes. The original source bytes, 202-node design inspection, reference screenshot and reuse hashes are archived in `Assets/figma files/obayashi-v12-2026-12-07/`. Rebuild the runtime manifest and verify every asset with `node scripts/import-obayashi-v12.mjs`. The existing laptop hardware and Careers page still scroll upward automatically, loop, pause offscreen/in hidden tabs, and respect reduced motion.
+
+The user approved implementation despite the connector's incomplete prototype inspection. Screenshots open their full-size assets in a new tab, and Watch Video uses the existing Obayashi corporate-culture video. **The external full-audit URL is still pending:** View full audit currently opens the full-size audit matrix. Replace `audit: null` in `src/data/obayashiLinks.js` when that URL is supplied. Figma's empty Careers Before column is preserved on desktop and omitted on narrow layouts; no missing screenshot is invented. Duplicate overlapping Figma image layers are rendered once. The laptop's live Careers content intentionally replaces the static computer-screen placeholder.
+
+Validated December 7, 2026: the production build and complete six-project regression passed **433 checks**, with three intentional phone skips for the desktop Figma geometry test. After a final decorative-border correction, all **45 affected Obayashi checks** passed again, with the same three skips and no failures or flaky results. Nine final screenshots were reviewed across all three engines. Separate subdirectory/reload checks passed in all six configurations; the manifest regenerates byte-for-byte and all 41 original Obayashi assets remain unchanged. Results, browser versions, approved fallbacks and screenshot previews are recorded in `Assets/figma files/obayashi-v12-2026-12-07/validation.json`. WebKit supplies Safari-engine coverage; native Safari and physical mobile devices are not automated.
+
+To reproduce validation (the browser binaries used in this session are in `/private/tmp/kiana-playwright-browsers`):
+
+```sh
+node scripts/import-obayashi-v12.mjs
+npm run build
+PLAYWRIGHT_BROWSERS_PATH=/private/tmp/kiana-playwright-browsers npx playwright install webkit firefox
+PLAYWRIGHT_BROWSERS_PATH=/private/tmp/kiana-playwright-browsers PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --workers=2
+git diff --check
+```
+
+After successful validation, stage only this update:
+
+```sh
+cd "/Users/geoffgeorge/Developer/Kiana Portfolio"
+git add -- \
+  README.md playwright.config.js \
+  src/App.jsx src/pages/ObayashiCaseStudyPage.jsx src/pages/ObayashiCaseStudyPage.css \
+  src/components/CareersLaptop/CareersLaptop.jsx src/components/CareersLaptop/CareersLaptop.css \
+  src/data/obayashiLinks.js scripts/import-obayashi-v12.mjs \
+  public/assets/obayashi-v12-figma/ \
+  "Assets/figma files/obayashi-v12-2026-12-07/" \
+  tests/obayashi-design.spec.js tests/version4.spec.js tests/hero-animation.spec.js \
+  "specs/changes/update 12.md" specs/changes/update-12-plan.md
+git diff --cached --check
+git diff --cached --stat
+```
+
+Review the staged files, then commit and push the current `main` branch:
+
+```sh
+git commit -m "Update Obayashi case study to version 12"
+git push origin main
+```
+
+The existing remote is `https://github.com/geoffageorge/kiana-portfolio.git`. The scoped paths exclude pre-existing `.node-version` and template-image deletions, placeholder images and personal RTF files. Keep `dist/`, dependencies, browser binaries and test output untracked. No commit, push or deployment is performed by this local update.
+
+After the configured Cloudflare build finishes, open `https://www.kianageorge.com/projects/obayashi/` in Chrome, Safari and Firefox on desktop and phone. Check the new section order, image links, audit fallback, Watch Video, laptop scrolling/reduced motion, reload and shared navigation/footer. Check the home hero, Featured/UX project links, Pointly, Video, Journalism and About+Contact.
+
+## Change Hero section update version 11 — reference
 
 Version 11 implements `specs/changes/update 11.md`; the reviewed implementation plan is `specs/changes/update-11-plan.md`. The home hero now uses the six original files in `Assets/Hero 3/`: a complete centered opening ring, four expanding/fading labeled circles, their convergence and the gradient/headline reveal. It starts automatically when visible on page load, plays once and rests on its message. Reloading starts it again. The website contains no play, pause or replay controls.
 
@@ -20,7 +68,7 @@ npm run build
 PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --workers=2
 ```
 
-To commit and push version 11 after successful validation:
+Historical version 11 commands (use version 12 above for the current update):
 
 ```sh
 cd "/Users/geoffgeorge/Developer/Kiana Portfolio" &&

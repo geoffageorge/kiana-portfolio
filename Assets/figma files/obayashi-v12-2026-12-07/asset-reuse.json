@@ -1,0 +1,553 @@
+{
+  "fileKey": "wZSRbIZZXfUlrq902OXE2W",
+  "frameId": "715:7",
+  "preparedDate": "2026-12-07",
+  "downloadMethod": "curl -fL from the Figma get_design_context asset URLs",
+  "assetCount": 28,
+  "exactReuseCount": 8,
+  "newAssetCount": 20,
+  "notes": [
+    "The supplied asset-downloads.json and design-context.jsx contain 28 unique asset constants, all included here.",
+    "Original downloaded bytes are preserved. Dimensions use decoded raster metadata (sips) or SVG root attributes, not filename extensions.",
+    "Some Figma .png assets contain JPEG bytes; the format field records the true format.",
+    "Runtime paths reuse existing assets only when their complete SHA-256 matches the new download. Existing crop geometry is not reused automatically."
+  ],
+  "assets": [
+    {
+      "name": "img0Dd9Dccd134A4E0CA22B8Aca3E490A652",
+      "file": "sketches.png",
+      "downloadedFile": "img0Dd9Dccd134A4E0CA22B8Aca3E490A652.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/img0Dd9Dccd134A4E0CA22B8Aca3E490A652.png",
+      "url": "https://www.figma.com/api/mcp/asset/73550530-08aa-4da1-9926-ca323b7396b8.png",
+      "bytes": 1442264,
+      "sha256": "a7a440e7a43e4308bbc6f99c7f3401965983e457faedf363881b497e44398eb6",
+      "width": 1804,
+      "height": 872,
+      "format": "png",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/sketches.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/sketches.png"
+      ]
+    },
+    {
+      "name": "imgScreenshot202512051639131",
+      "file": "before-home-screenshot.png",
+      "downloadedFile": "imgScreenshot202512051639131.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgScreenshot202512051639131.png",
+      "url": "https://www.figma.com/api/mcp/asset/8830e7b8-421e-436e-a8ac-b74676aff0c6.png",
+      "bytes": 1291840,
+      "sha256": "8a7295437bf0813d760707eea2a800a10406d1357b68dc0439ec082c6352a65a",
+      "width": 1297,
+      "height": 2170,
+      "format": "png",
+      "svgRoot": null,
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/before-home-screenshot.png",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgHome2",
+      "file": "home-2.png",
+      "downloadedFile": "imgHome2.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgHome2.png",
+      "url": "https://www.figma.com/api/mcp/asset/5d96ccea-ecd2-4434-9f34-15ad5bb9f2ed.png",
+      "bytes": 1402843,
+      "sha256": "bfbcf4cd019dc0ebc7f4cb48ec55a5bda64e6f0d4071ac401e7dd8bb46cb3544",
+      "width": 1164,
+      "height": 3503,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/home-2.png",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgAppleIntelligenceBqi8Tl754CfmLarge2X1",
+      "file": "laptop.png",
+      "downloadedFile": "imgAppleIntelligenceBqi8Tl754CfmLarge2X1.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgAppleIntelligenceBqi8Tl754CfmLarge2X1.png",
+      "url": "https://www.figma.com/api/mcp/asset/68959df8-5fce-4dcf-bdca-c33db5715d56.png",
+      "bytes": 237302,
+      "sha256": "60f18061e69b03e492e7178c55f54e6d64533199b8bd10e3f70005283161ccf9",
+      "width": 1964,
+      "height": 1196,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/laptop.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/laptop.png"
+      ]
+    },
+    {
+      "name": "imgScreenshot20261015At80513Pm1",
+      "file": "competitive-analysis-2.png",
+      "downloadedFile": "imgScreenshot20261015At80513Pm1.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgScreenshot20261015At80513Pm1.png",
+      "url": "https://www.figma.com/api/mcp/asset/9d2b4cc9-0bbe-4aa1-b85a-9f39a58ce14e.png",
+      "bytes": 292067,
+      "sha256": "8aebfaca48b957a60b857246c1d8ccdb5120bf3c6f15040a742c4d8d224110bd",
+      "width": 1144,
+      "height": 834,
+      "format": "png",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/competitive-analysis-2.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/competitive-analysis-2.png"
+      ]
+    },
+    {
+      "name": "imgCareers1",
+      "file": "careers-imgCareers1.png",
+      "downloadedFile": "imgCareers1.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgCareers1.png",
+      "url": "https://www.figma.com/api/mcp/asset/c4d486e1-f3b2-4787-ab69-45e0297d931e.png",
+      "bytes": 2538848,
+      "sha256": "b48372fc48197f2333b7bac5d9abe5d32788a01ede814d4cc8fdd1aee432c418",
+      "width": 914,
+      "height": 4096,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/website-v4-figma/careers-imgCareers1.png",
+      "matchingPublicPaths": [
+        "public/assets/website-v4-figma/careers-imgCareers1.png"
+      ]
+    },
+    {
+      "name": "imgObayashiOurMarketsWebsiteWireframe1",
+      "file": "markets-wireframe.png",
+      "downloadedFile": "imgObayashiOurMarketsWebsiteWireframe1.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgObayashiOurMarketsWebsiteWireframe1.png",
+      "url": "https://www.figma.com/api/mcp/asset/ed17072b-10cf-4588-8e67-1e244dd65848.png",
+      "bytes": 1303000,
+      "sha256": "aa099de01f66774735f1bea3c34ae4b0b769861eb06453acb2bc20bd204cdb02",
+      "width": 895,
+      "height": 1756,
+      "format": "png",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/markets-wireframe.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/markets-wireframe.png"
+      ]
+    },
+    {
+      "name": "imgRailCopy2",
+      "file": "rail.png",
+      "downloadedFile": "imgRailCopy2.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgRailCopy2.png",
+      "url": "https://www.figma.com/api/mcp/asset/551d719e-7840-4245-a2ff-7e600744736c.png",
+      "bytes": 1355149,
+      "sha256": "669c4cc569e39e7fc5d04f7c14fa20f96f3e512279a712a44b30fca336e190f5",
+      "width": 1368,
+      "height": 2873,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/rail.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/rail.png"
+      ]
+    },
+    {
+      "name": "imgOurMarketsCopy2",
+      "file": "markets.png",
+      "downloadedFile": "imgOurMarketsCopy2.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgOurMarketsCopy2.png",
+      "url": "https://www.figma.com/api/mcp/asset/c49f7f65-1e8b-4519-908b-7f265af71b6e.png",
+      "bytes": 1624727,
+      "sha256": "4b943b5160cb3fb423199cfc569266f3e4f37390d23dd768456885707c3051cc",
+      "width": 1368,
+      "height": 2652,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/markets.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/markets.png"
+      ]
+    },
+    {
+      "name": "imgHomeCopy2",
+      "file": "home.png",
+      "downloadedFile": "imgHomeCopy2.png",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgHomeCopy2.png",
+      "url": "https://www.figma.com/api/mcp/asset/ee0b4cde-5a2e-46df-ac76-0b60d13f0bab.png",
+      "bytes": 1496173,
+      "sha256": "8ca3aa5aca7432585c9e09b732f4409f3618efa55238960cd3c6b11cb695a8d6",
+      "width": 1164,
+      "height": 3503,
+      "format": "jpeg",
+      "svgRoot": null,
+      "exactReuse": true,
+      "runtimePath": "assets/obayashi-figma/home.png",
+      "matchingPublicPaths": [
+        "public/assets/obayashi-figma/home.png"
+      ]
+    },
+    {
+      "name": "img0Dd9Dccd134A4E0CA22B8Aca3E490A651",
+      "file": "wireframe-sketch-mask.svg",
+      "downloadedFile": "img0Dd9Dccd134A4E0CA22B8Aca3E490A651.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/img0Dd9Dccd134A4E0CA22B8Aca3E490A651.svg",
+      "url": "https://www.figma.com/api/mcp/asset/9f3d1bee-ad89-4032-93af-966dae74f007.svg",
+      "bytes": 268,
+      "sha256": "0a8fdb51bcfc8eb0aad61428b1b8a616f70c04b41fdb80939bac865c786f7837",
+      "width": 217.238,
+      "height": 360.734,
+      "format": "svg",
+      "svgRoot": {
+        "width": "217.238",
+        "height": "360.734",
+        "viewBox": "0 0 217.238 360.734"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/wireframe-sketch-mask.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgRectangle184",
+      "file": "rectangle-184.svg",
+      "downloadedFile": "imgRectangle184.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgRectangle184.svg",
+      "url": "https://www.figma.com/api/mcp/asset/1d376200-a431-48bc-8e90-20d3b4131ff9.svg",
+      "bytes": 789,
+      "sha256": "18309e7fb3b111bc7ae16186ceef72e5b74e52abb93f59185eb51b9c727298bc",
+      "width": 167.182,
+      "height": 36.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "167.182",
+        "height": "36",
+        "viewBox": "0 0 167.182 36"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/rectangle-184.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgRectangle185",
+      "file": "rectangle-185.svg",
+      "downloadedFile": "imgRectangle185.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgRectangle185.svg",
+      "url": "https://www.figma.com/api/mcp/asset/39e49c54-d182-4419-ab05-e2a234840c9c.svg",
+      "bytes": 789,
+      "sha256": "62816e20e683aea3439b20c11f3338371ea9437db5411ec7de2e1481be76a484",
+      "width": 146.271,
+      "height": 36.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "146.271",
+        "height": "36",
+        "viewBox": "0 0 146.271 36"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/rectangle-185.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgHome1",
+      "file": "home-1-mask.svg",
+      "downloadedFile": "imgHome1.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgHome1.svg",
+      "url": "https://www.figma.com/api/mcp/asset/eccbb398-9b96-4139-9f43-e3d8f84160c0.svg",
+      "bytes": 301,
+      "sha256": "e52e711a04fac54314944e05e0eb3f2dd10d582ac795d33cb3f97718825c9a7f",
+      "width": 231.383,
+      "height": 140.823,
+      "format": "svg",
+      "svgRoot": {
+        "width": "231.383",
+        "height": "140.823",
+        "viewBox": "0 0 231.383 140.823"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/home-1-mask.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine85",
+      "file": "line-85.svg",
+      "downloadedFile": "imgLine85.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine85.svg",
+      "url": "https://www.figma.com/api/mcp/asset/7ccc480c-7f46-4046-a87d-3572f5d4ca5f.svg",
+      "bytes": 241,
+      "sha256": "accaf1a4cc6d5755e2d7fdd5f306bb01f52b4a544562152617d64aafd214f3db",
+      "width": 1206.0,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "1206",
+        "height": "1",
+        "viewBox": "0 0 1206 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-85.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine95",
+      "file": "line-95.svg",
+      "downloadedFile": "imgLine95.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine95.svg",
+      "url": "https://www.figma.com/api/mcp/asset/15cb80d9-91fb-463b-bc38-11f01236a587.svg",
+      "bytes": 250,
+      "sha256": "f071383b50b1852c6686d34cb72edeef4e99149b03698f539ab003202910e30c",
+      "width": 1191.82,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "1191.82",
+        "height": "1",
+        "viewBox": "0 0 1191.82 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-95.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine96",
+      "file": "line-96.svg",
+      "downloadedFile": "imgLine96.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine96.svg",
+      "url": "https://www.figma.com/api/mcp/asset/e92c10d1-4c06-4849-92ef-286b0b0eaffd.svg",
+      "bytes": 241,
+      "sha256": "97c10b2f212daf5fd3a0839130e5caddb7212e4f5c4661aef8d3dbfa126fbc0d",
+      "width": 1208.0,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "1208",
+        "height": "1",
+        "viewBox": "0 0 1208 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-96.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine87",
+      "file": "line-87.svg",
+      "downloadedFile": "imgLine87.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine87.svg",
+      "url": "https://www.figma.com/api/mcp/asset/8bdb920a-b778-435b-82d4-2c809bf8c2b9.svg",
+      "bytes": 238,
+      "sha256": "b56bb4f3582a2545d1b2a8f06d0b4e31931b6db794d8cfa96710eee52e8195f3",
+      "width": 785.0,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "785",
+        "height": "1",
+        "viewBox": "0 0 785 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-87.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine92",
+      "file": "line-92.svg",
+      "downloadedFile": "imgLine92.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine92.svg",
+      "url": "https://www.figma.com/api/mcp/asset/b517bc05-322a-4246-811c-e2cab6f0b5b8.svg",
+      "bytes": 238,
+      "sha256": "5b4b2479e8423c2ec6f536c091e64ce06f5c81a376f2b6a457309926d43244e5",
+      "width": 145.0,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "145",
+        "height": "1",
+        "viewBox": "0 0 145 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-92.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgLine94",
+      "file": "line-94.svg",
+      "downloadedFile": "imgLine94.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgLine94.svg",
+      "url": "https://www.figma.com/api/mcp/asset/c63a674f-6d2b-48fa-8316-d5e48ca355fc.svg",
+      "bytes": 238,
+      "sha256": "ab850fe0398809c89c298763805c14d61e98c0176eb105e14881160dc094cd3a",
+      "width": 191.0,
+      "height": 1.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "191",
+        "height": "1",
+        "viewBox": "0 0 191 1"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/line-94.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgGroup163",
+      "file": "group-163-icon.svg",
+      "downloadedFile": "imgGroup163.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgGroup163.svg",
+      "url": "https://www.figma.com/api/mcp/asset/e102daca-c74b-46eb-804d-64e01920a78d.svg",
+      "bytes": 2197,
+      "sha256": "0d965d35eda373a6c763f30ddf25a062be511bc7d8c676a6e111c14396b9292e",
+      "width": 28.7813,
+      "height": 24.5849,
+      "format": "svg",
+      "svgRoot": {
+        "width": "28.7813",
+        "height": "24.5849",
+        "viewBox": "0 0 28.7813 24.5849"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/group-163-icon.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgGroup181",
+      "file": "group-181-icon.svg",
+      "downloadedFile": "imgGroup181.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgGroup181.svg",
+      "url": "https://www.figma.com/api/mcp/asset/887e6982-5c24-4e53-9a89-209f86edead2.svg",
+      "bytes": 1033,
+      "sha256": "ec9edf12d79a687b67738c36e5ed248fecfbae3eb230d924f5f5f4dcff6b804b",
+      "width": 23.2948,
+      "height": 26.5581,
+      "format": "svg",
+      "svgRoot": {
+        "width": "23.2948",
+        "height": "26.5581",
+        "viewBox": "0 0 23.2948 26.5581"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/group-181-icon.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgGroup162",
+      "file": "group-162-icon.svg",
+      "downloadedFile": "imgGroup162.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgGroup162.svg",
+      "url": "https://www.figma.com/api/mcp/asset/4dd97504-db2a-4e5e-aec6-bc4f5c161c94.svg",
+      "bytes": 1197,
+      "sha256": "5e8789309551a5b08cb06cef2f5bbad6892ab46ba5e10a7e49f92dce1f992e36",
+      "width": 28.7829,
+      "height": 24.4279,
+      "format": "svg",
+      "svgRoot": {
+        "width": "28.7829",
+        "height": "24.4279",
+        "viewBox": "0 0 28.7829 24.4279"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/group-162-icon.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgGroup180",
+      "file": "group-180-icon.svg",
+      "downloadedFile": "imgGroup180.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgGroup180.svg",
+      "url": "https://www.figma.com/api/mcp/asset/2f422c6c-7c20-4a08-b0dd-1248bce69bed.svg",
+      "bytes": 519,
+      "sha256": "b1fcc87cb17ec6a387f9f4a04f381c33c75d0329fc15715df3fa9b9c9116c9fc",
+      "width": 9.26631,
+      "height": 8.74868,
+      "format": "svg",
+      "svgRoot": {
+        "width": "9.26631",
+        "height": "8.74868",
+        "viewBox": "0 0 9.26631 8.74868"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/group-180-icon.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgGroup182",
+      "file": "group-182-icon.svg",
+      "downloadedFile": "imgGroup182.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgGroup182.svg",
+      "url": "https://www.figma.com/api/mcp/asset/9b60a8d9-e3a6-4d2f-8805-5a079f13e09a.svg",
+      "bytes": 897,
+      "sha256": "a16b853e9f0ee630f2e59485b56109210d7416909dc1aedcdb698d7b474e98ae",
+      "width": 23.2945,
+      "height": 24.6831,
+      "format": "svg",
+      "svgRoot": {
+        "width": "23.2945",
+        "height": "24.6831",
+        "viewBox": "0 0 23.2945 24.6831"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/group-182-icon.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgRectangle95",
+      "file": "rectangle-95-hero-background.svg",
+      "downloadedFile": "imgRectangle95.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgRectangle95.svg",
+      "url": "https://www.figma.com/api/mcp/asset/553efcc8-1e18-4438-b5c5-a7adf3a392b3.svg",
+      "bytes": 364,
+      "sha256": "a058459f83b3f55f784f437d7a80d1d5bcfea0c65213eb81e6af79fc33524cf6",
+      "width": 1204.0,
+      "height": 562.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "1204",
+        "height": "562",
+        "viewBox": "0 0 1204 562"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/rectangle-95-hero-background.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgOurMarketsCopy1",
+      "file": "our-markets-copy-1-mask.svg",
+      "downloadedFile": "imgOurMarketsCopy1.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgOurMarketsCopy1.svg",
+      "url": "https://www.figma.com/api/mcp/asset/9682ef32-1cdd-4f2b-bb60-a18c76326e17.svg",
+      "bytes": 247,
+      "sha256": "d42a221fd2dab70b8bb0f8f5664933d78f6880beb497a99046b81870c32b199d",
+      "width": 1090.0,
+      "height": 562.0,
+      "format": "svg",
+      "svgRoot": {
+        "width": "1090",
+        "height": "562",
+        "viewBox": "0 0 1090 562"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/our-markets-copy-1-mask.svg",
+      "matchingPublicPaths": []
+    },
+    {
+      "name": "imgHomeCopy3",
+      "file": "home-copy-3-mask.svg",
+      "downloadedFile": "imgHomeCopy3.svg",
+      "sourcePath": "Assets/figma files/obayashi-v12-2026-12-07/assets/imgHomeCopy3.svg",
+      "url": "https://www.figma.com/api/mcp/asset/a2437a82-80fa-4b28-aec8-02649146ad21.svg",
+      "bytes": 265,
+      "sha256": "f4e33e566e493c1b5eeb157185fb4f878f063393df69a70e3a14963dceacfefa",
+      "width": 420.524,
+      "height": 1253.6,
+      "format": "svg",
+      "svgRoot": {
+        "width": "420.524",
+        "height": "1253.6",
+        "viewBox": "0 0 420.524 1253.6"
+      },
+      "exactReuse": false,
+      "runtimePath": "assets/obayashi-v12-figma/home-copy-3-mask.svg",
+      "matchingPublicPaths": []
+    }
+  ]
+}

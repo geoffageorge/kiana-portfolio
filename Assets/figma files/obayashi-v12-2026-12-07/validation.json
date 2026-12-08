@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "status": "passed with approved media fallbacks",
+  "build": "npm run build passed after the final CSS correction",
+  "syntax": "Importer and link configuration passed node --check",
+  "diffCheck": "git diff --check passed",
+  "fullRegression": {
+    "command": "PLAYWRIGHT_BROWSERS_PATH=/private/tmp/kiana-playwright-browsers PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --workers=2",
+    "stats": {
+      "startTime": "2026-12-08T02:43:48.345Z",
+      "duration": 463644.276,
+      "expected": 433,
+      "skipped": 3,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "projects": {
+      "desktop": {
+        "passed": 76
+      },
+      "mobile": {
+        "passed": 75,
+        "skipped": 1
+      },
+      "safari-webkit": {
+        "passed": 71
+      },
+      "safari-mobile": {
+        "passed": 70,
+        "skipped": 1
+      },
+      "firefox": {
+        "passed": 71
+      },
+      "firefox-mobile": {
+        "passed": 70,
+        "skipped": 1
+      }
+    }
+  },
+  "finalAffectedRegression": {
+    "reason": "Final screenshot review found the new border pseudo-element attached to a flow-positioned image link, causing it to border the entire phone illustration group. Confined borders to the positioned image viewport, matched the homepage 1px border, and removed a duplicate table rule on narrow screens. No other runtime changes followed the full regression.",
+    "command": "PLAYWRIGHT_BROWSERS_PATH=/private/tmp/kiana-playwright-browsers PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test tests/obayashi-design.spec.js --workers=2",
+    "stats": {
+      "startTime": "2026-12-08T02:52:14.840Z",
+      "duration": 58973.22,
+      "expected": 45,
+      "skipped": 3,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "skips": "The desktop Figma geometry test is intentionally skipped in the three phone projects.",
+  "browsers": {
+    "chrome-desktop": "158.0.8127.108",
+    "chrome-phone": "158.0.8127.108",
+    "webkit-desktop": "26.5",
+    "webkit-phone": "26.5",
+    "firefox-desktop": "153.0",
+    "firefox-phone": "153.0"
+  },
+  "checks": [
+    "Section ordering, exact facts and Figma copy",
+    "Desktop section/text origins and image dimensions/crops within 3 CSS pixels of the independent source at 1448px in all three engines",
+    "All image assets decode and preserve original hashes; eight exact existing asset reuses",
+    "Full-size image links, audit fallback, video destination, keyboard/new-tab interaction and noopener",
+    "Laptop upward motion, looping, screen containment, offscreen pause and reduced motion",
+    "No horizontal overflow at 320, 390, 768, 1024, 1280, 1448 and 1920px; readable single-column phone annotations",
+    "Shared header/footer, other portfolio pages, home hero and existing navigation",
+    "Direct loads, reloads and portfolio subdirectory paths in all six browser configurations"
+  ],
+  "assetIntegrity": {
+    "downloadedAssets": 28,
+    "exactReuses": 8,
+    "newAssets": 20,
+    "unchangedOriginalObayashiAssets": 41,
+    "manifestRegeneration": "byte-identical"
+  },
+  "visualReview": {
+    "finalScreenshotAttachments": 9,
+    "reviewed": "Desktop and phone screenshots across Chrome, WebKit and Firefox; compared section layouts/crops with the Figma reference. Final phone border correction visually confirmed.",
+    "previews": [
+      "validation-desktop-preview.jpg",
+      "validation-phone-preview.jpg"
+    ]
+  },
+  "limitations": [
+    "Prototype settings could not be fully enumerated; the user approved the inspected design and fallback media behavior.",
+    "The external full-audit URL is pending. The CTA opens the full-size audit matrix until supplied.",
+    "The empty Careers Before column reflects the Figma source and is omitted on narrow screens.",
+    "WebKit supplies Safari-engine automation. Native Safari and physical mobile devices were not automated.",
+    "The external video returned HTTP 200 and OK player metadata; it was not watched end to end."
+  ],
+  "runtimeSha256": {
+    "src/App.jsx": "1c49891d8a7ee396fb3c9fb88414d8041f37dd2b71ef17273b18ed9a5ea57619",
+    "src/pages/ObayashiCaseStudyPage.jsx": "9096c8b8505ea8be04c26dd611a3cd22315b7e55063e4e56e22f663d10d6c38c",
+    "src/pages/ObayashiCaseStudyPage.css": "457b88ede25381f2ed93b18392c39e864783cb7b6b5f47ec677f85d97d9b4bb8",
+    "src/components/CareersLaptop/CareersLaptop.jsx": "e4715d0d0be88e994866d4e36180f590251f51e8d65c6001eb6c73332cdb35a7",
+    "src/components/CareersLaptop/CareersLaptop.css": "a0e8c98383ce0ce342837d863c36b1d74a5487dd3297c2a74f6d4ebd1fc63dae",
+    "src/data/obayashiLinks.js": "599aeb2f4325863c33f5e0b1eaee304ae1236756a93b0677515323b38310b53d",
+    "scripts/import-obayashi-v12.mjs": "927f47790b79f8b4bb5c8e0ea91ff44ac99dfefe3d696d5721bedb070feffb1f",
+    "public/assets/obayashi-v12-figma/manifest.json": "882641ade4fbe95ff58f3a20d405bb313561278ff52ba56ad06cb9c22160bfee"
+  },
+  "git": "No commit, push or deployment performed; unrelated pre-existing changes excluded from staging directions."
+}

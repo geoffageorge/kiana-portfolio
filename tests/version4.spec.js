@@ -70,9 +70,10 @@ test('Careers 2 scrolls automatically inside the laptop, loops, and respects red
   const image=figure.locator('.obayashi-laptop__webpage');
   await expect(image).toHaveAttribute('src',`/${manifest.assets.careers.imgCareers1.path}`);
   await expect(image).toHaveAttribute('data-figma-node','555:30');
-  await expect(figure.locator('button,a')).toHaveCount(0);
-  await expect(page.locator('.obayashi-facts dd').last()).toHaveText('Figma\nClaude');
-  await expect(page.locator('.obayashi-facts dd').nth(2)).toHaveText('Project Lead\nUX research\nProduct Strategy\nInterface Design\nVisual Identity');
+  await expect(figure.locator('button')).toHaveCount(0);
+  await expect(figure.locator('a')).toHaveAttribute('href',`/${manifest.assets.careers.imgCareers1.path}`);
+  await expect(page.locator('.obayashi-facts dd').last()).toHaveText('Figma, Claude');
+  await expect(page.locator('.obayashi-facts dd').nth(1)).toHaveText('UX research, website design, content authoring & development');
   const facts = page.locator('.obayashi-facts dd');
   const typography = await facts.evaluateAll(nodes => nodes.map(node => {
     const style = getComputedStyle(node);
@@ -105,14 +106,15 @@ test('Careers 2 scrolls automatically inside the laptop, loops, and respects red
 });
 
 test('both case studies paint all native dividers and the updated Pointly research assets',async({page})=>{
-  for(const [slug,count] of [['obayashi',7],['pointly',5]]) {
+  for(const [slug,count] of [['obayashi',8],['pointly',5]]) {
     await ready(page,`/projects/${slug}/`);
     const rules=page.locator(`.${slug}-rule`);
     await expect(rules).toHaveCount(count);
     for(const rule of await rules.all()) {
       await expect(rule.locator('img')).toHaveCount(0);
       await expect(rule).toHaveCSS('border-top-style','solid');
-      await expect(rule).toHaveCSS('border-top-color','rgb(0, 0, 0)');
+      const onDarkPanel = await rule.evaluate(n=>Boolean(n.closest('.obayashi-direction')));
+      await expect(rule).toHaveCSS('border-top-color',onDarkPanel?'rgb(96, 103, 108)':'rgb(0, 0, 0)');
       expect(await rule.evaluate(n=>parseFloat(getComputedStyle(n).borderTopWidth)*devicePixelRatio)).toBeGreaterThanOrEqual(.999);
     }
   }

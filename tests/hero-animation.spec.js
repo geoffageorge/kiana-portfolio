@@ -118,10 +118,9 @@ test('page background and sticky navigation work on home, UX and project pages',
     const header=await page.locator('.site-header').boundingBox();
     expect(header.y).toBeCloseTo(0);
     await expect(page.getByRole('navigation', { name:'Main navigation' })).toBeInViewport();
-    if (path.startsWith('/projects/')) {
-      const obayashi=path==='/projects/obayashi/';
-      await page.getByRole('navigation', { name:'Project sections' }).getByRole('link', {name:obayashi?'Web Audit':/Research/}).click();
-      await expect.poll(()=>page.locator(obayashi?'#web-audit':'#research').evaluate(n=>n.getBoundingClientRect().top>=document.querySelector('.site-header').getBoundingClientRect().bottom)).toBe(true);
+    if (path.startsWith('/projects/') && path !== '/projects/obayashi/') {
+      await page.getByRole('navigation', { name:'Project sections' }).getByRole('link', {name:/Research/}).click();
+      await expect.poll(()=>page.locator('#research').evaluate(n=>n.getBoundingClientRect().top>=document.querySelector('.site-header').getBoundingClientRect().bottom)).toBe(true);
     } else {
       await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'UX',exact:true}).click();
       await expect(page).toHaveURL(/\/ux\/$/);

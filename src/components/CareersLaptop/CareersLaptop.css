@@ -1,0 +1,21 @@
+.obayashi-laptop { position: relative; display: block; width: 100%; aspect-ratio: 805 / 490; }
+.obayashi-laptop__hardware { width: 100%; height: 100%; object-fit: fill; }
+.obayashi-laptop__screen { position: absolute; left: 9.1649695%; top: 3.0936455%; width: 81.6700611%; height: 86.8729097%; overflow: hidden; border-radius: 2% 2% 0 0 / 3% 3% 0 0; background: #fff; clip-path: polygon(0 0,44.7% 0,44.7% 2%,45.2% 3%,54.8% 3%,55.3% 2%,55.3% 0,100% 0,100% 100%,0 100%); }
+.obayashi-laptop__toolbar { position: absolute; inset: 0 0 auto; height: 7%; background: #eef0f2; border-bottom: 1px solid #d9dde0; }
+.obayashi-laptop__dots { display: flex; align-items: center; gap: 3px; position: absolute; left: 2%; bottom: 22%; }
+.obayashi-laptop__dots i { width: 5px; height: 5px; border-radius: 50%; background: #ff6058; }
+.obayashi-laptop__dots i:nth-child(2) { background: #ffbd2e; }
+.obayashi-laptop__dots i:nth-child(3) { background: #28c840; }
+.obayashi-laptop__address { display: grid; place-items: center; position: absolute; left: 20%; bottom: 8%; width: 60%; height: 48%; border-radius: 3px; background: white; color: #59636b; font: 400 clamp(3px,.55vw,8px)/1 Arial,sans-serif; }
+.obayashi-laptop__viewport { position: absolute; inset: 7% 0 0; overflow: hidden; background: white; --careers-travel: 0px; }
+.obayashi-laptop__webpage { width: 100%; height: auto; max-width: none; will-change: transform; animation: obayashi-careers-scroll 48s linear infinite; }
+@keyframes obayashi-careers-scroll {
+  0%, 6% { transform: translateY(0); opacity: 1; }
+  88%, 94% { transform: translateY(calc(-1 * var(--careers-travel))); opacity: 1; }
+  96% { transform: translateY(calc(-1 * var(--careers-travel))); opacity: 0; }
+  97% { transform: translateY(0); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 767px) { .obayashi-laptop__dots { gap: 2px; } .obayashi-laptop__dots i { width: 3px; height: 3px; } }
+@media (prefers-reduced-motion: reduce) { .obayashi-laptop__webpage { animation: none; transform: none; will-change: auto; } }
