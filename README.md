@@ -2,7 +2,15 @@
 
 A local React + Vite portfolio built from `Design Template/KK design 1.png`, the prototype directions, and the architecture specifications. Tailwind CSS provides the base and utilities; each component owns its custom CSS. The build produces static files with no backend or external media services.
 
-## Obayashi new case study page update version 12 — local update
+## Obayashi and global navigation update version 13
+
+The December 8, 2026 user-approved [Obayashi 2 revision](https://www.figma.com/design/wZSRbIZZXfUlrq902OXE2W/?node-id=715-7) updates the global header to the same 40 × 27 logo, 14px Fira Mono menu/name, revised spacing, and `ABOUT + CONTACT` label on every route. Obayashi follows the revised colors, image masks, text and section spacing, with Homepage before Markets and Careers. The approved Markets caption alignment is included. Its final black Outcome panel is now the page ending: only Obayashi omits the shared footer. “View full audit” opens the Google Sheet linked in Figma.
+
+Source inspection, original exports, exact asset reuse, approved adaptations and validation are recorded in `Assets/figma files/obayashi-v13-2026-12-08/`. Nineteen of thirty reference assets reuse prior files unchanged. Regenerate the runtime manifest with `node scripts/import-obayashi-v13.mjs`; build with `npm run build`; run the production regression with `PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --workers=6`. The configured GitHub `main` branch continues to trigger the existing Cloudflare deployment.
+
+Validated December 8, 2026: production build passed; **451 unique checks passed**, with three intentional phone skips for desktop-only geometry. All six browser configurations passed the final global-header check. Desktop and phone screenshots were reviewed in Chrome, WebKit and Firefox; details and previews are in the revision archive.
+
+## Obayashi new case study page update version 12 — historical baseline
 
 Version 12 implements `specs/changes/update 12.md` using the reviewed comparison and plan in `specs/changes/update-12-plan.md`. The source is [Case studies → Obayashi 2, frame 715:7](https://www.figma.com/design/wZSRbIZZXfUlrq902OXE2W/?node-id=715-7). The page now has the compact introduction, blue hero collage, Problem and Solution, stakeholder research and insights, combined audit, black Design Direction panel, separate Markets/Homepage/Careers sections, and black Outcome/reflections. The existing global navigation and footer remain in place.
 

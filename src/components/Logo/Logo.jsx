@@ -3,6 +3,6 @@ import './Logo.css';
 
 export default function Logo({ className = '' }) {
   return (
-    <img className={`brand-logo ${className}`} src={assetUrl('brand/ki-logo-v4.svg')} width="54" height="36" alt="" aria-hidden="true" />
+    <img className={`brand-logo ${className}`} src={assetUrl('obayashi-v13-figma/imgLogo2.svg')} width="40" height="27" alt="" aria-hidden="true" data-figma-node="1005:8" />
   );
 }

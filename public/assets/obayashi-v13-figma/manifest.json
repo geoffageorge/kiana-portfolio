@@ -1,0 +1,3479 @@
+{
+  "frameId": "715:7",
+  "nodes": {
+    "715:7": {
+      "x": 0,
+      "y": 0,
+      "width": 1448,
+      "height": 11880
+    },
+    "755:105": {
+      "x": -17,
+      "y": 5006,
+      "width": 1462,
+      "height": 1184
+    },
+    "784:36": {
+      "x": 0,
+      "y": 11072,
+      "width": 1454,
+      "height": 808
+    },
+    "719:48": {
+      "x": 121,
+      "y": 1131,
+      "width": 537,
+      "height": 67,
+      "text": "Obayashi’s North American website \nundersold their scale and expertise",
+      "segments": [
+        [
+          "Obayashi’s North American website \nundersold their scale and expertise",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "876:411": {
+      "x": 736,
+      "y": 217,
+      "width": 539,
+      "height": 68,
+      "text": "Redesigning how Obayashi presents its \nNorth American business online",
+      "segments": [
+        [
+          "Redesigning how Obayashi presents its \nNorth American business online",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "720:49": {
+      "x": 121,
+      "y": 1486,
+      "width": 546,
+      "height": 102,
+      "text": "I redesigned the site’s visual style, \nnavigation, and content around Obayashi’s North American work and people",
+      "segments": [
+        [
+          "I redesigned the site’s visual style, \nnavigation, and content around Obayashi’s North American work and people",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "784:31": {
+      "x": 120,
+      "y": 11340,
+      "width": 407,
+      "height": 67,
+      "text": "The team that controls deployment shapes the launch decision",
+      "segments": [
+        [
+          "The team that controls deployment shapes the launch decision",
+          400,
+          "#ffffff"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#ffffff",
+        "textAlign": "left"
+      }
+    },
+    "787:39": {
+      "x": 734,
+      "y": 11340,
+      "width": 500,
+      "height": 33,
+      "text": "Agree on what counts as ready to launch",
+      "segments": [
+        [
+          "Agree on what counts as ready to launch",
+          400,
+          "#ffffff"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#ffffff",
+        "textAlign": "left"
+      }
+    },
+    "755:100": {
+      "x": 334,
+      "y": 5157,
+      "width": 785,
+      "height": 71,
+      "text": "Translating research into a clearer structure, \nstronger evidence, and a human brand story",
+      "segments": [
+        [
+          "Translating research into a clearer structure, \nstronger evidence, and a human brand story",
+          400,
+          "#ffffff"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#ffffff",
+        "textAlign": "left"
+      }
+    },
+    "742:12": {
+      "x": 122,
+      "y": 3287,
+      "width": 470,
+      "height": 25,
+      "text": "Methodology",
+      "segments": [
+        [
+          "Methodology",
+          700,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 24,
+        "fontWeight": 700,
+        "lineHeight": "1.0499999523162842",
+        "letterSpacing": "-0.02em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "721:60": {
+      "x": 736,
+      "y": 1261,
+      "width": 565,
+      "height": 48,
+      "text": "Expertise was hard to evaluate. Project and technology links sent visitors to the global site and project details were very limited.",
+      "segments": [
+        [
+          "Expertise was hard to evaluate.",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          400,
+          "#282c31"
+        ],
+        [
+          "Project and technology links sent visitors to the global site and project details were very limited.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "876:408": {
+      "x": 736,
+      "y": 1324,
+      "width": 550,
+      "height": 48,
+      "text": "Careers led straight to job listings. Candidates were unable to gain insight into the culture, benefits, or opportunities to grow.",
+      "segments": [
+        [
+          "Careers led straight to job listings.",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          700,
+          "#545454"
+        ],
+        [
+          "Candidates were unable to gain insight into the culture, benefits, or opportunities to grow.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "721:63": {
+      "x": 736,
+      "y": 1198,
+      "width": 550,
+      "height": 48,
+      "text": "Regional identity was unclear. The homepage and About page emphasized the global company, leaving the North American team’s role unclear.",
+      "segments": [
+        [
+          "Regional identity was unclear. ",
+          700,
+          "#282c31"
+        ],
+        [
+          "The homepage and About page emphasized the global company, leaving the North American team’s role unclear.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "722:72": {
+      "x": 736,
+      "y": 1136,
+      "width": 574,
+      "height": 47,
+      "text": "Obayashi is a Japan-headquartered construction group generating approximately US$16 billion in global annual revenue.",
+      "segments": [
+        [
+          "Obayashi is a Japan-headquartered construction group generating approximately US$16 billion in global annual revenue.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "784:32": {
+      "x": 120,
+      "y": 11427,
+      "width": 542,
+      "height": 144,
+      "text": "My manager and I met with several members of IT early in the project, and they agreed the build plan and platform was suitable. When questions arose about whether the handoff was complete, I saw how difficult it was for people outside IT to verify what was still needed. The team responsible for deployment also shaped what everyone else understood about whether the site was ready to go live.",
+      "segments": [
+        [
+          "My manager and I met with several members of IT early in the project, and they agreed the build plan and platform was suitable. When questions arose about whether the handoff was complete, I saw how difficult it was for people outside IT to verify what was still needed. The team responsible for deployment also shaped what everyone else understood about whether the site was ready to go live.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "788:44": {
+      "x": 120,
+      "y": 11213,
+      "width": 1011,
+      "height": 48,
+      "text": "I completed and handed off a 36-page redesign with a new homepage, reusable market pages, regional project case studies, and a dedicated Careers experience. The site remained unpublished.",
+      "segments": [
+        [
+          "I completed and handed off a 36-page redesign with a new homepage, reusable market pages, regional project case studies, and a dedicated Careers experience. The site remained unpublished.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "787:38": {
+      "x": 734,
+      "y": 11393,
+      "width": 542,
+      "height": 96,
+      "text": "Next time, I’d work with IT and the project sponsor to document what needs to happen before launch, who owns each step, and how we’ll confirm it’s complete. Before handoff, I’d meet with both of them to walk through the checklist together while there’s still time to resolve any open issues.",
+      "segments": [
+        [
+          "Next time, I’d work with IT and the project sponsor to document what needs to happen before launch, who owns each step, and how we’ll confirm it’s complete. Before handoff, I’d meet with both of them to walk through the checklist together while there’s still time to resolve any open issues.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:101": {
+      "x": 334,
+      "y": 5250,
+      "width": 724,
+      "height": 71,
+      "text": "These three decisions guided the site’s information architecture, page content, and visual storytelling:",
+      "segments": [
+        [
+          "These three decisions guided the site’s information architecture, page content, and visual storytelling:",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "738:19": {
+      "x": 733,
+      "y": 2402,
+      "width": 342,
+      "height": 48,
+      "text": "Detailed Case Studies presented \ndetailed evaluative information",
+      "segments": [
+        [
+          "Detailed Case Studies",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          400,
+          "#282c31"
+        ],
+        [
+          "presented \ndetailed evaluative information",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "738:20": {
+      "x": 121,
+      "y": 1734,
+      "width": 254,
+      "height": 72,
+      "text": "Sliding panel on\nhomepage highlighted\nkey projects",
+      "segments": [
+        [
+          "Sliding panel ",
+          700,
+          "#282c31"
+        ],
+        [
+          "on\nhomepage highlighted\nkey projects",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "right"
+      }
+    },
+    "738:21": {
+      "x": 121,
+      "y": 2017,
+      "width": 254,
+      "height": 72,
+      "text": "Dedicated market page\nfunneled users to\ncase studies",
+      "segments": [
+        [
+          "Dedicated market page\n",
+          700,
+          "#282c31"
+        ],
+        [
+          "funneled users to\ncase studies",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "right"
+      }
+    },
+    "716:14": {
+      "x": 736,
+      "y": 337,
+      "width": 78,
+      "height": 24,
+      "text": "ROLE",
+      "segments": [
+        [
+          "ROLE",
+          500,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "716:36": {
+      "x": 791,
+      "y": 336,
+      "width": 484,
+      "height": 24,
+      "text": "UX research, website design, content authoring & development",
+      "segments": [
+        [
+          "UX research, website design, content authoring & development",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "719:15": {
+      "x": 736,
+      "y": 312,
+      "width": 78,
+      "height": 24,
+      "text": "SCOPE",
+      "segments": [
+        [
+          "SCOPE",
+          500,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "719:16": {
+      "x": 791,
+      "y": 312,
+      "width": 484,
+      "height": 24,
+      "text": "36-page redesign + 17 stakeholder interviews / 10 months",
+      "segments": [
+        [
+          "36-page redesign + 17 stakeholder interviews / 10 months",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "719:18": {
+      "x": 736,
+      "y": 361,
+      "width": 78,
+      "height": 24,
+      "text": "TOOLS",
+      "segments": [
+        [
+          "TOOLS",
+          500,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "719:19": {
+      "x": 791,
+      "y": 360,
+      "width": 484,
+      "height": 24,
+      "text": "Figma, Claude",
+      "segments": [
+        [
+          "Figma, Claude",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "719:20": {
+      "x": 121,
+      "y": 1092,
+      "width": 69,
+      "height": 24
+    },
+    "719:21": {
+      "x": 121,
+      "y": 1092,
+      "width": 78,
+      "height": 24,
+      "text": "Problem",
+      "segments": [
+        [
+          "Problem",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "797:12": {
+      "x": 120,
+      "y": 222,
+      "width": 336,
+      "height": 63
+    },
+    "715:21": {
+      "x": 120,
+      "y": 222,
+      "width": 373,
+      "height": 63,
+      "text": "Obayashi",
+      "segments": [
+        [
+          "Obayashi",
+          600,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 60,
+        "fontWeight": 600,
+        "lineHeight": "1.0499999523162842",
+        "letterSpacing": "-0.04em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1006:27": {
+      "x": 122,
+      "y": 4507,
+      "width": 490,
+      "height": 265
+    },
+    "752:26": {
+      "x": 122,
+      "y": 4546,
+      "width": 490,
+      "height": 68,
+      "text": "Benchmarking showed how competitors made their expertise easier to find",
+      "segments": [
+        [
+          "Benchmarking showed how competitors made their expertise easier to find",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "752:27": {
+      "x": 122,
+      "y": 4629,
+      "width": 486,
+      "height": 143,
+      "text": "I benchmarked four sites side by side: Obayashi North America, Kiewit, Barnard, and Lane. I evaluated how each site communicated its positioning and expertise, helped visitors find relevant markets and projects, and made next steps clear. I also reviewed mobile layouts and used PageSpeed Insights and WAVE to check homepage performance and flag accessibility issues.",
+      "segments": [
+        [
+          "I benchmarked four sites side by side: Obayashi North America, Kiewit, Barnard, and Lane. I evaluated how each site communicated its positioning and expertise, helped visitors find relevant markets and projects, and made next steps clear. I also reviewed mobile layouts and used PageSpeed Insights and WAVE to check homepage performance and flag accessibility issues.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "752:28": {
+      "x": 122,
+      "y": 4507,
+      "width": 405,
+      "height": 24
+    },
+    "752:29": {
+      "x": 122,
+      "y": 4507,
+      "width": 406,
+      "height": 24,
+      "text": "Competitive Analysis + Obayashi Site Audit",
+      "segments": [
+        [
+          "Competitive Analysis + Obayashi Site Audit",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "1006:24": {
+      "x": 122,
+      "y": 9019,
+      "width": 542,
+      "height": 245
+    },
+    "756:219": {
+      "x": 122,
+      "y": 9061,
+      "width": 407,
+      "height": 68,
+      "text": "Helping candidates picture themselves at Obayashi",
+      "segments": [
+        [
+          "Helping candidates picture themselves at Obayashi",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "756:220": {
+      "x": 122,
+      "y": 9144,
+      "width": 542,
+      "height": 120,
+      "text": "The existing careers page consisted of a third-party job portal, giving candidates little insight into working at Obayashi. I redesigned the Careers page to help candidates get to know the team, explore benefits and internships, and find open roles when they were ready to apply. Employee interviews and workplace footage helped bring the experience to life.",
+      "segments": [
+        [
+          "The existing careers page consisted of a third-party job portal, giving candidates little insight into working at Obayashi. I redesigned the Careers page to help candidates get to know the team, explore benefits and internships, and find open roles when they were ready to apply. Employee interviews and workplace footage helped bring the experience to life.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "756:221": {
+      "x": 122,
+      "y": 9019,
+      "width": 318,
+      "height": 24
+    },
+    "756:222": {
+      "x": 122,
+      "y": 9019,
+      "width": 319,
+      "height": 24,
+      "text": "Careers Page Redesign",
+      "segments": [
+        [
+          "Careers Page Redesign",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "876:414": {
+      "x": 122,
+      "y": 9397,
+      "width": 318,
+      "height": 24
+    },
+    "876:415": {
+      "x": 122,
+      "y": 9397,
+      "width": 319,
+      "height": 24,
+      "text": "Before",
+      "segments": [
+        [
+          "Before",
+          500,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "876:416": {
+      "x": 530,
+      "y": 9397,
+      "width": 318,
+      "height": 24,
+      "text": "After",
+      "segments": [
+        [
+          "After",
+          500,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "784:33": {
+      "x": 120,
+      "y": 11303,
+      "width": 318,
+      "height": 24
+    },
+    "784:34": {
+      "x": 120,
+      "y": 11303,
+      "width": 319,
+      "height": 24,
+      "text": "What I learned",
+      "segments": [
+        [
+          "What I learned",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "788:45": {
+      "x": 120,
+      "y": 11176,
+      "width": 318,
+      "height": 24,
+      "text": "Outcome",
+      "segments": [
+        [
+          "Outcome",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "787:40": {
+      "x": 739,
+      "y": 11303,
+      "width": 318,
+      "height": 24
+    },
+    "787:41": {
+      "x": 739,
+      "y": 11303,
+      "width": 319,
+      "height": 24,
+      "text": "Next Time",
+      "segments": [
+        [
+          "Next Time",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "1006:23": {
+      "x": 120,
+      "y": 6312,
+      "width": 336,
+      "height": 107
+    },
+    "933:10": {
+      "x": 120,
+      "y": 6351,
+      "width": 336,
+      "height": 68,
+      "text": "Bringing Obayashi’s North American work into focus",
+      "segments": [
+        [
+          "Bringing Obayashi’s North American work into focus",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "933:12": {
+      "x": 120,
+      "y": 6312,
+      "width": 318,
+      "height": 24
+    },
+    "933:13": {
+      "x": 120,
+      "y": 6312,
+      "width": 319,
+      "height": 24,
+      "text": "Homepage Redesign",
+      "segments": [
+        [
+          "Homepage Redesign",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "755:102": {
+      "x": 334,
+      "y": 5118,
+      "width": 318,
+      "height": 24
+    },
+    "755:103": {
+      "x": 334,
+      "y": 5118,
+      "width": 319,
+      "height": 24,
+      "text": "Design Direction",
+      "segments": [
+        [
+          "Design Direction",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "755:114": {
+      "x": 366,
+      "y": 5331,
+      "width": 127,
+      "height": 24
+    },
+    "755:115": {
+      "x": 366,
+      "y": 5331,
+      "width": 127,
+      "height": 24,
+      "text": "Design decision",
+      "segments": [
+        [
+          "Design decision",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:120": {
+      "x": 788,
+      "y": 5331,
+      "width": 237,
+      "height": 24
+    },
+    "755:121": {
+      "x": 788,
+      "y": 5331,
+      "width": 238,
+      "height": 24,
+      "text": "How it shaped the site",
+      "segments": [
+        [
+          "How it shaped the site",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:110": {
+      "x": 366,
+      "y": 5399,
+      "width": 25,
+      "height": 24
+    },
+    "755:111": {
+      "x": 366,
+      "y": 5399,
+      "width": 319,
+      "height": 24,
+      "text": "01",
+      "segments": [
+        [
+          "01",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "756:130": {
+      "x": 366,
+      "y": 5609,
+      "width": 25,
+      "height": 24
+    },
+    "756:131": {
+      "x": 366,
+      "y": 5609,
+      "width": 319,
+      "height": 24,
+      "text": "02",
+      "segments": [
+        [
+          "02",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "756:138": {
+      "x": 366,
+      "y": 5820,
+      "width": 25,
+      "height": 23
+    },
+    "756:139": {
+      "x": 366,
+      "y": 5819.5,
+      "width": 18,
+      "height": 24,
+      "text": "03",
+      "segments": [
+        [
+          "03",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "755:96": {
+      "x": 815,
+      "y": 4853,
+      "width": 167,
+      "height": 36
+    },
+    "934:25": {
+      "x": 815,
+      "y": 4853,
+      "width": 167.181640625,
+      "height": 36
+    },
+    "934:26": {
+      "x": 815,
+      "y": 4853,
+      "width": 167.181640625,
+      "height": 36
+    },
+    "934:27": {
+      "x": 830.673828125,
+      "y": 4855.4287109375,
+      "width": 135.8961944580078,
+      "height": 30.365854263305664,
+      "text": "View full audit",
+      "segments": [
+        [
+          "View full audit",
+          500,
+          "#ffffff"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#ffffff",
+        "textAlign": "center"
+      }
+    },
+    "952:10": {
+      "x": 938,
+      "y": 10068,
+      "width": 167,
+      "height": 36
+    },
+    "952:11": {
+      "x": 938,
+      "y": 9985,
+      "width": 146.271484375,
+      "height": 36
+    },
+    "952:12": {
+      "x": 938,
+      "y": 9985,
+      "width": 146.271484375,
+      "height": 36
+    },
+    "952:13": {
+      "x": 951.712890625,
+      "y": 9987.4287109375,
+      "width": 118.8990478515625,
+      "height": 30.365854263305664,
+      "text": "Watch Video",
+      "segments": [
+        [
+          "Watch Video",
+          500,
+          "#ffffff"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 13,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#ffffff",
+        "textAlign": "center"
+      }
+    },
+    "720:51": {
+      "x": 121,
+      "y": 1447,
+      "width": 78,
+      "height": 24
+    },
+    "720:52": {
+      "x": 121,
+      "y": 1447,
+      "width": 78,
+      "height": 24,
+      "text": "Solution",
+      "segments": [
+        [
+          "Solution",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "738:11": {
+      "x": 734,
+      "y": 1676,
+      "width": 421,
+      "height": 704
+    },
+    "715:34": {
+      "x": 285,
+      "y": 2513,
+      "width": 412,
+      "height": 30,
+      "text": "",
+      "segments": [
+        [
+          "",
+          700,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 18,
+        "fontWeight": 700,
+        "lineHeight": "30px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "715:36": {
+      "x": 535,
+      "y": 2589,
+      "width": 802,
+      "height": 489
+    },
+    "721:58": {
+      "x": 322,
+      "y": 2755,
+      "width": 229,
+      "height": 119,
+      "text": "Created a multimedia career page experience including employee video, testimonials, benefits, photo montages and growth content.",
+      "segments": [
+        [
+          "Created a multimedia career page",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          400,
+          "#282c31"
+        ],
+        [
+          "experience including employee video, testimonials, benefits, photo montages and growth content.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "743:16": {
+      "x": 122,
+      "y": 3335,
+      "width": 1206,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#7c8b98",
+        "borderTopWidth": 1
+      }
+    },
+    "774:7": {
+      "x": 122,
+      "y": 4413.999894742978,
+      "width": 1204,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#7c8b98",
+        "borderTopWidth": 1
+      }
+    },
+    "784:12": {
+      "x": 120,
+      "y": 7912,
+      "width": 1208,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#7c8b98",
+        "borderTopWidth": 1
+      }
+    },
+    "1006:22": {
+      "x": 120,
+      "y": 8916,
+      "width": 1208,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#7c8b98",
+        "borderTopWidth": 1
+      }
+    },
+    "715:145": {
+      "x": 798,
+      "y": 4500,
+      "width": 475,
+      "height": 347
+    },
+    "715:129": {
+      "x": 815,
+      "y": 4009,
+      "width": 344.8137512207031,
+      "height": 265.6898193359375
+    },
+    "755:104": {
+      "x": 436,
+      "y": 5399,
+      "width": 261,
+      "height": 52,
+      "text": "Establish a distinct regional identity",
+      "segments": [
+        [
+          "Establish a distinct regional identity",
+          500,
+          "#d9d9d9"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 20,
+        "fontWeight": 500,
+        "lineHeight": "26px",
+        "letterSpacing": "0em",
+        "color": "#d9d9d9",
+        "textAlign": "left"
+      }
+    },
+    "756:132": {
+      "x": 436,
+      "y": 5608,
+      "width": 261,
+      "height": 52,
+      "text": "Connect capabilities\nto evidence",
+      "segments": [
+        [
+          "Connect capabilities\nto evidence",
+          500,
+          "#d9d9d9"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 20,
+        "fontWeight": 500,
+        "lineHeight": "26px",
+        "letterSpacing": "0em",
+        "color": "#d9d9d9",
+        "textAlign": "left"
+      }
+    },
+    "756:140": {
+      "x": 436,
+      "y": 5820,
+      "width": 261,
+      "height": 51,
+      "text": "Bring the company \nculture to life",
+      "segments": [
+        [
+          "Bring the company \nculture to life",
+          500,
+          "#d9d9d9"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 20,
+        "fontWeight": 500,
+        "lineHeight": "26px",
+        "letterSpacing": "0em",
+        "color": "#d9d9d9",
+        "textAlign": "left"
+      }
+    },
+    "755:109": {
+      "x": 436,
+      "y": 5464,
+      "width": 244,
+      "height": 127,
+      "text": "Preserve the global brand’s credibility while highlighting North American expertise and culture.",
+      "segments": [
+        [
+          "Preserve the global brand’s credibility while highlighting North American expertise and culture.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "21px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:133": {
+      "x": 436,
+      "y": 5674,
+      "width": 261,
+      "height": 128,
+      "text": "Make expertise easier to assess through specific examples of the work.",
+      "segments": [
+        [
+          "Make expertise easier to assess through specific examples of the work.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "21px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:141": {
+      "x": 436,
+      "y": 5885,
+      "width": 229,
+      "height": 128,
+      "text": "Show what working at Obayashi feels like.",
+      "segments": [
+        [
+          "Show what working at Obayashi feels like.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "21px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "799:32": {
+      "x": 787.791015625,
+      "y": 5398.9892578125,
+      "width": 268.05914306640625,
+      "height": 135.02610778808594
+    },
+    "755:106": {
+      "x": 787.791015625,
+      "y": 5398.9892578125,
+      "width": 268.05914306640625,
+      "height": 39.8600959777832,
+      "text": "Keep core content within the North American site",
+      "segments": [
+        [
+          "Keep core content within the North American site",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:124": {
+      "x": 787.791015625,
+      "y": 5454.294921875,
+      "width": 268.05914306640625,
+      "height": 19.9300479888916,
+      "text": "Explain the regional–global relationship",
+      "segments": [
+        [
+          "Explain the regional–global relationship",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:125": {
+      "x": 787.791015625,
+      "y": 5494.1552734375,
+      "width": 268.05914306640625,
+      "height": 39.8600959777832,
+      "text": "Replace external project links with regional case studies.",
+      "segments": [
+        [
+          "Replace external project links with regional case studies.",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "799:33": {
+      "x": 787.791015625,
+      "y": 5608.2548828125,
+      "width": 311.9052734375,
+      "height": 140.50694274902344
+    },
+    "756:134": {
+      "x": 787.791015625,
+      "y": 5608.2548828125,
+      "width": 305.9262390136719,
+      "height": 19.9300479888916,
+      "text": "Organize expertise around industry sectors",
+      "segments": [
+        [
+          "Organize expertise around industry sectors",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:135": {
+      "x": 787.791015625,
+      "y": 5650.107421875,
+      "width": 311.9052734375,
+      "height": 39.8600959777832,
+      "text": "Link capabilities to relevant regional projects",
+      "segments": [
+        [
+          "Link capabilities to relevant regional projects",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:136": {
+      "x": 787.791015625,
+      "y": 5688.9716796875,
+      "width": 311.9052734375,
+      "height": 59.79014587402344,
+      "text": "Structure case studies around challenge, approach, and outcome",
+      "segments": [
+        [
+          "Structure case studies around challenge, approach, and outcome",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "799:34": {
+      "x": 787.791015625,
+      "y": 5819.513671875,
+      "width": 305.9262390136719,
+      "height": 177.37705993652344
+    },
+    "756:142": {
+      "x": 787.791015625,
+      "y": 5819.513671875,
+      "width": 305.9262390136719,
+      "height": 39.8600959777832,
+      "text": "Develop storytelling around recurring interview themes",
+      "segments": [
+        [
+          "Develop storytelling around recurring interview themes",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:143": {
+      "x": 787.791015625,
+      "y": 5877.310546875,
+      "width": 284.99969482421875,
+      "height": 38.86359405517578,
+      "text": "Pair employee perspectives with workplace footage",
+      "segments": [
+        [
+          "Pair employee perspectives with workplace footage",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "756:144": {
+      "x": 787.791015625,
+      "y": 5937.1005859375,
+      "width": 288.9857177734375,
+      "height": 59.79014587402344,
+      "text": "Bring culture and career growth into the site experience",
+      "segments": [
+        [
+          "Bring culture and career growth into the site experience",
+          400,
+          "#d1d1d6"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#d1d1d6",
+        "textAlign": "left"
+      }
+    },
+    "755:112": {
+      "x": 334,
+      "y": 5321,
+      "width": 785,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "755:113": {
+      "x": 334,
+      "y": 5365,
+      "width": 785,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "755:126": {
+      "x": 334,
+      "y": 5573,
+      "width": 785,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "755:129": {
+      "x": 747.9999936618478,
+      "y": 5393,
+      "width": 145,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "756:137": {
+      "x": 747.9999936618478,
+      "y": 5602,
+      "width": 145,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "756:145": {
+      "x": 748,
+      "y": 5809,
+      "width": 191,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "755:127": {
+      "x": 334,
+      "y": 5782,
+      "width": 785,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "755:128": {
+      "x": 334,
+      "y": 6025,
+      "width": 785,
+      "height": 0,
+      "stroke": {
+        "borderColor": "#58606e",
+        "borderTopWidth": 1
+      }
+    },
+    "876:418": {
+      "x": 529.6953125,
+      "y": 9435.2822265625,
+      "width": 317.88427734375,
+      "height": 1424.566650390625
+    },
+    "555:30": {
+      "x": 529.6953125,
+      "y": 9435.2822265625,
+      "width": 317.88427734375,
+      "height": 1424.566650390625
+    },
+    "756:230": {
+      "x": 938,
+      "y": 9788,
+      "width": 386,
+      "height": 265,
+      "text": "Let candidates hear directly from employees\nI produced the careers video from start to finish, interviewing employees and editing their stories around teamwork, mentorship, and career growth. \nI featured the video near the top of the Careers page so candidates could hear firsthand what it’s like to work at Obayashi before deciding whether to apply.",
+      "segments": [
+        [
+          "Let candidates hear directly from employees\n",
+          700,
+          "#282c31"
+        ],
+        [
+          "I produced the careers video from start to finish, interviewing employees and editing their stories around teamwork, mentorship, and career growth. \nI featured the video near the top of the Careers page so candidates could hear firsthand what it’s like to work at Obayashi before deciding whether to apply.\n",
+          400,
+          "#545454"
+        ],
+        [
+          "",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "801:43": {
+      "x": 938,
+      "y": 9497,
+      "width": 358,
+      "height": 265,
+      "text": "Show the people behind the projects\nI organized and art-directed a photo shoot on a job site and in the office, and photographed team-building events. I used these images throughout the site to give prospective clients and candidates a look at how Obayashi’s teams work together.",
+      "segments": [
+        [
+          "Show the people behind the projects\n",
+          700,
+          "#282c31"
+        ],
+        [
+          "I organized and art-directed a photo shoot on a job site and in the office, and photographed team-building events. I used these images throughout the site to give prospective clients and candidates a look at how Obayashi’s teams work together.",
+          400,
+          "#545454"
+        ],
+        [
+          "",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "762:24": {
+      "x": 939,
+      "y": 10198,
+      "width": 378,
+      "height": 126,
+      "text": "Help candidates assess whether Obayashi fits their goals.  I made benefits and internship information easy to scan, then included employee testimonials to give candidates another perspective as they evaluated the company.",
+      "segments": [
+        [
+          "Help candidates assess whether Obayashi fits their goals.",
+          700,
+          "#282c31"
+        ],
+        [
+          "  ",
+          700,
+          "#545454"
+        ],
+        [
+          "I made benefits and internship information easy to scan, then included employee testimonials to give candidates another perspective as they evaluated the company.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "756:250": {
+      "x": 938,
+      "y": 10618,
+      "width": 353,
+      "height": 76,
+      "text": "Make open roles easy to find. I used a dedicated “View All Jobs” button to give candidates a direct path from the Careers page to the application portal.",
+      "segments": [
+        [
+          "Make open roles easy to find.",
+          700,
+          "#000000"
+        ],
+        [
+          " ",
+          400,
+          "#000000"
+        ],
+        [
+          "I used a dedicated “View All Jobs” button to give candidates a direct path from the Careers page to the application portal.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": "26px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "743:14": {
+      "x": 735,
+      "y": 3417,
+      "width": 580,
+      "height": 143,
+      "text": "I interviewed stakeholders across Marketing, Business Development, Engineering, HR, Leadership, Safety, Operations, and IT. By comparing departmental needs, \nI identified two shared priorities: help prospective clients evaluate Obayashi’s capabilities and help candidates envision working there. These priorities guided decisions about site structure, navigation, page layouts, and where to surface supporting evidence.",
+      "segments": [
+        [
+          "I interviewed stakeholders across Marketing, Business Development, Engineering, HR, Leadership, Safety, Operations, and IT. By comparing departmental needs, \nI identified two shared priorities: ",
+          400,
+          "#545454"
+        ],
+        [
+          "help prospective clients evaluate Obayashi’s capabilities and help candidates envision working there.",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          400,
+          "#282c31"
+        ],
+        [
+          "These priorities guided decisions about site structure, navigation, page layouts, and where to surface supporting evidence.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "1015:13": {
+      "x": 122,
+      "y": 3416,
+      "width": 534,
+      "height": 106
+    },
+    "743:11": {
+      "x": 122,
+      "y": 3455,
+      "width": 534,
+      "height": 67,
+      "text": "17 stakeholder interviews shaped\ntwo strategic site priorities",
+      "segments": [
+        [
+          "17 stakeholder interviews shaped\ntwo strategic site priorities",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "743:12": {
+      "x": 122,
+      "y": 3416,
+      "width": 203,
+      "height": 24
+    },
+    "743:13": {
+      "x": 122,
+      "y": 3416,
+      "width": 204,
+      "height": 24,
+      "text": "Internal Research",
+      "segments": [
+        [
+          "Internal Research",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "751:12": {
+      "x": 134,
+      "y": 3640,
+      "width": 203,
+      "height": 24
+    },
+    "751:13": {
+      "x": 134,
+      "y": 3640,
+      "width": 204,
+      "height": 24,
+      "text": "Key Insights",
+      "segments": [
+        [
+          "Key Insights",
+          500,
+          "#595959"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#595959",
+        "textAlign": "left"
+      }
+    },
+    "752:14": {
+      "x": 430.044921875,
+      "y": 3681.80859375,
+      "width": 281.013671875,
+      "height": 281.013671875
+    },
+    "751:11": {
+      "x": 122.126953125,
+      "y": 3679.81640625,
+      "width": 281.013671875,
+      "height": 281.013671875
+    },
+    "752:15": {
+      "x": 735.97265625,
+      "y": 3679.81640625,
+      "width": 281.013671875,
+      "height": 281.013671875
+    },
+    "752:16": {
+      "x": 1042.89453125,
+      "y": 3679.81640625,
+      "width": 281.013671875,
+      "height": 281.013671875
+    },
+    "750:99": {
+      "x": 158.998046875,
+      "y": 3826.3017578125,
+      "width": 210.2620086669922,
+      "height": 95.66423034667969
+    },
+    "750:82": {
+      "x": 158.998046875,
+      "y": 3826.3017578125,
+      "width": 210.2620086669922,
+      "height": 95.66423034667969
+    },
+    "750:59": {
+      "x": 158.998046875,
+      "y": 3826.3017578125,
+      "width": 210.2620086669922,
+      "height": 95.66423034667969,
+      "text": "The site’s unclear connection to the global company limited its ability to convey Obayashi’s scale and legacy brand.",
+      "segments": [
+        [
+          "The site’s unclear connection to the global company limited its ability to convey Obayashi’s scale and legacy brand.",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "752:20": {
+      "x": 158.998046875,
+      "y": 3794.4140625,
+      "width": 199.3004913330078,
+      "height": 23.916057586669922
+    },
+    "752:21": {
+      "x": 158.998046875,
+      "y": 3794.4140625,
+      "width": 199.3004913330078,
+      "height": 23.916057586669922
+    },
+    "752:22": {
+      "x": 158.998046875,
+      "y": 3794.4140625,
+      "width": 199.3004913330078,
+      "height": 23.916057586669922,
+      "text": "Leadership",
+      "segments": [
+        [
+          "Leadership",
+          600,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 16,
+        "fontWeight": 600,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "750:60": {
+      "x": 466.916015625,
+      "y": 3850.2177734375,
+      "width": 214.24801635742188,
+      "height": 71.74817657470703,
+      "text": "Clients needed to be able to easily find detailed evidence of project capabilities",
+      "segments": [
+        [
+          "Clients needed to be able to easily find detailed evidence of project capabilities",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "752:23": {
+      "x": 466.916015625,
+      "y": 3794.4140625,
+      "width": 181.3634490966797,
+      "height": 47.832115173339844,
+      "text": "Business Development & Marketing",
+      "segments": [
+        [
+          "Business Development & Marketing",
+          600,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 16,
+        "fontWeight": 600,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "750:61": {
+      "x": 764.87109375,
+      "y": 3826.3017578125,
+      "width": 235.17457580566406,
+      "height": 95.66423034667969,
+      "text": "The site needed to demonstrate how technical innovation and safety practices supported complex infrastructure projects.",
+      "segments": [
+        [
+          "The site needed to demonstrate how technical innovation and safety practices supported complex infrastructure projects.",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "752:24": {
+      "x": 764.87109375,
+      "y": 3794.4140625,
+      "width": 235.17457580566406,
+      "height": 23.916057586669922,
+      "text": "Engineering & Safety",
+      "segments": [
+        [
+          "Engineering & Safety",
+          600,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 16,
+        "fontWeight": 600,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "750:62": {
+      "x": 1079.765625,
+      "y": 3826.3017578125,
+      "width": 208.26901245117188,
+      "height": 119.58029174804688,
+      "text": "Candidates had little visibility into employee experiences, workplace culture, or career opportunities.",
+      "segments": [
+        [
+          "Candidates had little visibility into employee experiences, workplace culture, or career opportunities.",
+          400,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "752:25": {
+      "x": 1079.765625,
+      "y": 3794.4140625,
+      "width": 208.26901245117188,
+      "height": 23.916057586669922,
+      "text": "HR",
+      "segments": [
+        [
+          "HR",
+          600,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 16,
+        "fontWeight": 600,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "750:74": {
+      "x": 653.87109375,
+      "y": 3792.205078125,
+      "width": 27.532371520996094,
+      "height": 24.003711700439453
+    },
+    "750:20": {
+      "x": 666.26171875,
+      "y": 3809.42578125,
+      "width": 7.737960338592529,
+      "height": 4.7966485023498535
+    },
+    "750:21": {
+      "x": 660.587890625,
+      "y": 3792.205078125,
+      "width": 19.438533782958984,
+      "height": 18.705169677734375
+    },
+    "750:22": {
+      "x": 678.650390625,
+      "y": 3792.2060546875,
+      "width": 2.75307559967041,
+      "height": 14.5701322555542
+    },
+    "750:23": {
+      "x": 653.87109375,
+      "y": 3792.2060546875,
+      "width": 13.932380676269531,
+      "height": 24.002735137939453
+    },
+    "750:24": {
+      "x": 655.25,
+      "y": 3793.53125,
+      "width": 11.01230239868164,
+      "height": 0
+    },
+    "752:32": {
+      "x": 962.5,
+      "y": 3793.1845703125,
+      "width": 22.044849395751953,
+      "height": 26.03339958190918
+    },
+    "750:57": {
+      "x": 962.5,
+      "y": 3793.1845703125,
+      "width": 22.044849395751953,
+      "height": 26.03339958190918
+    },
+    "750:58": {
+      "x": 970.515625,
+      "y": 3803.7900390625,
+      "width": 8.016307830810547,
+      "height": 4.821000099182129
+    },
+    "750:98": {
+      "x": 342.236328125,
+      "y": 3792.205078125,
+      "width": 27.533798217773438,
+      "height": 23.84255599975586
+    },
+    "750:85": {
+      "x": 342.236328125,
+      "y": 3792.205078125,
+      "width": 27.533798217773438,
+      "height": 23.84255599975586
+    },
+    "750:81": {
+      "x": 342.236328125,
+      "y": 3792.205078125,
+      "width": 27.533798217773438,
+      "height": 23.84255599975586
+    },
+    "750:73": {
+      "x": 342.236328125,
+      "y": 3792.205078125,
+      "width": 27.533798217773438,
+      "height": 23.84255599975586
+    },
+    "750:26": {
+      "x": 342.236328125,
+      "y": 3805.451171875,
+      "width": 22.02460479736328,
+      "height": 10.596461296081543
+    },
+    "750:27": {
+      "x": 346.3671875,
+      "y": 3792.205078125,
+      "width": 13.76537799835205,
+      "height": 13.245575904846191
+    },
+    "750:28": {
+      "x": 363.64453125,
+      "y": 3793.1318359375,
+      "width": 6.125594139099121,
+      "height": 21.59029197692871
+    },
+    "876:8": {
+      "x": 1273.130859375,
+      "y": 3791.1416015625,
+      "width": 22.045263290405273,
+      "height": 24.104846954345703
+    },
+    "752:76": {
+      "x": 1286.158203125,
+      "y": 3806.568359375,
+      "width": 8.016307830810547,
+      "height": 7.713600158691406
+    },
+    "752:30": {
+      "x": 1286.158203125,
+      "y": 3806.568359375,
+      "width": 8.016307830810547,
+      "height": 7.713600158691406
+    },
+    "750:32": {
+      "x": 1286.158203125,
+      "y": 3806.568359375,
+      "width": 8.016307830810547,
+      "height": 7.713600158691406
+    },
+    "752:31": {
+      "x": 1273.130859375,
+      "y": 3791.1416015625,
+      "width": 22.045263290405273,
+      "height": 24.104846954345703
+    },
+    "750:30": {
+      "x": 1278.140625,
+      "y": 3791.1416015625,
+      "width": 11.022424697875977,
+      "height": 10.606200218200684
+    },
+    "750:31": {
+      "x": 1273.130859375,
+      "y": 3805.6044921875,
+      "width": 10.0203857421875,
+      "height": 7.713600158691406
+    },
+    "750:33": {
+      "x": 1291.16796875,
+      "y": 3811.3896484375,
+      "width": 4.008153915405273,
+      "height": 3.856800079345703
+    },
+    "756:213": {
+      "x": 341,
+      "y": 4076,
+      "width": 764,
+      "height": 139,
+      "text": "“The website is often the first impression people have of Obayashi. It should reflect the scale of our work and the people behind it.”",
+      "segments": [
+        [
+          "“The website is often the first impression people have of Obayashi. It should reflect the scale of our work and the people behind it.”",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 36,
+        "fontWeight": 400,
+        "lineHeight": "48px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "center"
+      }
+    },
+    "750:64": {
+      "x": 653,
+      "y": 4247,
+      "width": 155,
+      "height": 24,
+      "text": "– Obayashi Executive",
+      "segments": [
+        [
+          "– Obayashi Executive",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "876:425": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "876:426": {
+      "x": 413.10546875,
+      "y": 1874.5341796875,
+      "width": 230.00352478027344,
+      "height": 483.041015625
+    },
+    "876:427": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "876:428": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "876:429": {
+      "x": 413.10546875,
+      "y": 1874.5341796875,
+      "width": 230.00352478027344,
+      "height": 483.041015625
+    },
+    "876:430": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "1006:15": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "1006:16": {
+      "x": 413.10546875,
+      "y": 1874.5341796875,
+      "width": 230.00352478027344,
+      "height": 483.041015625
+    },
+    "1006:17": {
+      "x": 413.10546875,
+      "y": 1871.9052734375,
+      "width": 230.00352478027344,
+      "height": 486.2931823730469
+    },
+    "801:35": {
+      "x": 122,
+      "y": 460,
+      "width": 1204,
+      "height": 562
+    },
+    "715:170": {
+      "x": 122,
+      "y": 460,
+      "width": 1204,
+      "height": 562
+    },
+    "789:9": {
+      "x": 185,
+      "y": 460,
+      "width": 1090,
+      "height": 562
+    },
+    "715:174": {
+      "x": 729.91015625,
+      "y": 536.111328125,
+      "width": 434.92242431640625,
+      "height": 843.1390991210938
+    },
+    "715:171": {
+      "x": 303.931640625,
+      "y": 421,
+      "width": 347.5704345703125,
+      "height": 1029.2916259765625,
+      "imageTransform": [
+        [
+          1,
+          0,
+          -3.620474586796263e-9
+        ],
+        [
+          0,
+          0.9840302467346191,
+          0.00028712290804833174
+        ]
+      ]
+    },
+    "876:439": {
+      "x": 303.931640625,
+      "y": 421,
+      "width": 347.5704345703125,
+      "height": 1029.2916259765625,
+      "imageTransform": [
+        [
+          1,
+          0,
+          -3.620474586796263e-9
+        ],
+        [
+          0,
+          0.9840302467346191,
+          0.00028712290804833174
+        ]
+      ]
+    },
+    "756:190": {
+      "x": 903,
+      "y": 6602,
+      "width": 343,
+      "height": 72,
+      "text": "I opened the homepage  with Obayashi’s flagship project, Colorado’s I-70 Twin Tunnels, to show the scale of their work at a glance.",
+      "segments": [
+        [
+          "I opened the homepage  with Obayashi’s flagship project,",
+          700,
+          "#282c31"
+        ],
+        [
+          " ",
+          700,
+          "#545454"
+        ],
+        [
+          "Colorado’s I-70 Twin Tunnels, to show the scale of their work at a glance.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "932:9": {
+      "x": 909,
+      "y": 7067,
+      "width": 343,
+      "height": 119,
+      "text": "I designed an animated card slider so prospective clients could browse select work directly on the homepage. Each card paired a project name with a photograph, showing the range of the projects",
+      "segments": [
+        [
+          "I designed an animated card slider ",
+          700,
+          "#282c31"
+        ],
+        [
+          "so prospective clients could browse select work directly on the homepage. Each card paired a project name with a photograph, showing the range of the projects",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "934:14": {
+      "x": 909,
+      "y": 7312,
+      "width": 343,
+      "height": 95,
+      "text": "I designed four market tabs so prospective clients could select a market and preview the capabilities without leaving the homepage. Each selection updates the photo and description.",
+      "segments": [
+        [
+          "I designed four market tabs ",
+          700,
+          "#282c31"
+        ],
+        [
+          "so prospective clients could select a market and preview the capabilities without leaving the homepage. Each selection updates the photo and description.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "textAlign": "left"
+      }
+    },
+    "934:20": {
+      "x": 423.0703125,
+      "y": 6500.623046875,
+      "width": 424.5100402832031,
+      "height": 1253.60009765625
+    },
+    "756:183": {
+      "x": 423.0703125,
+      "y": 6500.623046875,
+      "width": 424.5100402832031,
+      "height": 1252.603515625
+    },
+    "934:19": {
+      "x": 425.0625,
+      "y": 6500.623046875,
+      "width": 420.5240173339844,
+      "height": 1253.60009765625
+    },
+    "934:15": {
+      "x": 425.0625,
+      "y": 6500.623046875,
+      "width": 420.5240173339844,
+      "height": 1253.60009765625
+    },
+    "934:17": {
+      "x": 424.318359375,
+      "y": 6501.8427734375,
+      "width": 421.7494201660156,
+      "height": 1248.9644775390625,
+      "imageTransform": [
+        [
+          1,
+          0,
+          -3.620474586796263e-9
+        ],
+        [
+          0,
+          0.9840302467346191,
+          0.00028712290804833174
+        ]
+      ]
+    },
+    "933:9": {
+      "x": 424.0665283203125,
+      "y": 6546.462166954761,
+      "width": 423.5135498046875,
+      "height": 223.2165069580078
+    },
+    "1005:8": {
+      "x": 122,
+      "y": 54,
+      "width": 40,
+      "height": 27
+    },
+    "1005:9": {
+      "x": 122.857421875,
+      "y": 54.4951171875,
+      "width": 12.389625549316406,
+      "height": 12.313610076904297
+    },
+    "1005:10": {
+      "x": 136.30859375,
+      "y": 54.4951171875,
+      "width": 12.391632080078125,
+      "height": 12.313610076904297
+    },
+    "1005:11": {
+      "x": 136.30758666992188,
+      "y": 67.7752571105957,
+      "width": 12.391632080078125,
+      "height": 12.313610076904297
+    },
+    "1005:12": {
+      "x": 149.611328125,
+      "y": 67.77734375,
+      "width": 12.391633987426758,
+      "height": 12.313610076904297
+    },
+    "1005:13": {
+      "x": 122.8584213256836,
+      "y": 67.7752571105957,
+      "width": 12.389625549316406,
+      "height": 12.313610076904297
+    },
+    "1005:14": {
+      "x": 148.775390625,
+      "y": 60.12109375,
+      "width": 13.22362232208252,
+      "height": 6.687717437744141
+    },
+    "1005:15": {
+      "x": 185,
+      "y": 65,
+      "width": 101,
+      "height": 17,
+      "text": "KIANA GEORGE",
+      "segments": [
+        [
+          "KIANA GEORGE",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "1.2000000476837158",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1005:16": {
+      "x": 1054,
+      "y": 65,
+      "width": 84,
+      "height": 17,
+      "text": "JOURNALISM",
+      "segments": [
+        [
+          "JOURNALISM",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "1.2000000476837158",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1005:20": {
+      "x": 957,
+      "y": 65,
+      "width": 42,
+      "height": 17,
+      "text": "VIDEO",
+      "segments": [
+        [
+          "VIDEO",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "1.2000000476837158",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1005:19": {
+      "x": 887,
+      "y": 65,
+      "width": 17,
+      "height": 17,
+      "text": "UX",
+      "segments": [
+        [
+          "UX",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "1.2000000476837158",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1005:17": {
+      "x": 1196,
+      "y": 65,
+      "width": 126,
+      "height": 17,
+      "text": "ABOUT + CONTACT",
+      "segments": [
+        [
+          "ABOUT + CONTACT",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": "1.2000000476837158",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "1006:8": {
+      "x": 735,
+      "y": 1689,
+      "width": 16,
+      "height": 44
+    },
+    "1006:9": {
+      "x": 735,
+      "y": 1863,
+      "width": 16,
+      "height": 94
+    },
+    "1006:11": {
+      "x": 413,
+      "y": 1687,
+      "width": 228,
+      "height": 141
+    },
+    "1006:10": {
+      "x": 413,
+      "y": 1687,
+      "width": 228,
+      "height": 141
+    },
+    "738:17": {
+      "x": 411.119140625,
+      "y": 1687.552734375,
+      "width": 231.3833465576172,
+      "height": 140.8231964111328
+    },
+    "738:15": {
+      "x": 411.119140625,
+      "y": 1687.552734375,
+      "width": 231.3833465576172,
+      "height": 140.8231964111328
+    },
+    "738:14": {
+      "x": 411.552734375,
+      "y": 1429.3046875,
+      "width": 230.94737243652344,
+      "height": 695.0245971679688,
+      "imageTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          8.987312227759503e-9
+        ]
+      ]
+    },
+    "1006:19": {
+      "x": 413,
+      "y": 1676,
+      "width": 228.00352478027344,
+      "height": 160
+    },
+    "1006:21": {
+      "x": 413,
+      "y": 1676,
+      "width": 228.00352478027344,
+      "height": 160
+    },
+    "1015:9": {
+      "x": 122,
+      "y": 8015,
+      "width": 1104.809814453125,
+      "height": 739.998046875
+    },
+    "779:24": {
+      "x": 276.591796875,
+      "y": 8360.3828125,
+      "width": 217.2380828857422,
+      "height": 360.73388671875
+    },
+    "784:19": {
+      "x": 276.591796875,
+      "y": 8360.3828125,
+      "width": 217.2380828857422,
+      "height": 360.73388671875
+    },
+    "715:40": {
+      "x": -438.26171875,
+      "y": 8287.515625,
+      "width": 933.6678466796875,
+      "height": 451.30731201171875
+    },
+    "1006:25": {
+      "x": 122,
+      "y": 8015,
+      "width": 587,
+      "height": 218
+    },
+    "784:7": {
+      "x": 122,
+      "y": 8054,
+      "width": 336,
+      "height": 68,
+      "text": "Helping prospective clients find projects in their sector",
+      "segments": [
+        [
+          "Helping prospective clients find projects in their sector",
+          400,
+          "#000000"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Times New Roman\", Times, serif",
+        "fontSize": 28,
+        "fontWeight": 400,
+        "lineHeight": "34px",
+        "letterSpacing": "0em",
+        "color": "#000000",
+        "textAlign": "left"
+      }
+    },
+    "784:8": {
+      "x": 122,
+      "y": 8137,
+      "width": 587,
+      "height": 96,
+      "text": "I designed the Markets overview as a grid so prospective clients could quickly find their sector. Then I designed a reusable template for each market segment that pairs a short capabilities overview with featured North American projects. That gave clients a logical path and story that led to relevant case studies.",
+      "segments": [
+        [
+          "I designed the Markets overview as a grid so prospective clients could quickly find their sector. Then I designed a reusable template for each market segment that pairs a short capabilities overview with featured North American projects. That gave clients a logical path and story that led to relevant case studies.",
+          400,
+          "#545454"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#545454",
+        "textAlign": "left"
+      }
+    },
+    "784:9": {
+      "x": 122,
+      "y": 8015,
+      "width": 318,
+      "height": 24
+    },
+    "784:10": {
+      "x": 122,
+      "y": 8015,
+      "width": 319,
+      "height": 24,
+      "text": "Markets Page Redesign",
+      "segments": [
+        [
+          "Markets Page Redesign",
+          500,
+          "#3097ec"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Fira Mono\", monospace",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": "24px",
+        "letterSpacing": "0em",
+        "color": "#3097ec",
+        "textAlign": "left"
+      }
+    },
+    "715:42": {
+      "x": 538,
+      "y": 8360,
+      "width": 188,
+      "height": 369
+    },
+    "784:18": {
+      "x": 790,
+      "y": 8295,
+      "width": 159,
+      "height": 39,
+      "text": "Markets page\nfinal design",
+      "segments": [
+        [
+          "Markets page\nfinal design",
+          600,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "876:435": {
+      "x": 1033,
+      "y": 8295,
+      "width": 159,
+      "height": 39,
+      "text": "Markets page\nfinal design",
+      "segments": [
+        [
+          "Markets page\nfinal design",
+          600,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "784:20": {
+      "x": 538,
+      "y": 8358,
+      "width": 188,
+      "height": 371
+    },
+    "784:21": {
+      "x": 792,
+      "y": 8358,
+      "width": 188,
+      "height": 334
+    },
+    "876:432": {
+      "x": 1035.92578125,
+      "y": 8351.41455078125,
+      "width": 190.8840789794922,
+      "height": 403.58349609375
+    },
+    "876:433": {
+      "x": 1035.92578125,
+      "y": 8353.59619140625,
+      "width": 190.8840789794922,
+      "height": 400.88446044921875
+    },
+    "876:434": {
+      "x": 1035.92578125,
+      "y": 8351.41455078125,
+      "width": 190.8840789794922,
+      "height": 403.58349609375
+    },
+    "738:12": {
+      "x": 790,
+      "y": 8351,
+      "width": 192.92306518554688,
+      "height": 374
+    },
+    "1015:10": {
+      "x": 283,
+      "y": 8332,
+      "width": 413,
+      "height": 274
+    },
+    "784:14": {
+      "x": 291.8046875,
+      "y": 8566,
+      "width": 159,
+      "height": 40,
+      "text": "Early Markets\nsketch",
+      "segments": [
+        [
+          "Early Markets\nsketch",
+          600,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "784:16": {
+      "x": 283,
+      "y": 8332,
+      "width": 159,
+      "height": 40,
+      "text": "Markets overview wireframe",
+      "segments": [
+        [
+          "Markets overview wireframe",
+          600,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    },
+    "784:17": {
+      "x": 537,
+      "y": 8332,
+      "width": 159,
+      "height": 60,
+      "text": "Market \noverview",
+      "segments": [
+        [
+          "Market \noverview",
+          600,
+          "#282c31"
+        ]
+      ],
+      "style": {
+        "fontFamily": "\"Obayashi Inter\", sans-serif",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": "20px",
+        "letterSpacing": "0em",
+        "color": "#282c31",
+        "textAlign": "left"
+      }
+    }
+  },
+  "assets": {
+    "imgScreenshot202512051639131": {
+      "path": "assets/obayashi-v12-figma/before-home-screenshot.png",
+      "width": 1297,
+      "height": 2170,
+      "sha256": "8a7295437bf0813d760707eea2a800a10406d1357b68dc0439ec082c6352a65a"
+    },
+    "imgAppleIntelligenceBqi8Tl754CfmLarge2X1": {
+      "path": "assets/obayashi-figma/laptop.png",
+      "width": 1964,
+      "height": 1196,
+      "sha256": "60f18061e69b03e492e7178c55f54e6d64533199b8bd10e3f70005283161ccf9"
+    },
+    "imgScreenshot20261015At80513Pm1": {
+      "path": "assets/obayashi-figma/competitive-analysis-2.png",
+      "width": 1144,
+      "height": 834,
+      "sha256": "8aebfaca48b957a60b857246c1d8ccdb5120bf3c6f15040a742c4d8d224110bd"
+    },
+    "imgCareers1": {
+      "path": "assets/website-v4-figma/careers-imgCareers1.png",
+      "width": 914,
+      "height": 4096,
+      "sha256": "b48372fc48197f2333b7bac5d9abe5d32788a01ede814d4cc8fdd1aee432c418"
+    },
+    "imgRailCopy2": {
+      "path": "assets/obayashi-figma/rail.png",
+      "width": 1368,
+      "height": 2873,
+      "sha256": "669c4cc569e39e7fc5d04f7c14fa20f96f3e512279a712a44b30fca336e190f5"
+    },
+    "imgOurMarketsCopy2": {
+      "path": "assets/obayashi-figma/markets.png",
+      "width": 1368,
+      "height": 2652,
+      "sha256": "4b943b5160cb3fb423199cfc569266f3e4f37390d23dd768456885707c3051cc"
+    },
+    "imgHomeCopy2": {
+      "path": "assets/obayashi-figma/home.png",
+      "width": 1164,
+      "height": 3503,
+      "sha256": "8ca3aa5aca7432585c9e09b732f4409f3618efa55238960cd3c6b11cb695a8d6"
+    },
+    "imgHome3": {
+      "path": "assets/obayashi-v12-figma/home-2.png",
+      "width": 1164,
+      "height": 3503,
+      "sha256": "bfbcf4cd019dc0ebc7f4cb48ec55a5bda64e6f0d4071ac401e7dd8bb46cb3544"
+    },
+    "img0Dd9Dccd134A4E0CA22B8Aca3E490A652": {
+      "path": "assets/obayashi-figma/sketches.png",
+      "width": 1804,
+      "height": 872,
+      "sha256": "a7a440e7a43e4308bbc6f99c7f3401965983e457faedf363881b497e44398eb6"
+    },
+    "imgObayashiOurMarketsWebsiteWireframe1": {
+      "path": "assets/obayashi-figma/markets-wireframe.png",
+      "width": 895,
+      "height": 1756,
+      "sha256": "aa099de01f66774735f1bea3c34ae4b0b769861eb06453acb2bc20bd204cdb02"
+    },
+    "imgRectangle184": {
+      "path": "assets/obayashi-v13-figma/imgRectangle184.svg",
+      "width": 167.182,
+      "height": 36,
+      "sha256": "52c8d327a422092946e4b2c282fbe852ce97f3279346a5a74cc9fd77308952eb"
+    },
+    "imgRectangle185": {
+      "path": "assets/obayashi-v13-figma/imgRectangle185.svg",
+      "width": 146.271,
+      "height": 36,
+      "sha256": "778a225dfaf3c48285fef76cdfc5f98e3456116b86a39ee9bc492ca5642cde75"
+    },
+    "imgLine85": {
+      "path": "assets/obayashi-v12-figma/line-85.svg",
+      "width": 1206,
+      "height": 1,
+      "sha256": "accaf1a4cc6d5755e2d7fdd5f306bb01f52b4a544562152617d64aafd214f3db"
+    },
+    "imgLine95": {
+      "path": "assets/obayashi-v13-figma/imgLine95.svg",
+      "width": 1204,
+      "height": 1,
+      "sha256": "559bdb5f349b0a3187eac02566aeaf8286134264d1fb633635091b5576d7a9ee"
+    },
+    "imgLine96": {
+      "path": "assets/obayashi-v12-figma/line-96.svg",
+      "width": 1208,
+      "height": 1,
+      "sha256": "97c10b2f212daf5fd3a0839130e5caddb7212e4f5c4661aef8d3dbfa126fbc0d"
+    },
+    "imgLine87": {
+      "path": "assets/obayashi-v12-figma/line-87.svg",
+      "width": 785,
+      "height": 1,
+      "sha256": "b56bb4f3582a2545d1b2a8f06d0b4e31931b6db794d8cfa96710eee52e8195f3"
+    },
+    "imgLine92": {
+      "path": "assets/obayashi-v12-figma/line-92.svg",
+      "width": 145,
+      "height": 1,
+      "sha256": "5b4b2479e8423c2ec6f536c091e64ce06f5c81a376f2b6a457309926d43244e5"
+    },
+    "imgLine94": {
+      "path": "assets/obayashi-v12-figma/line-94.svg",
+      "width": 191,
+      "height": 1,
+      "sha256": "ab850fe0398809c89c298763805c14d61e98c0176eb105e14881160dc094cd3a"
+    },
+    "imgGroup163": {
+      "path": "assets/obayashi-v13-figma/imgGroup163.svg",
+      "width": 28.7813,
+      "height": 25.2537,
+      "sha256": "0c72fefddb2f2c47cf1d97d6bd1d63977c3a588f3b8a468a6b3363a1d062dd79"
+    },
+    "imgGroup181": {
+      "path": "assets/obayashi-v13-figma/imgGroup181.svg",
+      "width": 23.2948,
+      "height": 27.2834,
+      "sha256": "8f1936beaeb2397fd0e78a033fa78dd0b73bf540609f2c9d9eb7de0b372b503b"
+    },
+    "imgGroup162": {
+      "path": "assets/obayashi-v13-figma/imgGroup162.svg",
+      "width": 28.7829,
+      "height": 25.0922,
+      "sha256": "2a7e372cba2859e7d6d0c9b06193cc21a0d03695781398d28bbf396adf78bb08"
+    },
+    "imgGroup180": {
+      "path": "assets/obayashi-v13-figma/imgGroup180.svg",
+      "width": 9.26631,
+      "height": 8.9636,
+      "sha256": "4c7692c7e03802f107c6595ae03c546947013175f783644dcf745090b2fff064"
+    },
+    "imgGroup182": {
+      "path": "assets/obayashi-v13-figma/imgGroup182.svg",
+      "width": 23.2945,
+      "height": 25.3547,
+      "sha256": "23284658da1c934069d32ceef47db9bca66dfedee693386b9caff2f464ae69d2"
+    },
+    "imgRectangle95": {
+      "path": "assets/obayashi-v13-figma/imgRectangle95.svg",
+      "width": 1204,
+      "height": 562,
+      "sha256": "09ee1f0706824a0c59e05a7e0368922fa9cc15b4c8d9a8caee576ee9bcf432f7"
+    },
+    "imgOurMarketsCopy1": {
+      "path": "assets/obayashi-v12-figma/our-markets-copy-1-mask.svg",
+      "width": 1090,
+      "height": 562,
+      "sha256": "d42a221fd2dab70b8bb0f8f5664933d78f6880beb497a99046b81870c32b199d"
+    },
+    "imgHomeCopy3": {
+      "path": "assets/obayashi-v12-figma/home-copy-3-mask.svg",
+      "width": 420.524,
+      "height": 1253.6,
+      "sha256": "f4e33e566e493c1b5eeb157185fb4f878f063393df69a70e3a14963dceacfefa"
+    },
+    "imgLogo2": {
+      "path": "assets/obayashi-v13-figma/imgLogo2.svg",
+      "width": 40,
+      "height": 27,
+      "sha256": "c30d9bb0721f276d1ebb8fea96de40fb3da871832323fc830feb596f8feda6a4"
+    },
+    "imgHome1": {
+      "path": "assets/obayashi-v13-figma/imgHome1.svg",
+      "width": 228,
+      "height": 141,
+      "sha256": "3f6488da19d5c718c97a49777dc0828422f24598addebd9a7af78b3117961cf8"
+    },
+    "imgHome2": {
+      "path": "assets/obayashi-v12-figma/home-1-mask.svg",
+      "width": 231.383,
+      "height": 140.823,
+      "sha256": "e52e711a04fac54314944e05e0eb3f2dd10d582ac795d33cb3f97718825c9a7f"
+    },
+    "img0Dd9Dccd134A4E0CA22B8Aca3E490A651": {
+      "path": "assets/obayashi-v12-figma/wireframe-sketch-mask.svg",
+      "width": 217.238,
+      "height": 360.734,
+      "sha256": "0a8fdb51bcfc8eb0aad61428b1b8a616f70c04b41fdb80939bac865c786f7837"
+    }
+  }
+}

@@ -28,7 +28,7 @@ test('portfolio renders only the two current projects with working artwork and p
 
 test('shared About+Contact link opens the full page and UX opens its case-study page', async ({ page }) => {
   await page.goto('/');
-  const about = page.getByRole('link', { name: 'ABOUT+CONTACT', exact: true });
+  const about = page.getByRole('link', { name: 'ABOUT + CONTACT', exact: true });
   await about.click();
   await expect(page).toHaveURL(/\/about\/$/);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Curious George, Literally');

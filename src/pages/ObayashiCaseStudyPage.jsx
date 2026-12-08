@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import manifest from '../../public/assets/obayashi-v12-figma/manifest.json';
+import manifest from '../../public/assets/obayashi-v13-figma/manifest.json';
 import { assetUrl } from '../lib/urls.js';
 import { obayashiLinks } from '../data/obayashiLinks.js';
 import CareersLaptop from '../components/CareersLaptop/CareersLaptop.jsx';
@@ -7,7 +7,7 @@ import './ObayashiCaseStudyPage.css';
 
 const { nodes, assets } = manifest;
 const media = {
-  home: 'imgHomeCopy2', homeDetail: 'imgHome2', markets: 'imgOurMarketsCopy2', rail: 'imgRailCopy2',
+  home: 'imgHomeCopy2', homeDetail: 'imgHome3', markets: 'imgOurMarketsCopy2', rail: 'imgRailCopy2',
   bridge: 'imgScreenshot202512051639131', sketches: 'img0Dd9Dccd134A4E0CA22B8Aca3E490A652',
   wireframe: 'imgObayashiOurMarketsWebsiteWireframe1', audit: 'imgScreenshot20261015At80513Pm1',
   careers: 'imgCareers1', laptop: 'imgAppleIntelligenceBqi8Tl754CfmLarge2X1',
@@ -17,13 +17,13 @@ const laptopAssets = { laptop: { file: 'laptop.png', width: assets[media.laptop]
 
 function Copy({ id, as: Tag = 'p', className = '', htmlId, style }) {
   const node = nodes[id];
-  return <Tag id={htmlId} className={className} data-figma-node={id} style={{ ...node.style, maxWidth: node.width, ...style }}>{node.segments.map(([value, weight], i) => weight >= 700 ? <strong key={i}>{value}</strong> : <span key={i}>{value}</span>)}</Tag>;
+  return <Tag id={htmlId} className={className} data-figma-node={id} style={{ ...node.style, maxWidth: node.width, ...style }}>{node.segments.map(([value, weight, color], i) => weight >= 700 ? <strong key={i} style={{ color }}>{value}</strong> : <span key={i} style={{ color }}>{value}</span>)}</Tag>;
 }
 function Heading({ label, title, id }) {
   return <><Copy id={label} className="obayashi-label" /><Copy id={title} as="h2" htmlId={id} className="obayashi-heading" /></>;
 }
 function Rule({ id, className = '' }) {
-  return <div data-figma-node={id} className={`obayashi-rule ${className}`} aria-hidden="true" />;
+  return <div data-figma-node={id} className={`obayashi-rule ${className}`} style={nodes[id].stroke} aria-hidden="true" />;
 }
 // Coordinates are local to an illustration, never to the whole page.
 function position(id, x, y, width, height) {
@@ -68,8 +68,8 @@ export default function ObayashiCaseStudyPage() {
       </div>
     </header>
     <div className="obayashi-showcase" data-figma-node="801:35" aria-label="Obayashi Home and Our Markets designs">
-      <Exhibit name="home" id="876:439" alt="redesigned Obayashi homepage" eager style={position('876:439', 122, 416, 1204, 562)} />
-      <Exhibit name="markets" id="715:174" alt="redesigned Obayashi Markets page" eager style={position('715:174', 122, 416, 1204, 562)} />
+      <Exhibit name="home" id="876:439" alt="redesigned Obayashi homepage" eager style={position('876:439', 122, 460, 1204, 562)} />
+      <Exhibit name="markets" id="715:174" alt="redesigned Obayashi Markets page" eager style={position('715:174', 122, 460, 1204, 562)} />
     </div>
     <section className="obayashi-problem" aria-labelledby="obayashi-problem-title">
       <Copy id="719:21" className="obayashi-label" />
@@ -81,12 +81,14 @@ export default function ObayashiCaseStudyPage() {
     <section className="obayashi-solution" aria-labelledby="obayashi-solution-title">
       <Heading label="720:52" title="720:49" id="obayashi-solution-title" />
       <div className="obayashi-solution-art">
-        <Copy id="738:20" className="obayashi-annotation obayashi-solution-art__slider" style={position('738:20', 120, 1704, 1208, 785)} />
-        <Exhibit name="homeDetail" id="738:14" boundsId="738:17" mask="imgHome1" alt="Obayashi homepage project slider" style={position('738:17', 120, 1704, 1208, 785)} />
-        <Copy id="738:21" className="obayashi-annotation obayashi-solution-art__market" style={position('738:21', 120, 1704, 1208, 785)} />
-        <Exhibit name="rail" id="876:429" boundsId="876:428" alt="Obayashi Rail and Transit market design" className="obayashi-bordered" style={position('876:428', 120, 1704, 1208, 785)} />
-        <Exhibit name="bridge" id="738:11" alt="Hoover Dam Bypass Bridge case study" className="obayashi-bordered" style={position('738:11', 120, 1704, 1208, 785)} />
-        <Copy id="738:19" className="obayashi-annotation obayashi-solution-art__case" style={position('738:19', 120, 1704, 1208, 785)} />
+        <Copy id="738:20" className="obayashi-annotation obayashi-solution-art__slider" style={position('738:20', 120, 1676, 1208, 785)} />
+        <Exhibit name="homeDetail" id="738:14" boundsId="1006:11" mask="imgHome1" alt="Obayashi homepage project slider" style={position('1006:11', 120, 1676, 1208, 785)} />
+        <Copy id="738:21" className="obayashi-annotation obayashi-solution-art__market" style={position('738:21', 120, 1676, 1208, 785)} />
+        <Exhibit name="rail" id="876:429" boundsId="876:428" alt="Obayashi Rail and Transit market design" className="obayashi-bordered" style={position('876:428', 120, 1676, 1208, 785)} />
+        <Exhibit name="bridge" id="738:11" alt="Hoover Dam Bypass Bridge case study" className="obayashi-bordered" style={position('738:11', 120, 1676, 1208, 785)} />
+        <Copy id="738:19" className="obayashi-annotation obayashi-solution-art__case" style={position('738:19', 120, 1676, 1208, 785)} />
+        <span className="obayashi-slider-border" aria-hidden="true" style={position('1006:19', 120, 1676, 1208, 785)} />
+        {['1006:8', '1006:9'].map(id => <span key={id} className="obayashi-image-cleanup" aria-hidden="true" style={position(id, 120, 1676, 1208, 785)} />)}
       </div>
       <CareersLaptop assets={laptopAssets} nodeId="715:36" captionId={null} href={src('careers')} caption={<Copy id="721:58" as="span" />} />
     </section>
@@ -130,18 +132,6 @@ export default function ObayashiCaseStudyPage() {
         </div>
       </div>
     </section>
-    <section id="site-design" className="obayashi-markets" aria-labelledby="obayashi-markets-title">
-      <Heading label="784:10" title="784:7" id="obayashi-markets-title" /><Copy id="784:8" className="obayashi-body" />
-      <div className="obayashi-market-stages">
-        <Exhibit name="sketches" id="715:40" boundsId="779:24" mask="img0Dd9Dccd134A4E0CA22B8Aca3E490A651" alt="Obayashi Markets page sketches" style={position('779:24', 120, 6531, 1208, 460)} />
-        <Exhibit name="wireframe" id="715:42" alt="Obayashi Markets page wireframe" className="obayashi-bordered" style={position('715:42', 120, 6531, 1208, 460)} />
-        <Copy id="784:18" className="obayashi-annotation" style={position('784:18', 120, 6531, 1208, 460)} />
-        <Exhibit name="markets" id="738:12" alt="Obayashi Markets final design" className="obayashi-bordered" style={position('738:12', 120, 6531, 1208, 460)} />
-        <Copy id="876:435" className="obayashi-annotation" style={position('876:435', 120, 6531, 1208, 460)} />
-        <Exhibit name="rail" id="876:433" boundsId="876:432" alt="Obayashi Rail and Transit final design" className="obayashi-bordered" style={position('876:432', 120, 6531, 1208, 460)} />
-      </div>
-      <Rule id="784:12" />
-    </section>
     <section id="homepage" className="obayashi-homepage" aria-labelledby="obayashi-homepage-title">
       <Heading label="933:13" title="933:10" id="obayashi-homepage-title" />
       <div className="obayashi-homepage-detail">
@@ -150,6 +140,22 @@ export default function ObayashiCaseStudyPage() {
         </Exhibit>
         <div className="obayashi-homepage-notes">{['756:190', '932:9', '934:14'].map(id => <Copy id={id} key={id} />)}</div>
       </div>
+      <Rule id="784:12" />
+    </section>
+    <section id="site-design" className="obayashi-markets" aria-labelledby="obayashi-markets-title">
+      <Heading label="784:10" title="784:7" id="obayashi-markets-title" /><Copy id="784:8" className="obayashi-body" />
+      <div className="obayashi-market-stages">
+        <Copy id="784:14" className="obayashi-market-caption obayashi-market-caption--sketch" style={{ left: '12.963%', top: 0 }} />
+        <Copy id="784:16" className="obayashi-market-caption obayashi-market-caption--wireframe" style={{ left: '34.603%', top: 0 }} />
+        <Copy id="784:17" className="obayashi-market-caption obayashi-market-caption--overview" style={{ left: '34.603%', top: '86.538%' }} />
+        <Exhibit name="sketches" id="715:40" boundsId="779:24" mask="img0Dd9Dccd134A4E0CA22B8Aca3E490A651" alt="Obayashi Markets page sketches" style={position('779:24', 120, 8295, 1208, 520)} />
+        <Exhibit name="wireframe" id="715:42" alt="Obayashi Markets page wireframe" className="obayashi-bordered" style={position('715:42', 120, 8295, 1208, 520)} />
+        <Copy id="784:18" className="obayashi-annotation" style={position('784:18', 120, 8295, 1208, 520)} />
+        <Exhibit name="markets" id="738:12" alt="Obayashi Markets final design" className="obayashi-bordered" style={position('738:12', 120, 8295, 1208, 520)} />
+        <Copy id="876:435" className="obayashi-annotation" style={position('876:435', 120, 8295, 1208, 520)} />
+        <Exhibit name="rail" id="876:433" boundsId="876:432" alt="Obayashi Rail and Transit final design" className="obayashi-bordered" style={position('876:432', 120, 8295, 1208, 520)} />
+      </div>
+      <Rule id="1006:22" />
     </section>
     <section id="careers" className="obayashi-careers-redesign" aria-labelledby="obayashi-careers-title">
       <Heading label="756:222" title="756:219" id="obayashi-careers-title" /><Copy id="756:220" className="obayashi-body" />

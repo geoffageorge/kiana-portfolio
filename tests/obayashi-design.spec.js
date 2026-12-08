@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { projectRoutes } from '../src/data/projectRoutes.js';
 
-const source = '../Assets/figma files/obayashi-v12-2026-12-07/';
+const source = '../Assets/figma files/obayashi-v13-2026-12-08/';
 const snapshot = JSON.parse(await readFile(new URL(`${source}design-inspection.json`, import.meta.url), 'utf8'));
 const inventory = JSON.parse(await readFile(new URL(`${source}asset-reuse.json`, import.meta.url), 'utf8'));
 const geometry = Object.fromEntries(snapshot.nodes.map(n => [n.id, { x: n.absoluteBoundingBox.x - 18887, y: n.absoluteBoundingBox.y + 16353, width: n.width, height: n.height }]));
@@ -32,11 +32,11 @@ test('the home project opens the complete Obayashi 2 story and survives reload',
   await expect(page.locator('.obayashi-insight h4')).toHaveText(['Leadership','Business Development & Marketing','Engineering & Safety','HR']);
   await expect(page.locator('.obayashi-decision h3')).toHaveCount(3);
   await expect(page.locator('.obayashi-case > section')).toHaveCount(9);
+  expect(await page.locator('.obayashi-case > section[id]').evaluateAll(ns=>ns.map(n=>n.id))).toEqual(['internal-research','web-audit','design-direction','homepage','site-design','careers','retrospective']);
   await expect(page.locator('.obayashi-outcome__summary')).toContainText('The site remained unpublished.');
   await expect(page.getByRole('navigation',{name:'Project sections'})).toHaveCount(0);
   await expect(page.locator('.site-header')).toBeVisible();
-  await page.locator('.site-footer').scrollIntoViewIfNeeded();
-  await expect(page.locator('.site-footer')).toBeVisible();
+  await expect(page.locator('.site-footer')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
 
@@ -66,9 +66,10 @@ test('every exhibit opens a full-size asset and both calls to action work', asyn
   const image=await imagePromise;await image.waitForLoadState();
   expect(new URL(image.url()).pathname).toBe(await first.getAttribute('href'));await image.close();
   const audit=page.getByRole('link',{name:'View full audit',exact:true});
-  await expect(audit).toHaveAttribute('data-audit-destination','full-size-matrix');
+  await expect(audit).toHaveAttribute('data-audit-destination','external');
+  await page.context().route('https://docs.google.com/spreadsheets/**', route=>route.fulfill({contentType:'text/html',body:'<title>Obayashi audit</title>'}));
   const auditPromise=page.waitForEvent('popup');await audit.click();const auditPage=await auditPromise;await auditPage.waitForLoadState();
-  expect(new URL(auditPage.url()).pathname).toBe(await audit.getAttribute('href'));await auditPage.close();
+  expect(auditPage.url()).toBe(await audit.getAttribute('href'));await auditPage.close();
   // The live destination is separately checked once; don't depend on YouTube
   // loading or account/cookie UI in six local browser regression projects.
   await page.context().route('https://www.youtube.com/watch?v=TxbdosIT9pM',route=>route.fulfill({contentType:'text/html',body:'<title>Obayashi video destination</title>'}));
@@ -79,7 +80,7 @@ test('every exhibit opens a full-size asset and both calls to action work', asyn
 test('Figma asset bytes are preserved and local images and masks decode', async ({ page }) => {
   const external=[];page.on('request',r=>{if(!r.url().startsWith(test.info().project.use.baseURL))external.push(r.url());});
   await ready(page);
-  expect(inventory.assets).toHaveLength(28);expect(inventory.assets.filter(a=>a.exactReuse)).toHaveLength(8);
+  expect(inventory.assets).toHaveLength(30);expect(inventory.assets.filter(a=>a.exactReuse)).toHaveLength(19);
   for(const asset of inventory.assets) {
     const original=await readFile(new URL(`../${asset.sourcePath}`,import.meta.url));
     const runtime=await readFile(new URL(`../public/${asset.runtimePath}`,import.meta.url));
@@ -100,7 +101,7 @@ test('Figma asset bytes are preserved and local images and masks decode', async 
 test('desktop section spacing, text origins, image crops and laptop match the inspected frame', async ({ page }) => {
   test.skip(/mobile/.test(test.info().project.name),'The Figma source specifies a desktop frame.');
   await page.setViewportSize({width:1448,height:1000});await ready(page);
-  for(const id of ['715:21','876:411','801:35','719:21','719:48','720:52','720:49','715:36','721:58','742:12','743:13','743:11','743:14','751:13','756:213','750:64','752:29','752:26','755:105','755:103','755:100','784:10','784:7','933:13','933:10','756:222','756:219','784:36','788:45','784:34','787:39']) {
+  for(const id of ['715:21','876:411','801:35','719:21','719:48','720:52','720:49','715:36','721:58','742:12','743:13','743:11','743:14','751:13','756:213','750:64','752:29','752:26','755:103','755:100','784:10','784:7','933:13','933:10','756:222','756:219','788:45','784:34','787:39']) {
     const actual=await page.locator(`[data-figma-node="${id}"]`).boundingBox();
     for(const key of ['x','y'])expect(Math.abs(actual[key]-geometry[id][key]),`${id} ${key}`).toBeLessThan(3);
   }
@@ -119,7 +120,7 @@ test('desktop section spacing, text origins, image crops and laptop match the in
 
 test('native section dividers remain visible and old audit anchors still resolve', async ({ page }) => {
   await ready(page);
-  await expect(page.locator('.obayashi-rule')).toHaveCount(8);
+  await expect(page.locator('.obayashi-rule')).toHaveCount(9);
   for(const rule of await page.locator('.obayashi-rule:visible').all()) {
     await expect(rule).toHaveCSS('border-top-style','solid');
     expect(await rule.evaluate(n=>parseFloat(getComputedStyle(n).borderTopWidth))).toBeGreaterThan(0);
@@ -184,7 +185,7 @@ test('sections reflow without overflow or collisions from 320 to 1920 pixels', a
     for(let i=1;i<sections.length;i++)expect(sections[i].top).toBeGreaterThanOrEqual(sections[i-1].bottom-1);
     const hardware=await page.locator('.obayashi-laptop').boundingBox();const caption=await page.locator('.obayashi-careers > figcaption').boundingBox();
     if(width<1024)expect(caption.y).toBeGreaterThanOrEqual(hardware.y+hardware.height-1);
-    if(width<768)for(const node of await page.locator('.obayashi-solution-art > *').all()) {
+    if(width<768)for(const node of await page.locator('.obayashi-solution-art > *:visible').all()) {
       expect((await node.boundingBox()).width).toBeGreaterThanOrEqual(250);
     }
     for(const target of ['.obayashi-homepage-detail','.obayashi-careers-comparison','.obayashi-insights','.obayashi-decision__row']) {
@@ -199,9 +200,68 @@ test('shared pages retain navigation and both Figma case studies open the UX sel
     await page.goto(path);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     const navigation = page.getByRole('navigation', { name: 'Main navigation' });
-    await expect(navigation.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT+CONTACT']);
+    await expect(navigation.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT + CONTACT']);
     await navigation.getByRole('link', { name: 'UX', exact: true }).click();
     await expect(page).toHaveURL(/\/ux\/$/);
     await expect(page.getByRole('heading', { name: 'Selected Case Studies' })).toBeVisible();
+  }
+});
+
+test('the new header has identical content and sizing across all routes', async ({ page }) => {
+  const width = /mobile/.test(test.info().project.name) ? 390 : 1448;
+  await page.setViewportSize({width,height:1000});
+  let reference;
+  for (const path of ['/', '/ux/', '/video/', '/journalism/', '/about/', ...projectRoutes.map(p=>`/projects/${p.slug}/`)]) {
+    await page.goto(path);
+    await expect(page.getByRole('heading',{level:1})).toBeVisible();
+    await page.evaluate(()=>document.fonts.ready);
+    const measurements = await page.locator('.site-header').evaluate(header=>{
+      const rect=n=>{const r=n.getBoundingClientRect();return [r.x,r.y,r.width,r.height].map(v=>Math.round(v*100)/100);};
+      const text=[header.querySelector('.brand-name'),...header.querySelectorAll('.site-nav__label')];
+      return { logo:rect(header.querySelector('img')), text:text.map(n=>({box:rect(n),font:getComputedStyle(n).font,spacing:getComputedStyle(n).letterSpacing,text:n.textContent})) };
+    });
+    if (reference) expect(measurements, path).toEqual(reference); else reference=measurements;
+    expect(measurements.logo.slice(2)).toEqual([40,27]);
+    if (width===1448) {
+      expect(measurements.logo.slice(0,2)).toEqual([122,54]);
+      for (const [index,x] of [185,887,957,1054,1196].entries()) {
+        expect(Math.abs(measurements.text[index].box[0]-x)).toBeLessThan(1);
+        expect(Math.abs(measurements.text[index].box[1]-65)).toBeLessThan(1);
+      }
+      await expect(page.locator('.site-header .brand-name')).toHaveCSS('font-size','14px');
+      expect(await page.locator('.site-nav').evaluate(n=>parseFloat(getComputedStyle(n).lineHeight))).toBeCloseTo(16.8,3);
+    }
+  }
+});
+
+test('Markets captions stay beside their intended images without overlap', async ({ page }) => {
+  await ready(page);
+  for (const width of [320,768,1448]) {
+    await page.setViewportSize({width,height:1000});
+    for (const [id,index] of [['784:14',0],['784:16',1],['784:18',2],['876:435',3]]) {
+      const caption=await page.locator(`[data-figma-node="${id}"]`).boundingBox();
+      const image=await page.locator('.obayashi-market-stages > a').nth(index).boundingBox();
+      expect(caption.y+caption.height,`${id} at ${width}`).toBeLessThanOrEqual(image.y);
+      expect(Math.abs(caption.x-image.x)).toBeLessThan(3);
+    }
+    const overview=await page.locator('[data-figma-node="784:17"]').boundingBox();
+    const wireframe=await page.locator('.obayashi-market-stages > a').nth(1).boundingBox();
+    expect(overview.y).toBeGreaterThanOrEqual(wireframe.y+wireframe.height);
+  }
+});
+
+test('rendered copy and text colors match the approved live Figma text ranges', async ({ page }) => {
+  await ready(page);
+  for (const node of snapshot.nodes.filter(n=>n.type==='TEXT')) {
+    const target=page.locator(`.obayashi-case [data-figma-node="${node.id}"]`);
+    if (!await target.count()) continue;
+    await expect(target).toHaveText(node.characters.replace(/\u2028/g,'\n').trim());
+    const segments=target.locator(':scope > span, :scope > strong');
+    for (let i=0;i<node.segments.length;i++) {
+      const paint=node.segments[i].fills.find(p=>p.type==='SOLID'&&p.visible);
+      if (!paint) continue;
+      const {r,g,b}=paint.color;
+      await expect(segments.nth(i)).toHaveCSS('color',`rgb(${[r,g,b].map(v=>Math.round(v*255)).join(', ')})`);
+    }
   }
 });

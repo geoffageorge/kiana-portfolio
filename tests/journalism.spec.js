@@ -26,12 +26,12 @@ test('version 5 shares the four Figma navigation options, preserved branding, an
   for (const path of ['/', '/journalism/', '/video/', '/about/', '/projects/obayashi/', '/projects/pointly/']) {
     await ready(page, path);
     const nav = page.getByRole('navigation', { name: 'Main navigation' });
-    await expect(nav.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT+CONTACT']);
+    await expect(nav.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT + CONTACT']);
     for (const [index, href] of ['/ux/', '/video/', '/journalism/', '/about/'].entries()) await expect(nav.getByRole('link').nth(index)).toHaveAttribute('href', href);
     await expect(page.locator('.site-header .brand-name')).toHaveText('Kiana George');
     await expect(page.locator('.site-header .brand-name__descriptor')).toHaveCount(0);
     await expect(page.locator('.site-header').getByText('SOCIAL MEDIA', { exact: true })).toHaveCount(0);
-    await expect(page.locator('.site-header__brand img')).toHaveAttribute('src', '/assets/brand/ki-logo-v4.svg');
+    await expect(page.locator('.site-header__brand img')).toHaveAttribute('src', '/assets/obayashi-v13-figma/imgLogo2.svg');
   }
   const nav = page.getByRole('navigation', { name: 'Main navigation' });
   await nav.getByRole('link', { name: 'JOURNALISM', exact: true }).click();
@@ -44,7 +44,7 @@ test('version 5 shares the four Figma navigation options, preserved branding, an
   await page.reload();
   await expect(page).toHaveTitle('Video / Kiana George');
   await expect(page.locator('.site-footer__connect')).toHaveAttribute('href', '/about/');
-  await nav.getByRole('link', { name: 'ABOUT+CONTACT', exact: true }).click();
+  await nav.getByRole('link', { name: 'ABOUT + CONTACT', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Curious George, Literally');
   await nav.getByRole('link', { name: 'UX', exact: true }).click();
   await expect(page).toHaveURL(/\/ux\/$/);

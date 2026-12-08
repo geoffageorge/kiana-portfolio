@@ -1,0 +1,15 @@
+{
+  "checkedDate": "2026-12-08",
+  "audit": {
+    "url": "https://docs.google.com/spreadsheets/d/1olo2JSdOt_jBMGCvAnxbf2LmgKWVu_GezZE_uT4MyaA/edit?usp=sharing",
+    "sourceNode": "755:96",
+    "interactionId": "1015:7",
+    "trigger": "ON_CLICK",
+    "action": "OPEN_URL",
+    "httpStatus": 200
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=TxbdosIT9pM",
+    "note": "Preserved previously approved destination."
+  }
+}

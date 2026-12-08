@@ -5,7 +5,7 @@ export default function Navigation({ uxHref, videoHref, journalismHref, aboutHre
     <nav className="site-nav" aria-label="Main navigation">
       {[
         ['ux', 'UX', uxHref], ['video', 'VIDEO', videoHref],
-        ['journalism', 'JOURNALISM', journalismHref], ['about', 'ABOUT+CONTACT', aboutHref],
+        ['journalism', 'JOURNALISM', journalismHref], ['about', 'ABOUT + CONTACT', aboutHref],
       ].map(([key, label, href]) => <a key={key} href={href} aria-current={activePage === key ? 'page' : undefined}><span className="site-nav__label">{label}</span></a>)}
     </nav>
   );

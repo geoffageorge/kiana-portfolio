@@ -33,15 +33,16 @@ test('every header and footer uses the requested yellow half circle and footer h
   for(const path of ['/','/about/','/projects/obayashi/','/projects/pointly/']) {
     await ready(page,path);
     const logos=page.locator('.site-header__brand img,.site-footer__brand > img');
-    await expect(logos).toHaveCount(2);
+    await expect(logos).toHaveCount(path === '/projects/obayashi/' ? 1 : 2);
     for(const logo of await logos.all()) {
-      await expect(logo).toHaveAttribute('src','/assets/brand/ki-logo-v4.svg');
+      await expect(logo).toHaveAttribute('src',await logo.evaluate(n=>n.closest('.site-header')?'/assets/obayashi-v13-figma/imgLogo2.svg':'/assets/brand/ki-logo-v4.svg'));
       expect(await logo.evaluate(image=>{
         const c=document.createElement('canvas');c.width=57;c.height=38;
         const ctx=c.getContext('2d');ctx.drawImage(image,0,0,57,38);
         return [...ctx.getImageData(46,13,1,1).data];
-      })).toEqual([239,221,18,255]);
+      })).toEqual(await logo.evaluate(n=>n.closest('.site-header')?[244,207,20,255]:[239,221,18,255]));
     }
+    if(path === '/projects/obayashi/') { await expect(page.locator('.site-footer')).toHaveCount(0); continue; }
     const connect=page.locator('.site-footer__connect');
     await connect.hover();
     await expect(connect).toHaveCSS('color','rgb(197, 205, 206)');
@@ -106,7 +107,7 @@ test('Careers 2 scrolls automatically inside the laptop, loops, and respects red
 });
 
 test('both case studies paint all native dividers and the updated Pointly research assets',async({page})=>{
-  for(const [slug,count] of [['obayashi',8],['pointly',5]]) {
+  for(const [slug,count] of [['obayashi',9],['pointly',5]]) {
     await ready(page,`/projects/${slug}/`);
     const rules=page.locator(`.${slug}-rule`);
     await expect(rules).toHaveCount(count);
@@ -114,7 +115,7 @@ test('both case studies paint all native dividers and the updated Pointly resear
       await expect(rule.locator('img')).toHaveCount(0);
       await expect(rule).toHaveCSS('border-top-style','solid');
       const onDarkPanel = await rule.evaluate(n=>Boolean(n.closest('.obayashi-direction')));
-      await expect(rule).toHaveCSS('border-top-color',onDarkPanel?'rgb(96, 103, 108)':'rgb(0, 0, 0)');
+      await expect(rule).toHaveCSS('border-top-color',onDarkPanel?'rgb(88, 96, 110)':slug==='obayashi'?'rgb(124, 139, 152)':'rgb(0, 0, 0)');
       expect(await rule.evaluate(n=>parseFloat(getComputedStyle(n).borderTopWidth)*devicePixelRatio)).toBeGreaterThanOrEqual(.999);
     }
   }

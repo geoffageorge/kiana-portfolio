@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="167.182" height="36" viewBox="0 0 167.182 36" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Rectangle 184">
+<use xlink:href="#stroke0_0_33" fill="#3097EC" fill-opacity="0.811765"/>
+<mask id="stroke1_0_33" fill="white">
+<use xlink:href="#stroke0_0_33"/>
+</mask>
+<path d="M18 36H149.182C159.123 36 167.182 27.9411 167.182 18C167.182 8.05887 159.123 0 149.182 0H18C8.05888 0 0 8.05887 0 18C0 27.9411 8.05888 36 18 36Z" stroke-width="2" stroke="#3097EC" stroke-opacity="0.811765" mask="url(#stroke1_0_33)"/>
+</g>
+<defs>
+<path id="stroke0_0_33" d="M0 18C0 8.05887 8.05888 0 18 0H149.182C159.123 0 167.182 8.05887 167.182 18C167.182 27.9411 159.123 36 149.182 36H18C8.05888 36 0 27.9411 0 18Z"/>
+</defs>
+</svg>

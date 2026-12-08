@@ -35,7 +35,7 @@ test('Video 2 replaces the archived Video page with all three Figma sections and
   await expect(page.locator('.video-feature__play')).toHaveCount(2);
   for (const heading of await page.locator('.video-page h2').all()) await expect(heading).toHaveCSS('font-size', '32px');
   const nav = page.getByRole('navigation', { name: 'Main navigation' });
-  await expect(nav.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT+CONTACT']);
+  await expect(nav.getByRole('link')).toHaveText(['UX', 'VIDEO', 'JOURNALISM', 'ABOUT + CONTACT']);
   await expect(nav.getByRole('link', { name: 'VIDEO', exact: true })).toHaveAttribute('aria-current', 'page');
   await expect(page.locator('.site-header .brand-name')).toHaveText('Kiana George');
   await expect(page.locator('.site-header .brand-name__descriptor')).toHaveCount(0);

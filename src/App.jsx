@@ -35,7 +35,6 @@ export default function App() {
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <SiteHeader
-        variant={isPointly ? 'pointly' : isObayashi ? 'obayashi' : 'default'}
         site={site}
         homeHref={projectSlug || isSectionPage ? siteUrl() : '#top'}
         activePage={showAbout ? 'about' : showJournalism ? 'journalism' : showVideo ? 'video' : showUX ? 'ux' : undefined}
@@ -47,7 +46,7 @@ export default function App() {
           </Suspense>
         ) : <><HeroSection /><SelectedWork projects={projects} onSelect={(project) => setDialog({ kind: 'project', title: `Project ${project.number}`, project })} /></>}
       </main>
-      <SiteFooter site={site} />
+      {!isObayashi && <SiteFooter site={site} />}
       <Modal open={Boolean(dialog)} onClose={closeDialog} returnFocus={dialog?.returnFocus} title={dialog?.title ?? ''} className={dialog?.kind === 'image' ? 'portfolio-modal--image' : ''}>
         {dialog?.kind === 'image' && <div className="modal-copy">
           <img className="modal-evidence-image" src={dialog.image.src} alt={dialog.image.alt} width={dialog.image.width ?? 1200} height={dialog.image.height ?? 750} />

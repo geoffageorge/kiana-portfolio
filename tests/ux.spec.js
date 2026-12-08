@@ -24,7 +24,7 @@ test('UX opens its own page from every shared menu and the brand still returns h
   for (const path of ['/', '/video/', '/journalism/', '/about/', '/projects/obayashi/', '/projects/pointly/']) {
     await page.goto(path);
     const nav=page.getByRole('navigation', {name:'Main navigation'});
-    await expect(nav.getByRole('link')).toHaveText(['UX','VIDEO','JOURNALISM','ABOUT+CONTACT']);
+    await expect(nav.getByRole('link')).toHaveText(['UX','VIDEO','JOURNALISM','ABOUT + CONTACT']);
     await expect(nav.getByRole('link',{name:'UX',exact:true})).toHaveAttribute('href','/ux/');
     await nav.getByRole('link',{name:'UX',exact:true}).click();
     await expect(page).toHaveURL(/\/ux\/$/);

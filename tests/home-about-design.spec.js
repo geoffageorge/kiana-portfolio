@@ -116,7 +116,7 @@ test('version 2 source assets remain archived unchanged', async ({ request }) =>
 
 test('About+Contact is a full page with the revised Figma biography, contact details and desktop geometry', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: 'ABOUT+CONTACT', exact: true }).click();
+  await page.getByRole('link', { name: 'ABOUT + CONTACT', exact: true }).click();
   await expect(page).toHaveURL(/\/about\/$/);
   await page.reload();
   await expect(page).toHaveTitle('About + Contact / Kiana George');
@@ -185,8 +185,9 @@ test('the revised footer and four-link navigation appear on every active page', 
   for (const path of ['/', '/about/', '/journalism/', '/video/', '/projects/obayashi/', '/projects/pointly/', '/projects/template/']) {
     await page.goto(path);
     const nav = page.getByRole('navigation', { name: 'Main navigation' });
-    await expect(nav.getByRole('link')).toHaveText(['UX','VIDEO','JOURNALISM','ABOUT+CONTACT']);
+    await expect(nav.getByRole('link')).toHaveText(['UX','VIDEO','JOURNALISM','ABOUT + CONTACT']);
     await expect(nav.getByRole('button')).toHaveCount(0);
+    if (path === '/projects/obayashi/') { await expect(page.locator('.site-footer')).toHaveCount(0); continue; }
     await expect(page.locator('.site-footer')).toHaveCSS('background-color', 'rgb(60, 68, 75)');
     if (page.viewportSize().width === 1440) {
       const footer = await page.locator('.site-footer').boundingBox();

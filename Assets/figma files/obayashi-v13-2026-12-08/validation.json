@@ -1,0 +1,71 @@
+{
+  "validatedDate": "2026-12-08",
+  "productionBuild": "passed",
+  "uniqueRegressionTests": {
+    "passed": 451,
+    "skipped": 3,
+    "failed": 0
+  },
+  "projects": {
+    "desktop": {
+      "passed": 79
+    },
+    "mobile": {
+      "passed": 78,
+      "skipped": 1
+    },
+    "safari-webkit": {
+      "passed": 74
+    },
+    "safari-mobile": {
+      "passed": 73,
+      "skipped": 1
+    },
+    "firefox": {
+      "passed": 74
+    },
+    "firefox-mobile": {
+      "passed": 73,
+      "skipped": 1
+    }
+  },
+  "rerun": {
+    "reason": "WebKit serializes the 16.8px line height as 16.799999px. The assertion now compares numeric values within 0.001px.",
+    "scope": "Global header test across all six configurations",
+    "passed": 6
+  },
+  "environment": "Missing WebKit/Firefox binaries were installed in /private/tmp/kiana-v13-browsers; the four affected projects were then rerun. No application changes were needed for the browser environment.",
+  "visualReview": {
+    "engines": [
+      "Chrome",
+      "WebKit",
+      "Firefox"
+    ],
+    "widths": [
+      1448,
+      390
+    ],
+    "previews": [
+      "chrome-desktop-preview.jpg",
+      "chrome-mobile-preview.jpg",
+      "webkit-desktop-preview.jpg",
+      "webkit-mobile-preview.jpg",
+      "firefox-desktop-preview.jpg",
+      "firefox-mobile-preview.jpg"
+    ]
+  },
+  "sourceAssets": {
+    "verified": 30,
+    "exactReuse": 19,
+    "newSvgExports": 11
+  },
+  "limitations": [
+    "WebKit covers the Safari engine, not native Safari.",
+    "Phone checks use emulation or phone-sized viewports, not physical devices."
+  ],
+  "commands": [
+    "npm run build",
+    "PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --workers=6",
+    "PLAYWRIGHT_BROWSERS_PATH=/private/tmp/kiana-v13-browsers PORTFOLIO_TEST_TARGET=production PORTFOLIO_TEST_CROSS_BROWSER=1 npx playwright test --project=safari-webkit --project=safari-mobile --project=firefox --project=firefox-mobile --workers=6"
+  ]
+}

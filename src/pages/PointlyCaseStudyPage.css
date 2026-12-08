@@ -8,7 +8,7 @@
 
 /* Figma frame 90:18, October 22 version 4 revision, 1440 × 10571. Content uses normal grid/flow;
    positioning is limited to the reference's overlapping artwork. */
-.pointly-case { --pointly-blue: #88cffd; --pointly-lime: #e7ef52; --pointly-gray: #f7f7f7; --pointly-mono: 'Fira Mono', monospace; padding-top: 19px; color: #000; font-family: 'Inter', sans-serif; font-size: 16px; line-height: 26px; font-optical-sizing: none; }
+.pointly-case { --pointly-blue: #88cffd; --pointly-lime: #e7ef52; --pointly-gray: #f7f7f7; --pointly-mono: 'Fira Mono', monospace; padding-top: 16px; color: #000; font-family: 'Inter', sans-serif; font-size: 16px; line-height: 26px; font-optical-sizing: none; }
 .pointly-case *, .pointly-case *::before, .pointly-case *::after { box-sizing: border-box; }
 .pointly-case :is(h1,h2,h3,h4,p,figure,blockquote,ul,ol,dl,dd) { margin: 0; }
 .pointly-case :is(h1,h2,h3,h4) { color: #000; font-family: 'Inter', sans-serif; font-weight: 700; }

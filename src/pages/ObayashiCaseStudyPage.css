@@ -4,22 +4,23 @@
 
 /* Figma 715:7. Sections stay in document flow; positioning is local to artwork. */
 .page-container--obayashi { width: min(1208px, calc(100% - 80px)); }
-.obayashi-case { --obayashi-blue: #00abcf; padding-top: 40px; color: #282c31; font: 400 15px/24px 'Obayashi Inter', sans-serif; font-optical-sizing: none; }
+.obayashi-case { --obayashi-blue: #3097ec; padding-top: 88px; color: #282c31; font: 400 15px/24px 'Obayashi Inter', sans-serif; font-optical-sizing: none; }
 .obayashi-case *, .obayashi-case *::before, .obayashi-case *::after { box-sizing: border-box; }
 .obayashi-case :is(h1,h2,h3,h4,p,figure,blockquote,ul,ol,dl,dd) { margin: 0; }
 .obayashi-case [data-figma-node] { white-space: pre-line; }
 .obayashi-case strong { font-weight: 700; }
 .obayashi-case img { display: block; }
 .obayashi-case .obayashi-label { margin: 0; }
-.obayashi-heading { margin-top: 20px !important; }
+.obayashi-heading { margin-top: 15px !important; }
 .obayashi-body { margin-top: 15px !important; }
-.obayashi-intro { display: grid; grid-template-columns: 616fr 592fr; min-height: 250px; }
-.obayashi-project-details { padding-top: 3px; align-self: start; }
+.obayashi-intro { display: grid; grid-template-columns: 616fr 592fr; min-height: 243px; }
+.obayashi-intro > h1 { align-self: start; margin-top: 5px; }
+.obayashi-project-details { align-self: start; }
 .obayashi-intro__summary { max-width: 539px; }
 .obayashi-facts { margin-top: 27px !important; }
 .obayashi-facts > div { display: grid; grid-template-columns: 55px minmax(0,1fr); }
 .obayashi-facts dd { white-space: normal !important; }
-.obayashi-showcase { position: relative; width: calc(100% - 4px); margin-left: 2px; aspect-ratio: 1204 / 562; overflow: hidden; border-radius: 16px; background: #5193ce; }
+.obayashi-showcase { position: relative; width: calc(100% - 4px); margin-left: 2px; aspect-ratio: 1204 / 562; overflow: hidden; border-radius: 16px; background: #4a6781; }
 .obayashi-showcase > a { position: absolute; }
 .obayashi-exhibit { display: block; min-width: 0; }
 .obayashi-exhibit:hover { filter: brightness(.985); }
@@ -29,52 +30,55 @@
 .obayashi-image-layer img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
 .obayashi-bordered .obayashi-image-viewport::after { content: ''; position: absolute; inset: 0; border: .5px solid #d9d9d9; pointer-events: none; }
 .obayashi-two-column { display: grid; grid-template-columns: 586px minmax(0,1fr); gap: 30px; }
-.obayashi-problem { margin-top: 93px; margin-left: 1px; min-height: 393px; }
-.obayashi-problem > .obayashi-two-column { margin-top: 20px; gap: 29px; }
-.obayashi-problem .obayashi-two-column > div { display: grid; gap: 15px; grid-template-rows: 47px 48px 48px 48px; }
-.obayashi-solution { padding-bottom: 176px; }
+.obayashi-problem { margin-top: 70px; margin-left: 1px; min-height: 355px; }
+.obayashi-problem > .obayashi-two-column { margin-top: 15px; gap: 29px; }
+.obayashi-problem .obayashi-two-column > div { display: grid; padding-top: 5px; gap: 15px; grid-template-rows: 47px 48px 48px 48px; }
+.obayashi-solution { padding-bottom: 209px; }
 .obayashi-solution > :is(.obayashi-label,.obayashi-heading) { margin-left: 1px; }
 .obayashi-solution > h2 { max-width: 546px; }
-.obayashi-solution-art { position: relative; aspect-ratio: 1208 / 785; margin-top: 94px; }
+.obayashi-solution-art { position: relative; aspect-ratio: 1208 / 785; margin-top: 88px; }
 .obayashi-solution-art > *, .obayashi-market-stages > * { position: absolute; }
-.obayashi-case .obayashi-careers { display: grid; grid-template-columns: minmax(0,213fr) minmax(0,802fr); width: calc(100% - 193px); margin: 117px -9px 0 202px; }
+.obayashi-case .obayashi-careers { display: grid; grid-template-columns: minmax(0,213fr) minmax(0,802fr); width: calc(100% - 193px); margin: 128px -9px 0 202px; }
+.obayashi-slider-border { border: .5px solid #d9d9d9; pointer-events: none; }
+.obayashi-image-cleanup { background: #fff; pointer-events: none; }
 .obayashi-careers .obayashi-laptop { grid-column: 2; grid-row: 1; aspect-ratio: 802 / 489; }
 .obayashi-careers > figcaption { grid-column: 1; grid-row: 1; width: 229px; max-width: 108%; padding-top: 166px; }
 .obayashi-careers > figcaption > span { display: block; }
 .obayashi-research { margin-left: 2px; }
 /* Native borders preserve the thin Figma strokes in WebKit as well. */
 .obayashi-rule { height: 1px; border-top: .5px solid #000; }
-.obayashi-research > .obayashi-rule:first-of-type { margin-top: 25.8px; }
-.obayashi-research > .obayashi-label { margin-top: 41px; }
-.obayashi-research > .obayashi-two-column { margin-top: 20px; grid-template-columns: 584px minmax(0,1fr); gap: 29px; height: 143px; }
-.obayashi-insights-label { margin: 31px 0 0 12px !important; }
-.obayashi-insights { display: grid; grid-template-columns: repeat(4,minmax(0,281.014px)); gap: 25.91px; width: calc(100% - 4.22px); min-height: 283.01px; margin-top: 17.82px; }
+.obayashi-research > .obayashi-rule:first-of-type { margin-top: 22.8px; }
+.obayashi-research > .obayashi-label { margin-top: 80px; }
+.obayashi-research > .obayashi-two-column { margin-top: 15px; grid-template-columns: 584px minmax(0,1fr); gap: 29px; height: 143px; }
+.obayashi-research > .obayashi-two-column > p { transform: translateY(-38px); }
+.obayashi-insights-label { margin: 42px 0 0 12px !important; }
+.obayashi-insights { display: grid; grid-template-columns: repeat(4,minmax(0,281.014px)); gap: 25.91px; width: calc(100% - 4.22px); min-height: 283.01px; margin-top: 15.82px; }
 .obayashi-insight { position: relative; border: 1px solid #d9d9d9; border-radius: 16px; background: #f7f7f7; height: 281.014px; padding: 113.59px 24px 15px 35.87px; }
 .obayashi-insight:nth-child(2) { margin-top: 1.99px; padding-top: 111.6px; }
 .obayashi-insight:nth-child(3) { padding-left: 27.9px; padding-right: 16px; }
 .obayashi-insight > p { margin-top: 7.97px; }
-.obayashi-insight__icon { position: absolute; width: auto; height: 25px; right: 34px; top: 94.9px; }
-.obayashi-insight:nth-child(3) .obayashi-insight__icon { right: 31px; }
-.obayashi-insight:last-child .obayashi-insight__icon { right: 27px; }
-.obayashi-insight__hr { width: 23.3px; }
-.obayashi-insight__hr img:first-child { width: 100%; height: 100%; }
-.obayashi-insight__hr img:last-child { position: absolute; right: 1px; bottom: 1px; width: 9.27px; height: 8.75px; }
-.obayashi-quote { margin: 81.17px 0 0 219px !important; max-width: 764px; }
+.obayashi-insight__icon { position: absolute; width: auto; height: auto; right: 32px; top: 110.76px; }
+.obayashi-insight:nth-child(2) .obayashi-insight__icon { right: 28px; top: 108.77px; }
+.obayashi-insight:nth-child(3) .obayashi-insight__icon { right: 31px; top: 111.74px; }
+.obayashi-insight:last-child .obayashi-insight__icon { right: 27px; top: 109.7px; }
+.obayashi-insight__hr { width: 23.2945px; height: 25.3547px; }
+.obayashi-insight__hr img:last-child { position: absolute; left: 13.027px; top: 15.427px; }
+.obayashi-quote { margin: 113.17px 0 0 219px !important; max-width: 764px; }
 .obayashi-quote blockquote { min-height: 139px; height: 139px; }
 .obayashi-quote figcaption { margin: 32px 0 0 312px; }
-.obayashi-research > .obayashi-rule:last-child { margin: 82.56px 2.1px 0 12.08px; }
-.obayashi-audit { display: grid; grid-template-columns: 548fr 475fr; gap: 128px; margin: 115.44px 55px 0 2px; min-height: 509px; }
-.obayashi-audit > div:first-child { padding-top: 10px; }
+.obayashi-research > .obayashi-rule:last-child { margin: 143px 2px 0 0; }
+.obayashi-audit { display: grid; grid-template-columns: 548fr 475fr; gap: 128px; margin: 85px 55px 0 2px; min-height: 506px; }
+.obayashi-audit > div:first-child { padding-top: 7px; }
 .obayashi-audit h2 { max-width: 490px; }
 .obayashi-audit .obayashi-body { max-width: 486px; }
 .obayashi-cta { display: grid; place-items: center; width: 167.18px; min-height: 36px; padding: 6px 14px; border: 1px solid var(--obayashi-blue); border-radius: 24px; background: var(--obayashi-blue); color: #fff; font: 500 13px/22px 'Obayashi Fira Mono',monospace; text-align: center; }
-.obayashi-cta:hover { background: #008eac; border-color: #008eac; }
-.obayashi-audit .obayashi-cta { margin: 6px 0 0 17px; }
-.obayashi-dark { width: calc(100vw - 14px); margin-left: calc((100% - 100vw) / 2 + 11px); background: #000; color: #d1d1d6; }
+.obayashi-cta:hover { background: #167bc9; border-color: #167bc9; }
+.obayashi-audit .obayashi-cta { margin: 6px 0 0 17px; background: rgb(48 151 236 / 81.176%); border-color: rgb(48 151 236 / 81.176%); }
+.obayashi-dark { width: 100vw; margin-left: calc((100% - 100vw) / 2); background: #000; color: #d1d1d6; }
 .obayashi-direction { min-height: 1184px; padding: 112px 40px 164px; }
-.obayashi-direction__inner { max-width: 785px; margin-inline: auto; transform: translateX(-1.5px); }
+.obayashi-direction__inner { max-width: 785px; margin-inline: auto; transform: translateX(2.5px); }
 .obayashi-direction h2 { max-width: 687px; }
-.obayashi-direction__intro { height: 71px; margin-top: 20px !important; max-width: 724px; }
+.obayashi-direction__intro { height: 71px; margin-top: 25px !important; max-width: 724px; }
 .obayashi-direction .obayashi-rule { border-color: #60676c; border-width: 1px 0 0; }
 .obayashi-decisions__head { display: grid; grid-template-columns: 422px 1fr; height: 43px; padding: 9px 0 0 32px; }
 .obayashi-decision__row { display: grid; grid-template-columns: 70px 261px minmax(0,1fr); min-height: 207px; padding: 33px 0 0 32px; }
@@ -86,14 +90,16 @@
 .obayashi-decision__evidence ul { list-style: none; padding: 0; max-width: 311.91px; }
 .obayashi-decision__evidence li + li { margin-top: 19px; }
 .obayashi-decision--1 .obayashi-decision__evidence ul { max-width: 268.06px; }
-.obayashi-vertical-rule { position: absolute; left: 51px; top: -6px; height: 145px; border-left: 1px solid #60676c; }
+.obayashi-vertical-rule { position: absolute; left: 51px; top: -6px; height: 145px; border-left: 1px solid #58606e; }
 .obayashi-decision:last-child .obayashi-vertical-rule { top: -11px; height: 191px; }
-.obayashi-markets { margin-top: 176px; }
-.obayashi-markets > h2 { margin-top: 19px !important; max-width: 336px; }
+.obayashi-markets { margin-top: 102px; margin-left: 2px; }
+.obayashi-markets > h2 { margin-top: 15px !important; max-width: 336px; }
 .obayashi-markets > .obayashi-body { max-width: 587px; }
-.obayashi-market-stages { position: relative; margin-top: 58px; aspect-ratio: 1208 / 460; }
-.obayashi-markets > .obayashi-rule { margin-top: 135px; }
-.obayashi-homepage { margin-top: 62px; }
+.obayashi-market-stages { position: relative; width: calc(100% + 2px); margin-left: -2px; margin-top: 62px; aspect-ratio: 1208 / 520; }
+.obayashi-market-caption { width: 159px; }
+.obayashi-markets > .obayashi-rule { margin-top: 101px; margin-left: -2px; }
+.obayashi-homepage { margin-top: 122px; }
+.obayashi-homepage > .obayashi-rule { margin-top: 157.78px; }
 .obayashi-homepage > h2 { max-width: 336px; }
 .obayashi-homepage-detail { display: grid; grid-template-columns: minmax(0,420.523px) minmax(0,1fr); gap: 57.417px; margin: 81.62px 0 0 305.06px; }
 .obayashi-homepage-detail > .obayashi-exhibit .obayashi-image-viewport::after { border-width: 1px; }
@@ -102,10 +108,10 @@
 .obayashi-homepage-notes > p { max-width: 343px; }
 .obayashi-homepage-notes > p:nth-child(2) { margin: 393px 0 0 6px; }
 .obayashi-homepage-notes > p:nth-child(3) { margin: 126px 0 0 6px; }
-.obayashi-careers-redesign { margin: 177.78px 0 0 2px; }
-.obayashi-careers-redesign > h2 { max-width: 407px; margin-top: 19px !important; }
+.obayashi-careers-redesign { margin: 102px 0 0 2px; }
+.obayashi-careers-redesign > h2 { max-width: 407px; margin-top: 18px !important; }
 .obayashi-careers-redesign > .obayashi-body { max-width: 542px; }
-.obayashi-careers-comparison { display: grid; grid-template-columns: 317.884px 317.884px minmax(0,386px); column-gap: 89.816px; margin-top: 91px; }
+.obayashi-careers-comparison { display: grid; grid-template-columns: 317.884px 317.884px minmax(0,386px); column-gap: 89.816px; margin-top: 133px; }
 .obayashi-careers-after > .obayashi-exhibit { margin-top: 14.28px; }
 .obayashi-careers-notes { padding-top: 100px; }
 .obayashi-careers-notes > p:first-child { max-width: 358px; min-height: 265px; }
@@ -114,8 +120,8 @@
 .obayashi-careers-video > .obayashi-cta { width: 146.27px; margin-top: 5px; }
 .obayashi-careers-notes > p:nth-last-child(2) { margin-top: 177px; max-width: 378px; min-height: 126px; }
 .obayashi-careers-notes > p:last-child { margin-top: 294px; max-width: 353px; }
-.obayashi-outcome { margin-top: 249.153px; min-height: 686px; padding: 74px 0 100px; }
-.obayashi-outcome__inner { width: min(1208px, calc(100% - 80px)); margin-inline: auto; transform: translateX(-4px); }
+.obayashi-outcome { margin-top: 212.153px; min-height: 808px; padding: 104px 0 100px; }
+.obayashi-outcome__inner { width: min(1208px, calc(100% - 80px)); margin-inline: auto; }
 .obayashi-outcome__summary { margin-top: 13px !important; max-width: 1011px; }
 .obayashi-outcome .obayashi-two-column { margin-top: 42px; gap: 28px; }
 .obayashi-outcome .obayashi-heading { margin-top: 13px !important; }
@@ -131,7 +137,7 @@
   .obayashi-facts > div { grid-template-columns: 55px minmax(0,1fr); margin-bottom: 5px; }
   .obayashi-insights { gap: 20px; }
   .obayashi-insight { height: auto; min-height: 300px; padding: 90px 20px 24px !important; }
-  .obayashi-insight__icon { top: 48px; right: 20px; }
+  .obayashi-insight:nth-child(n) .obayashi-insight__icon { top: 48px; right: 20px; }
   .obayashi-quote { margin-inline: auto !important; }
   .obayashi-audit { gap: 60px; margin-right: 0; }
   .obayashi-case .obayashi-careers { width: 100%; margin-left: 0; margin-right: 0; grid-template-columns: 229px minmax(0,1fr); gap: 20px; }
@@ -157,11 +163,13 @@
   .obayashi-solution-art > p:nth-child(3) { grid-column: 1; grid-row: 3; }
   .obayashi-solution-art > a:nth-child(4) { grid-column: 1; grid-row: 4; }
   .obayashi-solution-art > a:nth-child(5) { grid-column: 2; grid-row: 2 / 5; }
-  .obayashi-solution-art > p:last-child { grid-column: 2; grid-row: 5; }
+  .obayashi-solution-art > .obayashi-solution-art__case { grid-column: 2; grid-row: 5; }
+  .obayashi-solution-art > .obayashi-slider-border, .obayashi-solution-art > .obayashi-image-cleanup { display: none; }
   .obayashi-case .obayashi-careers { margin-top: 64px; grid-template-columns: 1fr; gap: 24px; }
   .obayashi-careers .obayashi-laptop { grid-column: 1; grid-row: 1; }
   .obayashi-careers > figcaption { grid-column: 1; grid-row: 2; padding: 0; width: auto; max-width: 100%; }
   .obayashi-research > .obayashi-two-column { grid-template-columns: 1fr; gap: 24px; height: auto; }
+  .obayashi-research > .obayashi-two-column > p { transform: none; }
   .obayashi-research { margin-left: 0; }
   .obayashi-insights { grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
   .obayashi-insight { min-height: 260px; margin: 0 !important; }
@@ -184,11 +192,19 @@
   .obayashi-decision__evidence li + li { margin-top: 12px; }
   .obayashi-vertical-rule { display: none; }
   .obayashi-markets, .obayashi-homepage, .obayashi-careers-redesign { margin: 64px 0 0; }
-  .obayashi-market-stages { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; aspect-ratio: auto; margin-top: 40px; align-items: start; }
+  .obayashi-market-stages { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; width: 100%; margin-left: 0; aspect-ratio: auto; margin-top: 40px; align-items: start; }
   .obayashi-market-stages > * { position: static; width: 100% !important; height: auto !important; }
-  .obayashi-market-stages > p:nth-child(5) { grid-row: 2; grid-column: 2; }
-  .obayashi-market-stages > a:nth-child(4) { grid-row: 3; }
+  .obayashi-market-caption--sketch { grid-area: 1 / 1; }
+  .obayashi-market-caption--wireframe { grid-area: 1 / 2; }
+  .obayashi-market-caption--overview { grid-area: 3 / 2; }
+  .obayashi-market-stages > a:nth-of-type(1) { grid-area: 2 / 1; }
+  .obayashi-market-stages > a:nth-of-type(2) { grid-area: 2 / 2; }
+  .obayashi-market-stages > p[data-figma-node="784:18"] { grid-area: 4 / 1; }
+  .obayashi-market-stages > p[data-figma-node="876:435"] { grid-area: 4 / 2; }
+  .obayashi-market-stages > a:nth-of-type(3) { grid-area: 5 / 1; }
+  .obayashi-market-stages > a:nth-of-type(4) { grid-area: 5 / 2; }
   .obayashi-markets > .obayashi-rule { margin-top: 64px; }
+  .obayashi-homepage > .obayashi-rule { margin-top: 64px; }
   .obayashi-homepage-detail { margin: 40px 0 0; gap: 24px; }
   .obayashi-homepage-notes { padding-top: 0; }
   .obayashi-homepage-notes > p:nth-child(n) { margin: 0 0 40px; }
