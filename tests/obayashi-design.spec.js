@@ -5,8 +5,10 @@ import { projectRoutes } from '../src/data/projectRoutes.js';
 
 const source = '../Assets/figma files/obayashi-v13-2026-12-08/';
 const snapshot = JSON.parse(await readFile(new URL(`${source}design-inspection.json`, import.meta.url), 'utf8'));
+const revision = JSON.parse(await readFile(new URL('../Assets/figma files/obayashi-v14-2026-12-09/design-inspection.json', import.meta.url), 'utf8'));
+const imageNodes = [...snapshot.nodes, ...revision.nodes];
 const inventory = JSON.parse(await readFile(new URL(`${source}asset-reuse.json`, import.meta.url), 'utf8'));
-const geometry = Object.fromEntries(snapshot.nodes.map(n => [n.id, { x: n.absoluteBoundingBox.x - 18887, y: n.absoluteBoundingBox.y + 16353, width: n.width, height: n.height }]));
+const geometry = Object.fromEntries(imageNodes.map(n => [n.id, { x: n.absoluteBoundingBox.x - 18887, y: n.absoluteBoundingBox.y + 16353, width: n.width, height: n.height }]));
 
 async function ready(page) {
   await page.goto('/projects/obayashi/');
@@ -17,6 +19,65 @@ async function ready(page) {
     await document.fonts.ready;
   });
 }
+
+test('revised insight icons stay in the top right and Careers shows Before beside After', async ({ page }) => {
+  await ready(page);
+  for (const width of [320, 390, 768, 1024, 1448]) {
+    await page.setViewportSize({ width, height: 1000 });
+    const cards = page.locator('.obayashi-insight');
+    for (let i = 0; i < 4; i++) {
+      const card = await cards.nth(i).boundingBox();
+      const icon = await cards.nth(i).locator('.obayashi-insight__icon').boundingBox();
+      const heading = await cards.nth(i).locator('h4').boundingBox();
+      expect(icon.y - card.y).toBeGreaterThan(20);
+      expect(icon.y - card.y).toBeLessThan(30);
+      expect(card.x + card.width - icon.x - icon.width).toBeGreaterThan(19);
+      expect(card.x + card.width - icon.x - icon.width).toBeLessThan(34);
+      expect(icon.y + icon.height).toBeLessThan(heading.y);
+      if (width === 1448) {
+        const source = revision.nodes.find(n => n.id === ['750:73','750:74','752:32','752:31'][i]).absoluteRenderBounds;
+        expect(Math.abs(icon.x - (source.x - 18887))).toBeLessThan(3);
+        expect(Math.abs(icon.y - (source.y + 16353))).toBeLessThan(3);
+      }
+    }
+    const before = page.locator('.obayashi-careers-before .obayashi-exhibit');
+    const after = page.locator('.obayashi-careers-after .obayashi-exhibit');
+    await expect(before).toBeVisible();
+    const first = await before.boundingBox(); const second = await after.boundingBox();
+    expect(await before.locator('img').evaluate(n => n.complete && n.naturalWidth === 1682)).toBe(true);
+    if (width >= 768) {
+      expect(first.x + first.width).toBeLessThan(second.x);
+      expect(Math.abs(first.y - second.y)).toBeLessThan(2);
+    } else expect(first.y + first.height).toBeLessThan(second.y);
+  }
+  const downloaded = await readFile(new URL('../Assets/figma files/obayashi-v14-2026-12-09/careers-before.png', import.meta.url));
+  const served = await readFile(new URL('../public/assets/obayashi-figma/existing-careers.png', import.meta.url));
+  expect(downloaded.equals(served)).toBe(true);
+});
+
+test('bottom case study links navigate in both directions with keyboard and survive reload', async ({ page }) => {
+  await ready(page);
+  const next = page.getByRole('link', { name: 'SEE POINT.LY CASE STUDY', exact: true });
+  await expect(next).toHaveAttribute('href', '/projects/pointly/');
+  await expect(next).toHaveCSS('font-size', '14px');
+  await expect(next.locator('span')).toHaveCSS('color', 'rgb(231, 239, 82)');
+  if (!/mobile/.test(test.info().project.name)) {
+    await page.setViewportSize({ width: 1448, height: 1000 });
+    const box = await next.boundingBox();
+    expect(Math.abs(box.y - 11730)).toBeLessThan(3);
+    expect(Math.abs(box.x + box.width - 1296)).toBeLessThan(3);
+  }
+  await next.focus(); await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/projects\/pointly\/$/);
+  await page.reload();
+  const back = page.getByRole('link', { name: 'SEE OBAYASHI CASE STUDY', exact: true });
+  await expect(back).toHaveAttribute('href', '/projects/obayashi/');
+  await expect(back).toHaveCSS('font-size', '14px');
+  await back.focus(); await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/projects\/obayashi\/$/);
+  await page.reload(); await expect(next).toBeVisible();
+  await expect(page.locator('.site-footer')).toHaveCount(0);
+});
 
 test('the home project opens the complete Obayashi 2 story and survives reload', async ({ page }) => {
   const errors=[]; page.on('pageerror', e=>errors.push(e.message));
@@ -42,7 +103,7 @@ test('the home project opens the complete Obayashi 2 story and survives reload',
 
 test('every exhibit opens a full-size asset and both calls to action work', async ({ page, request }) => {
   await ready(page);
-  const links=page.locator('.obayashi-case a');
+  const links=page.locator('.obayashi-case a:not(.obayashi-next-study)');
   expect(await links.count()).toBeGreaterThan(12);
   const hrefs=new Set();
   for(const link of await links.all()) {
@@ -108,7 +169,7 @@ test('desktop section spacing, text origins, image crops and laptop match the in
   for(const layer of await page.locator('.obayashi-image-layer').all()) {
     const id=await layer.getAttribute('data-figma-node');const actual=await layer.boundingBox();
     for(const key of ['x','y','width','height'])expect(Math.abs(actual[key]-geometry[id][key]),`${id} ${key}`).toBeLessThan(3);
-    const source=snapshot.nodes.find(n=>n.id===id).fills.find(p=>p.type==='IMAGE');
+    const source=imageNodes.find(n=>n.id===id).fills.find(p=>p.type==='IMAGE');
     if(source.scaleMode==='CROP') {
       const [[a,,x],[,d,y]]=source.imageTransform;const rendered=await layer.locator('img').boundingBox();
       expect(rendered.width).toBeCloseTo(actual.width/a,0);expect(rendered.height).toBeCloseTo(actual.height/d,0);

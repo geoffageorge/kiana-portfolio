@@ -1,0 +1,30 @@
+{
+  "nodes": {
+    "756:197": {
+      "x": 125.1953125,
+      "y": 9436,
+      "width": 297.9542541503906,
+      "height": 288.45428466796875,
+      "imageTransform": [
+        [
+          0.9552783370018005,
+          0,
+          0.024920331314206123
+        ],
+        [
+          0,
+          1.0009958744049072,
+          0
+        ]
+      ]
+    }
+  },
+  "assets": {
+    "careersBefore": {
+      "path": "assets/obayashi-figma/existing-careers.png",
+      "width": 1682,
+      "height": 1554,
+      "sha256": "05b4919659aef467b630a8cdba11ab455b020d12c6bd46f2af808bcaabed4492"
+    }
+  }
+}

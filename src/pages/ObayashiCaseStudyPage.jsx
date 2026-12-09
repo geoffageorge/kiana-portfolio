@@ -1,16 +1,19 @@
 import { useEffect } from 'react';
 import manifest from '../../public/assets/obayashi-v13-figma/manifest.json';
-import { assetUrl } from '../lib/urls.js';
+import revision from '../data/obayashiRevision.json';
+import { assetUrl, siteUrl } from '../lib/urls.js';
 import { obayashiLinks } from '../data/obayashiLinks.js';
 import CareersLaptop from '../components/CareersLaptop/CareersLaptop.jsx';
 import './ObayashiCaseStudyPage.css';
 
-const { nodes, assets } = manifest;
+const nodes = { ...manifest.nodes, ...revision.nodes };
+const assets = { ...manifest.assets, ...revision.assets };
 const media = {
   home: 'imgHomeCopy2', homeDetail: 'imgHome3', markets: 'imgOurMarketsCopy2', rail: 'imgRailCopy2',
   bridge: 'imgScreenshot202512051639131', sketches: 'img0Dd9Dccd134A4E0CA22B8Aca3E490A652',
   wireframe: 'imgObayashiOurMarketsWebsiteWireframe1', audit: 'imgScreenshot20261015At80513Pm1',
   careers: 'imgCareers1', laptop: 'imgAppleIntelligenceBqi8Tl754CfmLarge2X1',
+  careersBefore: 'careersBefore',
 };
 const src = name => assetUrl(assets[media[name] ?? name].path.replace(/^assets\//, ''));
 const laptopAssets = { laptop: { file: 'laptop.png', width: assets[media.laptop].width, height: assets[media.laptop].height } };
@@ -160,7 +163,7 @@ export default function ObayashiCaseStudyPage() {
     <section id="careers" className="obayashi-careers-redesign" aria-labelledby="obayashi-careers-title">
       <Heading label="756:222" title="756:219" id="obayashi-careers-title" /><Copy id="756:220" className="obayashi-body" />
       <div className="obayashi-careers-comparison">
-        <div className="obayashi-careers-before"><Copy id="876:415" /></div>
+        <div className="obayashi-careers-before"><Copy id="876:415" /><Exhibit name="careersBefore" id="756:197" alt="original Obayashi Careers job portal" className="obayashi-bordered" /></div>
         <div className="obayashi-careers-after"><Copy id="876:416" /><Exhibit name="careers" id="555:30" alt="redesigned Obayashi Careers page" className="obayashi-bordered" /></div>
         <div className="obayashi-careers-notes">
           <Copy id="801:43" /><div className="obayashi-careers-video"><Copy id="756:230" /><a className="obayashi-cta" data-figma-node="952:11" href={obayashiLinks.video} target="_blank" rel="noopener noreferrer">Watch Video</a></div>
@@ -175,6 +178,7 @@ export default function ObayashiCaseStudyPage() {
           <div><Heading label="784:34" title="784:31" id="obayashi-learned-title" /><Copy id="784:32" className="obayashi-body" /></div>
           <div><Heading label="787:41" title="787:39" id="obayashi-next-title" /><Copy id="787:38" className="obayashi-body" /></div>
         </div>
+        <a className="obayashi-next-study" href={siteUrl('projects/pointly/')} data-figma-node="1006:29">SEE POINT.LY<br />CASE STUDY <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </article>;

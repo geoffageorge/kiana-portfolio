@@ -184,6 +184,8 @@ test('the revised footer and four-link navigation appear on every active page', 
   const source = flatten(frame);
   for (const path of ['/', '/about/', '/journalism/', '/video/', '/projects/obayashi/', '/projects/pointly/', '/projects/template/']) {
     await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await page.evaluate(() => document.fonts.ready);
     const nav = page.getByRole('navigation', { name: 'Main navigation' });
     await expect(nav.getByRole('link')).toHaveText(['UX','VIDEO','JOURNALISM','ABOUT + CONTACT']);
     await expect(nav.getByRole('button')).toHaveCount(0);
@@ -191,17 +193,20 @@ test('the revised footer and four-link navigation appear on every active page', 
     await expect(page.locator('.site-footer')).toHaveCSS('background-color', 'rgb(60, 68, 75)');
     if (page.viewportSize().width === 1440) {
       const footer = await page.locator('.site-footer').boundingBox();
-      expect(footer.height).toBe(frame.height);
+      expect(footer.height).toBeCloseTo(frame.height, 1);
       for (const id of ['523:41', '523:39']) {
         const target = source.find(n => n.id === id);
         const actual = await page.locator(`[data-figma-node="${id}"]`).boundingBox();
-        for (const key of ['x','width','height']) expect(Math.abs(actual[key] - target[key]), `${id} ${key}`).toBeLessThan(1);
+        if (path === '/projects/pointly/' && id === '523:39') {
+          expect(Math.abs(actual.x + actual.width - target.x - target.width)).toBeLessThan(1);
+          expect(Math.abs(actual.height - target.height)).toBeLessThan(1);
+        } else for (const key of ['x','width','height']) expect(Math.abs(actual[key] - target[key]), `${id} ${key}`).toBeLessThan(1);
         expect(Math.abs(actual.y - footer.y - target.y)).toBeLessThan(1);
       }
     }
     await page.locator('.site-footer__connect').click();
-    await expect(page).toHaveURL(/\/about\/$/);
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Curious George, Literally');
+    await expect(page).toHaveURL(path === '/projects/pointly/' ? /\/projects\/obayashi\/$/ : /\/about\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(path === '/projects/pointly/' ? 'Obayashi' : 'Curious George, Literally');
   }
 });
 

@@ -1,0 +1,448 @@
+{
+  "frameId": "715:7",
+  "nodes": [
+    {
+      "id": "715:7",
+      "name": "Obayashi 2",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+        "x": 18887,
+        "y": -16353,
+        "width": 1448,
+        "height": 11880
+      },
+      "absoluteRenderBounds": {
+        "x": 18870,
+        "y": -16353,
+        "width": 1471,
+        "height": 11880
+      },
+      "width": 1448,
+      "height": 11880,
+      "strokes": [],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "751:11",
+      "name": "Rectangle 176",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": {
+        "x": 19009.126953125,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "absoluteRenderBounds": {
+        "x": 19009.126953125,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "width": 281.013671875,
+      "height": 281.013671875,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9685174822807312,
+            "g": 0.9685174822807312,
+            "b": 0.9685174822807312
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "752:14",
+      "name": "Rectangle 177",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": {
+        "x": 19317.044921875,
+        "y": -12671.19140625,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "absoluteRenderBounds": {
+        "x": 19317.044921875,
+        "y": -12671.19140625,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "width": 281.013671875,
+      "height": 281.013671875,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9685174822807312,
+            "g": 0.9685174822807312,
+            "b": 0.9685174822807312
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "752:15",
+      "name": "Rectangle 178",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": {
+        "x": 19622.97265625,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "absoluteRenderBounds": {
+        "x": 19622.97265625,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "width": 281.013671875,
+      "height": 281.013671875,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9685174822807312,
+            "g": 0.9685174822807312,
+            "b": 0.9685174822807312
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "752:16",
+      "name": "Rectangle 179",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": {
+        "x": 19929.89453125,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "absoluteRenderBounds": {
+        "x": 19929.89453125,
+        "y": -12673.18359375,
+        "width": 281.013671875,
+        "height": 281.013671875
+      },
+      "width": 281.013671875,
+      "height": 281.013671875,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.9685174822807312,
+            "g": 0.9685174822807312,
+            "b": 0.9685174822807312
+          },
+          "boundVariables": {}
+        }
+      ]
+    },
+    {
+      "id": "750:73",
+      "name": "Group 162",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 19229.236328125,
+        "y": -12644.9365234375,
+        "width": 27.533798217773438,
+        "height": 23.84255599975586
+      },
+      "absoluteRenderBounds": {
+        "x": 19228.611328125,
+        "y": -12645.5615234375,
+        "width": 28.783203125,
+        "height": 25.0927734375
+      },
+      "width": 27.533798217773438,
+      "height": 23.84255599975586
+    },
+    {
+      "id": "750:74",
+      "name": "Group 163",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 19540.87109375,
+        "y": -12644.9365234375,
+        "width": 27.532371520996094,
+        "height": 24.003711700439453
+      },
+      "absoluteRenderBounds": {
+        "x": 19540.24609375,
+        "y": -12645.5615234375,
+        "width": 28.783203125,
+        "height": 25.25390625
+      },
+      "width": 27.532371520996094,
+      "height": 24.003711700439453
+    },
+    {
+      "id": "752:32",
+      "name": "Group 181",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 19849.5,
+        "y": -12643.95703125,
+        "width": 22.044849395751953,
+        "height": 26.03339958190918
+      },
+      "absoluteRenderBounds": {
+        "x": 19848.875,
+        "y": -12644.58203125,
+        "width": 23.294921875,
+        "height": 27.283203125
+      },
+      "width": 22.044849395751953,
+      "height": 26.03339958190918
+    },
+    {
+      "id": "752:31",
+      "name": "Group 180",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 20160.130859375,
+        "y": -12646,
+        "width": 22.045263290405273,
+        "height": 24.104846954345703
+      },
+      "absoluteRenderBounds": {
+        "x": 20159.505859375,
+        "y": -12646.625,
+        "width": 23.294921875,
+        "height": 25.3544921875
+      },
+      "width": 22.045263290405273,
+      "height": 24.104846954345703
+    },
+    {
+      "id": "752:30",
+      "name": "Group 180",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 20173.158203125,
+        "y": -12630.5732421875,
+        "width": 8.016307830810547,
+        "height": 7.713600158691406
+      },
+      "absoluteRenderBounds": {
+        "x": 20172.533203125,
+        "y": -12631.1982421875,
+        "width": 9.265625,
+        "height": 8.9638671875
+      },
+      "width": 8.016307830810547,
+      "height": 7.713600158691406
+    },
+    {
+      "id": "756:195",
+      "name": "Mask group",
+      "type": "GROUP",
+      "absoluteBoundingBox": {
+        "x": 19012.1953125,
+        "y": -6917,
+        "width": 297.9542541503906,
+        "height": 288.45428466796875
+      },
+      "absoluteRenderBounds": {
+        "x": 19012.1953125,
+        "y": -6917,
+        "width": 297.955078125,
+        "height": 288.45428466796875
+      },
+      "width": 297.9542541503906,
+      "height": 288.45428466796875
+    },
+    {
+      "id": "756:197",
+      "name": "Screenshot 2026-10-14 at 4.00.58 PM 1",
+      "type": "RECTANGLE",
+      "absoluteBoundingBox": {
+        "x": 19012.1953125,
+        "y": -6917,
+        "width": 297.9542541503906,
+        "height": 288.45428466796875
+      },
+      "absoluteRenderBounds": {
+        "x": 19012.1953125,
+        "y": -6917,
+        "width": 297.955078125,
+        "height": 288.4541015625
+      },
+      "width": 297.9542541503906,
+      "height": 288.45428466796875,
+      "strokes": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 0.8509804010391235,
+            "g": 0.8509804010391235,
+            "b": 0.8509804010391235
+          },
+          "boundVariables": {}
+        }
+      ],
+      "strokeWeight": 1,
+      "fills": [
+        {
+          "type": "IMAGE",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "scaleMode": "CROP",
+          "scalingFactor": 0.5,
+          "filters": {
+            "exposure": 0,
+            "contrast": 0,
+            "saturation": 0,
+            "temperature": 0,
+            "tint": 0,
+            "highlights": 0,
+            "shadows": 0
+          },
+          "imageTransform": [
+            [
+              0.9552783370018005,
+              0,
+              0.024920331314206123
+            ],
+            [
+              0,
+              1.0009958744049072,
+              0
+            ]
+          ],
+          "imageHash": "454779f4f4d16a5809d0cdc9fe0447743661145e"
+        }
+      ]
+    },
+    {
+      "id": "1006:29",
+      "name": "LET’S CONNECT ↗",
+      "type": "TEXT",
+      "absoluteBoundingBox": {
+        "x": 20107,
+        "y": -4623,
+        "width": 76,
+        "height": 34
+      },
+      "absoluteRenderBounds": {
+        "x": 20107.8828125,
+        "y": -4621.0458984375,
+        "width": 74.126953125,
+        "height": 28.19970703125
+      },
+      "width": 76,
+      "height": 34,
+      "strokes": [],
+      "strokeWeight": 1,
+      "characters": "LET’S \nCONNECT ↗ ",
+      "fontName": {
+        "family": "Fira Mono",
+        "style": "Regular"
+      },
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 120.00000476837158
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textAlignHorizontal": "LEFT"
+    }
+  ]
+}

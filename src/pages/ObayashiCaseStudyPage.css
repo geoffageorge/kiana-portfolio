@@ -57,10 +57,11 @@
 .obayashi-insight:nth-child(2) { margin-top: 1.99px; padding-top: 111.6px; }
 .obayashi-insight:nth-child(3) { padding-left: 27.9px; padding-right: 16px; }
 .obayashi-insight > p { margin-top: 7.97px; }
-.obayashi-insight__icon { position: absolute; width: auto; height: auto; right: 32px; top: 110.76px; }
-.obayashi-insight:nth-child(2) .obayashi-insight__icon { right: 28px; top: 108.77px; }
-.obayashi-insight:nth-child(3) .obayashi-insight__icon { right: 31px; top: 111.74px; }
-.obayashi-insight:last-child .obayashi-insight__icon { right: 27px; top: 109.7px; }
+/* Dec 9 Figma render bounds include the icons' 0.625px stroke overhang. */
+.obayashi-insight__icon { position: absolute; width: auto; height: auto; right: 31.746px; top: 26.622px; }
+.obayashi-insight:nth-child(2) .obayashi-insight__icon { right: 28.029px; top: 24.63px; }
+.obayashi-insight:nth-child(3) .obayashi-insight__icon { right: 30.816px; top: 27.602px; }
+.obayashi-insight:last-child .obayashi-insight__icon { right: 27.107px; top: 25.559px; }
 .obayashi-insight__hr { width: 23.2945px; height: 25.3547px; }
 .obayashi-insight__hr img:last-child { position: absolute; left: 13.027px; top: 15.427px; }
 .obayashi-quote { margin: 113.17px 0 0 219px !important; max-width: 764px; }
@@ -113,6 +114,8 @@
 .obayashi-careers-redesign > .obayashi-body { max-width: 542px; }
 .obayashi-careers-comparison { display: grid; grid-template-columns: 317.884px 317.884px minmax(0,386px); column-gap: 89.816px; margin-top: 133px; }
 .obayashi-careers-after > .obayashi-exhibit { margin-top: 14.28px; }
+.obayashi-careers-before > .obayashi-exhibit { width: min(100%,297.954px); margin: 15px 0 0 3.195px; }
+.obayashi-careers-before .obayashi-image-viewport::after { border-width: 1px; }
 .obayashi-careers-notes { padding-top: 100px; }
 .obayashi-careers-notes > p:first-child { max-width: 358px; min-height: 265px; }
 .obayashi-careers-video { margin-top: 26px; }
@@ -129,6 +132,9 @@
 .obayashi-outcome .obayashi-two-column > div:first-child h2 { max-width: 407px; }
 .obayashi-outcome .obayashi-two-column > div:last-child .obayashi-label { margin-left: 5px; }
 .obayashi-outcome .obayashi-two-column > div:last-child h2 { max-width: 500px; }
+.obayashi-next-study { display: block; width: max-content; max-width: 100%; margin: 159px 32px 0 auto; color: #fff; font: 400 14px/1.2 'Obayashi Fira Mono',monospace; }
+.obayashi-next-study span { color: #e7ef52; }
+.obayashi-next-study:hover, .obayashi-next-study:focus-visible { color: #c5cdce; }
 
 @media (max-width: 1279px) {
   .obayashi-two-column, .obayashi-research > .obayashi-two-column { grid-template-columns: 1fr 1fr; }
@@ -137,7 +143,7 @@
   .obayashi-facts > div { grid-template-columns: 55px minmax(0,1fr); margin-bottom: 5px; }
   .obayashi-insights { gap: 20px; }
   .obayashi-insight { height: auto; min-height: 300px; padding: 90px 20px 24px !important; }
-  .obayashi-insight:nth-child(n) .obayashi-insight__icon { top: 48px; right: 20px; }
+  .obayashi-insight:nth-child(n) .obayashi-insight__icon { top: 26px; right: 20px; }
   .obayashi-quote { margin-inline: auto !important; }
   .obayashi-audit { gap: 60px; margin-right: 0; }
   .obayashi-case .obayashi-careers { width: 100%; margin-left: 0; margin-right: 0; grid-template-columns: 229px minmax(0,1fr); gap: 20px; }
@@ -209,11 +215,12 @@
   .obayashi-homepage-notes { padding-top: 0; }
   .obayashi-homepage-notes > p:nth-child(n) { margin: 0 0 40px; }
   .obayashi-careers-comparison { grid-template-columns: 1fr 1fr; margin-top: 40px; gap: 24px; }
-  .obayashi-careers-before { display: none; }
-  .obayashi-careers-notes { padding-top: 38.28px; }
+  .obayashi-careers-before > .obayashi-exhibit { margin-left: 0; }
+  .obayashi-careers-notes { grid-column: 1 / -1; padding-top: 8px; }
   .obayashi-outcome { min-height: 0; margin-top: 64px; padding: 64px 0; }
   .obayashi-outcome__inner { transform: none; width: calc(100% - 60px); }
   .obayashi-outcome .obayashi-two-column { gap: 40px; }
+  .obayashi-next-study { margin: 64px 0 0 auto; }
 }
 @media (max-width: 767px) {
   .page-container--obayashi { width: calc(100% - 40px); }

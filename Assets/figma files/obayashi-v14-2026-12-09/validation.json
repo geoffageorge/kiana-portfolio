@@ -1,0 +1,36 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "width": 1448,
+      "before": {
+        "loaded": true,
+        "src": "/assets/obayashi-figma/existing-careers.png"
+      },
+      "nextBounds": {
+        "x": 1195.1875,
+        "y": 11729.8125,
+        "width": 100.8125,
+        "height": 33.59375
+      },
+      "roundTrip": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "before": {
+        "loaded": true,
+        "src": "/assets/obayashi-figma/existing-careers.png"
+      },
+      "nextBounds": {
+        "x": 265.1875,
+        "y": 15111.46875,
+        "width": 100.8125,
+        "height": 33.59375
+      },
+      "roundTrip": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

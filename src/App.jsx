@@ -46,7 +46,7 @@ export default function App() {
           </Suspense>
         ) : <><HeroSection /><SelectedWork projects={projects} onSelect={(project) => setDialog({ kind: 'project', title: `Project ${project.number}`, project })} /></>}
       </main>
-      {!isObayashi && <SiteFooter site={site} />}
+      {!isObayashi && <SiteFooter site={site} nextCaseStudy={isPointly ? { name: 'OBAYASHI', slug: 'obayashi' } : undefined} />}
       <Modal open={Boolean(dialog)} onClose={closeDialog} returnFocus={dialog?.returnFocus} title={dialog?.title ?? ''} className={dialog?.kind === 'image' ? 'portfolio-modal--image' : ''}>
         {dialog?.kind === 'image' && <div className="modal-copy">
           <img className="modal-evidence-image" src={dialog.image.src} alt={dialog.image.alt} width={dialog.image.width ?? 1200} height={dialog.image.height ?? 750} />
